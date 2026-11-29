@@ -1,0 +1,129 @@
+{
+  "diagram-design/G02": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G01": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G03": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G04": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G07": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G06": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G08": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G05": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G10": {
+    "invented": [],
+    "wrong": []
+  },
+  "diagram-design/G09": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G01": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G02": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G03": {
+    "invented": [
+      "one loaf (the brief never states how many loaves the recipe makes)"
+    ],
+    "wrong": []
+  },
+  "raw/G04": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G07": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G05": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G06": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G08": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G10": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/G09": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G07": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G05": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G02": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G06": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G01": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G08": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G04": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G03": {
+    "invented": [
+      "Specific calendar dates 11-29 and 11-30 assigned to the timeline (the brief only says 'next day')",
+      "Time zone stated as UTC / UTC+00:00",
+      "Stretch and folds start at 13:00 (the brief gives no start time, only 'every 30 minutes until 2pm')",
+      "Cold proof starts at 22:00 (the brief puts cold proof straight after shaping at 6pm, with no 22:00 start)"
+    ],
+    "wrong": []
+  },
+  "archify/G09": {
+    "invented": [],
+    "wrong": []
+  },
+  "archify/G10": {
+    "invented": [],
+    "wrong": []
+  }
+}

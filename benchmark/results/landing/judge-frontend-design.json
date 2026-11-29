@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive illustrated hero, clear price list and a working booking form, while Y has white text that runs unreadably onto the sand band and a sun circle overlapping the headline on mobile.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "Y",
+    "margin": 1,
+    "reason": "Y has clear, repeated booking calls to action and a polished inn-appropriate look, while X is more distinctive and stricter on facts but offers no way to book.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive, polished design with a trailer-on-the-beach drawing, clear pricing and a built-in booking form, while Y has broken layout where the sun circle covers the mobile headline and white text is hard to read on the sand band.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a distinctive, strongly ordered design with a clear Reserve a seat button repeated throughout, while Y is elegant and well suited but offers no booking action at all.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a bolder ember-themed design that suits the restaurant and puts a reserve button in the header, hero and a closing section, while Y is elegant but more template-like and never offers a booking button.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has the more distinctive, on-brand design and sticks strictly to the brief, while Y is clean with a better mobile first screen but adds unsupported claims like \"per person, full day\" and looks more template-like.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is more polished and works properly on mobile, while X's distinctive design leaves a large empty gap at the top of the phone screen, which outweighs Y's small inferred details like 'per person, full day'.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "X has a more distinctive design that suits the business and sticks to the facts, while Y is polished but generic, though Y has clearer booking buttons.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a far more distinctive, memorable design with a bold headline and a useful weekly shelf calendar that sticks to the brief, while Y is clean and has a clearer preorder button but looks like a generic warm-cream template.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, climbing-specific design with its interactive hold wall and clear price list, while Y is a generic dark template that adds small unsupported claims like \"Climb all day\".",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinctive design that suits a climbing gym and clear pricing, while Y looks like a generic dark template with small mobile layout flaws.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, polished design built around the bakery's own facts (bold opening-hours headline and a weekly shelf grid), while X looks like a generic template and loosely calls Friday-to-Sunday 'weekends only', though Y has no preorder button.",
+    "X": "raw",
+    "Y": "frontend-design",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinct, calmer design that suits a float studio with a pod illustration and clear price list, while X looks like a generic template and has a badge overlapping a card title, though Y's mobile header is cramped to the screen edges.",
+    "X": "raw",
+    "Y": "frontend-design",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, calm design that suits float therapy and presents the brief's facts cleanly, while Y looks like a generic template and its badge overlaps the package title, though X's mobile header runs to the screen edges.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive design that suits the business, a clear details table and booking steps, while Y looks like a generic template and its main booking button leads nowhere.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a far more distinctive, well-suited design with clearer details and booking steps, though its hard-coded December 7 date goes beyond the brief while X is safer but generic and also invents 'one long table'.",
+    "X": "raw",
+    "Y": "frontend-design",
+    "winnerCond": "frontend-design"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, on-brand design with a clearer price menu, which outweighs its missing mobile edge padding against Y's tidy but generic template; both add one small unsupported claim.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "frontend-design"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Y's design is more distinctive, but its mobile layout puts the text against the screen edge and it adds a gift-card claim not in the brief, while X is plainer but clean, correct and responsive.",
+    "X": "raw",
+    "Y": "frontend-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "X has the more distinctive hero, but its white headline runs over the yellow sun with poor contrast on mobile and its nav button wraps, while Y is cleaner, clearer about the facts and prices, and holds up on both sizes despite a more conventional layout and some mild filler copy.",
+    "X": "frontend-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is a polished, cohesive sunset page that works cleanly on mobile, while Y's bolder design has a wrapped header button, a white headline over the yellow sun and empty space on mobile, plus a 'one price' heading that contradicts its two prices.",
+    "X": "raw",
+    "Y": "frontend-design",
+    "winnerCond": "raw"
+  }
+}

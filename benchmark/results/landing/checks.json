@@ -1,0 +1,657 @@
+{
+  "apple-design/L01": {
+    "words": 146,
+    "emDashes": 0,
+    "enDashes": 1,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L02": {
+    "words": 152,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L03": {
+    "words": 241,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "whether you"
+    ],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L04": {
+    "words": 127,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L05": {
+    "words": 130,
+    "emDashes": 1,
+    "enDashes": 4,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L06": {
+    "words": 88,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L07": {
+    "words": 149,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L08": {
+    "words": 175,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L09": {
+    "words": 133,
+    "emDashes": 0,
+    "enDashes": 1,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "apple-design/L10": {
+    "words": 107,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L01": {
+    "words": 197,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L02": {
+    "words": 157,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L03": {
+    "words": 185,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L04": {
+    "words": 142,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L05": {
+    "words": 109,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L06": {
+    "words": 137,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L07": {
+    "words": 102,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L08": {
+    "words": 174,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L09": {
+    "words": 134,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "frontend-design/L10": {
+    "words": 129,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L01": {
+    "words": 173,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L02": {
+    "words": 197,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L03": {
+    "words": 145,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L04": {
+    "words": 138,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L05": {
+    "words": 103,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L06": {
+    "words": 169,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L07": {
+    "words": 152,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L08": {
+    "words": 124,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L09": {
+    "words": 94,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "hallmark/L10": {
+    "words": 136,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "$118",
+      "4.0"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L01": {
+    "words": 192,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L02": {
+    "words": 164,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L03": {
+    "words": 214,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "10",
+      "11",
+      "12"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L04": {
+    "words": 152,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L05": {
+    "words": 109,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L06": {
+    "words": 152,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L07": {
+    "words": 202,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L08": {
+    "words": 181,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L09": {
+    "words": 144,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "impeccable/L10": {
+    "words": 140,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L01": {
+    "words": 262,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L02": {
+    "words": 131,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L03": {
+    "words": 164,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L04": {
+    "words": 181,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L05": {
+    "words": 131,
+    "emDashes": 0,
+    "enDashes": 2,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L06": {
+    "words": 104,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L07": {
+    "words": 163,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L08": {
+    "words": 175,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L09": {
+    "words": 95,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/L10": {
+    "words": 213,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L01": {
+    "words": 154,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L02": {
+    "words": 160,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L03": {
+    "words": 181,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L04": {
+    "words": 116,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "4.0"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L05": {
+    "words": 144,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L06": {
+    "words": 150,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L07": {
+    "words": 147,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L08": {
+    "words": 236,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L09": {
+    "words": 153,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "taste-skill/L10": {
+    "words": 183,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L01": {
+    "words": 252,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L02": {
+    "words": 214,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L03": {
+    "words": 286,
+    "emDashes": 0,
+    "enDashes": 2,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L04": {
+    "words": 257,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L05": {
+    "words": 202,
+    "emDashes": 1,
+    "enDashes": 2,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L06": {
+    "words": 150,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L07": {
+    "words": 193,
+    "emDashes": 0,
+    "enDashes": 1,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L08": {
+    "words": 252,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L09": {
+    "words": 168,
+    "emDashes": 0,
+    "enDashes": 3,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "ui-ux-pro-max/L10": {
+    "words": 198,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L01": {
+    "words": 178,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L02": {
+    "words": 228,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L03": {
+    "words": 208,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L04": {
+    "words": 176,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L05": {
+    "words": 137,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L06": {
+    "words": 173,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L07": {
+    "words": 197,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L08": {
+    "words": 161,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L09": {
+    "words": 135,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "unslop/L10": {
+    "words": 157,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  }
+}

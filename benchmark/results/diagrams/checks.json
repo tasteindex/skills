@@ -1,0 +1,327 @@
+{
+  "archify/G01": {
+    "words": 76,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G02": {
+    "words": 83,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G03": {
+    "words": 209,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "11",
+      "29",
+      "09",
+      "00",
+      "15",
+      "18",
+      "21",
+      "03",
+      "06",
+      "08",
+      "13",
+      "14",
+      "22",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G04": {
+    "words": 105,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "10",
+      "100%",
+      "11"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G05": {
+    "words": 105,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "12",
+      "100%",
+      "13"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G06": {
+    "words": 100,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "journey"
+    ],
+    "unsupportedNumbers": [
+      "01",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G07": {
+    "words": 98,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G08": {
+    "words": 108,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G09": {
+    "words": 94,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "archify/G10": {
+    "words": 103,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "100%"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G01": {
+    "words": 30,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G02": {
+    "words": 36,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G03": {
+    "words": 64,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G04": {
+    "words": 34,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G05": {
+    "words": 31,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G06": {
+    "words": 46,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "journey"
+    ],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G07": {
+    "words": 47,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G08": {
+    "words": 41,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G09": {
+    "words": 56,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05"
+    ],
+    "mobileOverflowPx": 0
+  },
+  "diagram-design/G10": {
+    "words": 43,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G01": {
+    "words": 56,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G02": {
+    "words": 65,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G03": {
+    "words": 120,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G04": {
+    "words": 20,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G05": {
+    "words": 52,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G06": {
+    "words": 47,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "journey"
+    ],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G07": {
+    "words": 62,
+    "emDashes": 1,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G08": {
+    "words": 31,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G09": {
+    "words": 61,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  },
+  "raw/G10": {
+    "words": 56,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [],
+    "mobileOverflowPx": 0
+  }
+}

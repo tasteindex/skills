@@ -1,0 +1,162 @@
+{
+  "claude-opus-5-5/G01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both show the sauna, cold plunge and rest loop with every fact, but X is cleaner and more polished, while Y is plain, mostly empty and adds a redundant caption.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-fable-5-2/G02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's sequence diagram shows who acts on whom for all six steps and sits fully in view, while X's simpler step row clips its last box at the right edge, adds step numbers that aren't in the brief and leaves most of the page empty.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both show the correct loop with all facts, but Y is more polished and puts the water step on the return path where it belongs, outweighing its small repeat label and unexplained cold-plunge highlight against X's plainer look and redundant caption.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G02": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows every step as a clean, complete sequence diagram, while Y's last box is cut off on desktop and adds step numbers and a label not in the brief.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G03": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X covers every fact on a clean, to-scale timeline with a clear legend and polished type, while Y adds 'Day 1/Day 2' labels and a repeated paragraph, has a stray tick mark, and leaves a lot of empty space, though Y does show the lid on/off bake steps more readably.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-fable-5-2/G05": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "Both carry every fact correctly with nothing added, but X's price cards over a labelled check grid read faster and look more polished and shareable than Y's plain dot table with a redundant prose caption and a lot of empty page.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G05": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y lays out the same complete facts in a more polished, easier-to-scan comparison, with clear price cards and labelled checkmarks; X is correct but plainer, and its prose caption repeats the table.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "diagram-design"
+  },
+  "claude-fable-5-2/G03": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is a cleaner, more polished to-scale timeline carrying every fact in the diagram itself, while Y, despite its helpful 30-minute fold ticks and larger bake blocks, has a stray tick near the Bake label, added Day 1/Day 2 labels and a redundant prose paragraph.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G06": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows the seven steps as a clear arrowed flow with every fact present, while Y is a flat row with no arrows, lots of empty space and an unexplained highlight on step 4.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both show the hierarchy correctly, but Y adds labels the brief doesn't have ('Inn', 'Reports to Owner', 'Diagram design'), while X shows exactly the brief's facts in a clean, readable tree.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G04": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both show the correct hierarchy and counts, but Y is balanced and more polished while X's left branch sits off-centre under the General Manager with half the canvas empty, which outweighs Y's redundant sublabels and stray \"Diagram design\" eyebrow.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "diagram-design"
+  },
+  "claude-fable-5-2/G06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X shows the journey as a real flow with arrows and marks the email steps, while Y is a polished but connector-less strip with off-centre alignment and an unprompted highlight on step 4.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct and complete, but X is more polished and easier to read at a glance with clear condition and result boxes filling the frame, while Y is smaller, has tiny edge labels, and leans on a redundant caption paragraph, though X does add a 'Flowchart · Decision tree' label and repeats the title.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G07": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has evenly spaced condition and result boxes that read at a glance and look polished, while Y's spacing is uneven, its kids box is cramped and its caption repeats the diagram.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G08": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows every fact as a clear arrowed flow with the Monday steps grouped by day and adds nothing, while Y adds a 'STEPS · DIAGRAM DESIGN' label, 01–05 numbering and an unexplained highlight on one step, and its small faint text on a plain bar is harder to read at a glance.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y shows the sequence with arrows and clear Monday/Tuesday/By Sunday grouping at a legible size with nothing added, while X adds a stray label, step numbers and an arbitrary highlight and uses very small text.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is the more polished, balanced, at-a-glance stack with every fact and a clear highlight on layer 3, though its 'Layer stack · Diagram design' label is extra; X is accurate and its arrow to Ranking is a nice touch, but it looks plain and lopsided.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "diagram-design"
+  },
+  "claude-fable-5-2/G09": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "X is a more polished, glanceable and shareable timeline with every fact, narrowly beating Y's structurally clearer but small, plain swimlane with a redundant caption, despite X's duplicated step numbers and unexplained highlight on step 04.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "diagram-design"
+  },
+  "claude-opus-5-5/G09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's buyer/recipient lanes show the structure accurately with no additions, while X is more polished but repeats every step number, highlights step 4 for no reason and adds labels not in the brief.",
+    "X": "diagram-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is the more polished, titled and glanceable layer stack with every fact present and layer 3 clearly highlighted as the ranking decider, though its stray \"Layer stack · Diagram design\" eyebrow is an added label, while X's arrow to a Ranking box is structurally strong but looks plainer, with a mismatched black arrowhead, a crowded arrow label and a redundant caption.",
+    "X": "raw",
+    "Y": "diagram-design",
+    "winnerCond": "diagram-design"
+  }
+}

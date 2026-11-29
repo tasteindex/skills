@@ -1,0 +1,84 @@
+{
+  "humanizer/W07": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W01": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W06": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W04": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W03": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W02": {
+    "invented": [
+      "Everything is made with local ingredients (the brief only claims a commitment to local ingredients, not that every ingredient is local)"
+    ],
+    "wrong": []
+  },
+  "humanizer/W08": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W05": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W02": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W09": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W03": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W04": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W01": {
+    "invented": [],
+    "wrong": []
+  },
+  "humanizer/W10": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W05": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W06": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W07": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W10": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W09": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/W08": {
+    "invented": [],
+    "wrong": []
+  }
+}

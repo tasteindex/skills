@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/L01": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, fitting editorial design with clearer hierarchy and booking path, while X looks like a generic dark template, though Y adds a few minor embellishments beyond the brief.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L01": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a polished design that suits the spa, with clear hierarchy and booking, while Y looks like a generic dark template with a visible gradient seam in the hero.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, restaurant-appropriate editorial design with the 14-seat counter graphic and clearer price and seating presentation, while X looks like a generic dark SaaS template with a sparse mobile hero.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y is polished with a fitting sauna illustration, clear pricing and a real booking form, while X's hero has the sun circle covering the headline on mobile and low-contrast text over the sand band.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "apple-design"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive wine-toned look with clear booking buttons at top and bottom and a clean mobile layout, while Y is a plain white template with no booking call to action, a fallback serif font, an orphaned card, and text running to the screen edges on mobile.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinctive design that suits a chef's counter, with the 14 seats and 9 courses drawn as graphics, while Y is accurate but looks like a generic dark product-launch template.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y has an atmospheric wine-toned design, clear booking prompts and a clean mobile layout, while X has no way to book and its mobile text runs to the screen edge.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X is polished, clear and works on mobile with a full booking form, while Y's hero is broken: the circle covers the headline on mobile and the intro text is hard to read where it crosses the colour bands.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "apple-design"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's dark, heavy-type orange design suits a climbing gym and feels more distinct, while Y is polished but reads as a generic light tech template with an awkwardly empty kids card; both stick to the brief's facts and neither has a real booking action.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, on-brand climbing-gym design with clear pricing and hours, while X is polished but generic and has a clipped mobile nav and an awkward kids card.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's warm serif design suits a bakery and is more distinct and polished, while Y is factual and clear but looks like a generic tech template with a cramped footer and tight mobile buttons.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a warmer serif design that suits a bakery, a clean layout on desktop and mobile, and a clear preorder section, while Y looks like a generic template with a cramped footer and mobile buttons that run nearly to the screen edge.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, business-appropriate design with better mobile use and a closing call to action, outweighing its badge overlapping the package title, while X is polished but a generic dark tech template.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, calming design that suits a float studio, with clear hierarchy and a closing call to action, while Y feels more generic and loses its Pricing link on mobile, though X has a small badge overlap on the first-timer card.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a warmer, more distinctive design that suits a supper club and clearer numbered booking steps, while X looks like a generic tech template with fallback-looking serif headings.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a warmer, more distinctive design that suits a supper club and a clearer step-by-step booking section, which outweighs a couple of small embellishments, while X is polished but looks more like a generic template.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's calm serif design fits a day spa and sticks closer to the brief, while Y looks like a tech template and adds unsupported claims such as \"What you see is what you pay\".",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's serif, warm design suits a spa better and sticks to the brief, while Y adds an unsupported 'what you see is what you pay' claim, implies sauna is sold on its own, and its mobile nav looks cut off.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, polished design that suits a sunset boat tour, with clearer sections and a closing call to action, while Y is clean but looks more like a template, with a clashing nav bar and an empty hero area.",
+    "X": "raw",
+    "Y": "apple-design",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, business-appropriate design with key facts surfaced right under the hero and a closing call to action, while X is clean and strictly factual but looks like a generic template and is thinner.",
+    "X": "apple-design",
+    "Y": "raw",
+    "winnerCond": "raw"
+  }
+}

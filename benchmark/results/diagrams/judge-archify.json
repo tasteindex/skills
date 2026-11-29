@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/G02": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is a clean sequence diagram showing all six steps and who acts on whom with nothing extra, while Y's swimlane flow is readable but buried in added toolbar controls, lane numbers, node counts, a duplicate node index and Archify branding that the brief did not ask for.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G01": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows the three-step loop with the repeat arrow and water note clearly and adds nothing, while Y has a small diagram surrounded by app controls, odd code and database icons, a duplicate node index and Archify branding that clutter it and add labels that aren't in the brief.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G01": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y shows every fact in one clean loop diagram with the water note beside the repeat arrow, while X buries the same loop in app chrome, a redundant node index, promo footer and unrelated icons, with the water note split off from the diagram.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is a clean, readable sequence diagram with every step and nothing extra, while X's otherwise clear swimlane flow is cluttered with tool interface, a node index panel and branding that aren't in the brief.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G03": {
+    "winner": "X",
+    "margin": 5,
+    "reason": "X is a clean, to-scale timeline carrying every fact from the brief with only mild framing added (Day 1/Day 2), while Y invents dates, UTC times, a 13:00 and 22:00 start, and an unrelated legend, and buries the diagram in app chrome with overlapping bake nodes.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G03": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y shows every fact as clean, correctly scaled timeline spans with nothing added, while X invents dates, UTC times, a 22:00 cold proof and a meaningless legend, and is cluttered with app interface.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G04": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows the full hierarchy correctly with only the brief's facts in a clean, glanceable chart, while Y is structurally right but buries the diagram in added toolbar, node index, counts and branding the brief never asked for.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G05": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y's comparison matrix fits a three-pass comparison and makes the one difference (no robe on Evening) obvious at a glance with only brief facts, while X's tree hides the comparison, clips the \"No robe\" node behind a toolbar, and adds tool chrome, node counts and a node index that are not in the brief.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G04": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows the exact reporting structure with only the brief's facts in a clean, readable chart, while Y adds a subtitle, a Root/Branch/Leaf node index, invented numbered staff labels and app chrome that clutter the diagram.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G05": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y's comparison table shows every fact correctly and makes the evening pass's missing robe obvious, while X's tree is harder to compare, attaches \"same as weekday\" to the robe alone, and has a toolbar covering \"No robe\" plus extra panels and branding.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G06": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is a clean, numbered seven-step flow with every fact and only a small email legend added, while Y's correct flow is buried in unrelated tool chrome, a scrambled duplicate node index, branding and unexplained colour coding.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G07": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y is a clean, instantly readable decision tree with one root and four labelled branches and nothing added, while X has tangled routing lines that loop around boxes, added numbered stage labels, and surrounding tool chrome and a node index that clutter the diagram.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y is a clean, numbered, readable flow with nothing but the brief's steps, while X is buried in tool chrome and adds a jumbled node index and a stray section label.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G07": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Version Y is a clean, symmetric tree you can read at a glance, while Version X has tangled routed edges and adds labels (step numbers, node index, app chrome) that aren't in the brief.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G08": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X shows all five facts in one clean left-to-right flow grouped by day with nothing added, while Y buries the same flow under an irrelevant legend (User UI, Agent logic, External system), numbered lanes, a node index, toolbar and Archify branding that are not in the brief.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows all six facts in one clean two-lane flow with nothing added, while Y is more colourful but adds numbering, a node index, tool controls and Archify branding that are not in the brief and pushes \"never expire\" outside the diagram.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y shows every fact as a clean, readable flow grouped by day and adds nothing, while X adds a made-up legend (User UI, Agent logic, External system), a node index and tool controls that clutter it.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/G10": {
+    "winner": "Y",
+    "margin": 5,
+    "reason": "Y stacks the three layers and clearly shows only layer 3 feeding the ranking with nothing added, while X lays them out as unrelated boxes, omits the ranking point from the diagram itself, and adds an irrelevant Backend/Cloud/Security legend and tool chrome.",
+    "X": "archify",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X shows every fact as a clean, shareable swimlane flow with nothing added, while Y adds tool chrome, a duplicate node index, numbering and branding, and puts 'never expire' in a separate panel instead of in the diagram.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/G10": {
+    "winner": "X",
+    "margin": 5,
+    "reason": "X stacks the three layers clearly and shows that only layer 3 decides the ranking, while Y leaves out the ranking fact, adds unrelated Backend/Cloud/Security labels and is cluttered with app controls.",
+    "X": "raw",
+    "Y": "archify",
+    "winnerCond": "raw"
+  }
+}

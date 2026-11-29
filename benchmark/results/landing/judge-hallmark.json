@@ -1,0 +1,162 @@
+{
+  "claude-opus-5-5/L01": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinctive editorial serif design with a hot-to-cold gradient that suits a Nordic spa, a clear hierarchy and a clean mobile layout, while Y looks more like a generic template, uses an odd magenta accent and has a broken stats strip with text pushed against the left edge, which outweighs X's small extra claims such as \"full day\" and the walk-up line.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L01": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinct, polished design that suits a Nordic spa with clear pricing and booking, while Y is fact-tight but looks like a cold generic data sheet with an unpadded price strip, and X only loses some margin for mild embellishments.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y makes booking clear with a Reserve button in the nav and an actual seat-request form, which X lacks even though X has the more distinctive design, and Y's only real flaws are a visible 'Address: to be added' placeholder and some mildly embellished copy.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a far more distinctive, polished design that suits the restaurant and sticks to the facts, though Y's booking form is clearer and X offers no way to reserve, while Y looks more generic and shows an 'Address: to be added' placeholder.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y is bold and clean with clear prices and a working booking form, while X has overlapping, hard-to-read hero text and a sun graphic covering the mobile headline.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y is a bold, distinct and cleanly laid-out page with a real booking form and clear text-to-book actions, while X's fitting beach palette is undercut by a sun circle covering the mobile headline and low-contrast hero text and button spilling onto the sand band.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is a more distinctive editorial design that uses only the brief's facts and has a clear date-picker booking block, while Y looks warmer but relies on a generic card layout and adds unsupported embellishments.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "hallmark"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinct layout with clearer hierarchy, a real date-picker booking form, a clean mobile first screen and no added claims, while X is polished but looks like a template and adds small claims not in the brief.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is the more finished page and works on mobile, while X has a badly wrapped headline and an empty grey photo box even though its price table and booking buttons are strong.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, polished design with a clearer weekly schedule and short-answers structure while staying on the brief's facts, whereas X is clean but looks like a generic template.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is a more conventional dark card layout but is polished and intact on desktop and mobile, while X's stronger design is undercut by a broken headline wrap with an orphaned period and a visible grey photo-placeholder box in the hero.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, bakery-appropriate design with a clear weekly bake table and FAQ that cover every fact without inventing any, while X is clean but looks like a generic template.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "Y",
+    "margin": 1,
+    "reason": "Y is the more cohesive and polished page with a water-toned look that suits a float studio and a clear pricing layout, despite a badge overlapping the first-timer title and no real booking button, while X has book buttons and a more distinctive style but a visibly misaligned first-timer card, an odd hours graphic and large empty gaps.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y looks more polished, uses only the brief's facts and works well on mobile, while X has a broken first-timer price card and an awkward hero, though Y loses points for having no clear booking button.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's warm, invitation-like design fits a supper club and its numbered steps make booking clearer, while Y's cool tech-styled look and empty space suit the business less.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, polished water-themed design with clear 'Book a visit' calls to action throughout, while Y looks like a generic beige template, has no booking button at all, and adds the unsupported claim 'open every day'.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "hallmark"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, polished layout with a strong hierarchy and sticks strictly to the brief, while Y looks more like a template, has a placeholder booking button and adds small details the brief doesn't give, such as a 'long' table.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "hallmark"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "Y",
+    "margin": 5,
+    "reason": "X renders as broken unstyled HTML with a blank hero gap and run-together links, while Y is a polished, on-theme sunset design with clear hierarchy and accurate facts, despite lacking a real booking step.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive design with clear, repeated booking buttons and sticks to the brief, while X looks like a generic template, offers no way to book and adds an unsupported \"open every day\" claim.",
+    "X": "raw",
+    "Y": "hallmark",
+    "winnerCond": "hallmark"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "Y",
+    "margin": 5,
+    "reason": "Y is a polished, on-theme sunset design with clear hierarchy that works on mobile and uses only the brief's facts, while X renders unstyled with a blank hero gap and buttons and a form that look broken.",
+    "X": "hallmark",
+    "Y": "raw",
+    "winnerCond": "raw"
+  }
+}

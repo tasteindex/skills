@@ -1,0 +1,216 @@
+{
+  "caveman/A01": {
+    "words": 289,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A02": {
+    "words": 177,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A03": {
+    "words": 332,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A04": {
+    "words": 186,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A05": {
+    "words": 181,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A06": {
+    "words": 244,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A07": {
+    "words": 350,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A08": {
+    "words": 307,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A09": {
+    "words": 179,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "caveman/A10": {
+    "words": 187,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A01": {
+    "words": 332,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A02": {
+    "words": 207,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A03": {
+    "words": 316,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "in today's"
+    ],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A04": {
+    "words": 161,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A05": {
+    "words": 149,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A06": {
+    "words": 211,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A07": {
+    "words": 258,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A08": {
+    "words": 338,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A09": {
+    "words": 143,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "i-have-adhd/A10": {
+    "words": 186,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A01": {
+    "words": 574,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A02": {
+    "words": 401,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A03": {
+    "words": 416,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A04": {
+    "words": 317,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A05": {
+    "words": 225,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A06": {
+    "words": 335,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A07": {
+    "words": 442,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "truly"
+    ],
+    "unsupportedNumbers": []
+  },
+  "raw/A08": {
+    "words": 515,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A09": {
+    "words": 285,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/A10": {
+    "words": 330,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "copywriting/C01": {
+    "words": 142,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C02": {
+    "words": 125,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C03": {
+    "words": 62,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C04": {
+    "words": 115,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "$30"
+    ]
+  },
+  "copywriting/C05": {
+    "words": 88,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C06": {
+    "words": 96,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C07": {
+    "words": 139,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "$620"
+    ]
+  },
+  "copywriting/C08": {
+    "words": 122,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": [
+      "11"
+    ]
+  },
+  "copywriting/C09": {
+    "words": 80,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "copywriting/C10": {
+    "words": 58,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C01": {
+    "words": 136,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C02": {
+    "words": 113,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C03": {
+    "words": 63,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C04": {
+    "words": 79,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C05": {
+    "words": 94,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C06": {
+    "words": 92,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C07": {
+    "words": 150,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C08": {
+    "words": 130,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C09": {
+    "words": 61,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/C10": {
+    "words": 61,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  }
+}

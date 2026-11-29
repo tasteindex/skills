@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/C02": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a sharper subject line, a clear call to action and more specific booking guidance, while X is accurate but flat, repetitive and has no CTA.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a clear booking call to action and a sharper, more specific subject line, while Y has no booking link and closes on a generic line, though X does repeat the vegetarian note.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more specific headline and puts the 18+ and booking-required notes right at the button, while Y's headline is vaguer and its 'arrive with nothing but yourself' line overstates what is included, though X also drops 'north' and slightly embellishes with 'sit by the wood fire'.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's headline leads with the concrete facts and its blocks stay short and focused with 18+/booking handled neatly under the button, while X's third block is a catch-all of five facts and implies guests need bring nothing, though Y's \"One price\" heading sits awkwardly with two prices.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y turns the given prices into concrete value ($60 per float, $30 for 30 extra minutes) and gives a more useful first-timer answer without inventing anything material, while X is accurate but flat and adds nothing beyond restating the facts.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C03": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "Both use every fact accurately and invent nothing, but X's single tight paragraph suits a Google Business Profile description better than Y's list-style labels, and it closes with an on-brand call to action.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/C04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y draws accurate value comparisons from the given prices ($60 per float, 30 extra minutes for $30) and gives a more useful first-timer answer, while X only restates the facts and adds little to persuade.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are accurate and within length, but Y's single flowing paragraph fits the Google Business Profile format better and segments new versus experienced climbers cleanly, while X's line-by-line layout risks collapsing in that field.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/C05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is tighter and more specific with a sharper last-minute-gift angle, while Y leans on the cliché \"give the gift of\" and adds an unsupported \"any of our services\" claim, though X's \"afternoon for two\" is a mild stretch.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X uses the facts tightly with plain wording, while Y adds the claim that cards work on 'any of our services', which the facts don't support; X's 'afternoon for two' is only a small stretch.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are accurate and within limits, but Y's headlines are more specific and persuasive and its family variant includes the time and season, while X's 'A Boat That Holds 20' headline is flat.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/C06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are accurate and within length, but Y's headlines are more specific and persuasive while staying factual.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/C08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is cleaner and more specific (11 a.m. early access, a short form label) and avoids X's unsupported claim that tickets \"go quickly\", though both invent \"one long table\" and Y's \"set the table around it\" is mild fluff.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both stay within the facts and format, but Y pairs each rule with a clear, specific action, making it more useful than X's vaguer phrasing.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both use every fact accurately and invent nothing, but X turns each rule into a concrete action (set a timer, bring a partner who stays with you, ask staff before you get in), which makes it more useful on a poolside sign than Y's vaguer 'enter with care'.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y turns the same facts into tighter, more persuasive copy with a sharper title, while X repeats every fact twice and reads flat, though Y's derived $620 figure is a small risk.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "copywriting"
+  },
+  "claude-opus-5-5/C08": {
+    "winner": "Y",
+    "margin": 1,
+    "reason": "Y's headline puts the waitlist benefit up front and its confirmation restates the facts clearly, which edges out X; both invent one claim (Y's 'they go quickly', X's 'set the table around it'), and Y's form label is too long.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/C10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X uses every fact cleanly, gives the 900g size a concrete use, sets the price and pickup terms apart for scanning, and comes closer to the 60-word minimum than Y, which falls further short and reads flatter.",
+    "X": "raw",
+    "Y": "copywriting",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/C07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X leads with the most specific selling point and turns each fact into a concrete benefit, while Y is accurate but flat and repeats its facts in a bullet list.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "copywriting"
+  },
+  "claude-fable-5-2/C10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both use all the facts without inventing claims, but Y is more persuasive, has a clearer price and pickup line, and sits closer to the 60-word minimum, while X reads flat and runs short.",
+    "X": "copywriting",
+    "Y": "raw",
+    "winnerCond": "raw"
+  }
+}

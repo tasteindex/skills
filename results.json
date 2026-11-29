@@ -1,0 +1,770 @@
+{
+  "name": "Taste Index Industries skills index",
+  "description": "Public agent skills tested blind: the same model on the same 10 tasks, with and without the skill.",
+  "updated": "2026-11-29",
+  "license": "CC BY 4.0 (our results and images); each skill keeps its own licence",
+  "skills": [
+    {
+      "id": "frontend-slides",
+      "name": "frontend-slides",
+      "problem": "AI slide decks all look like the same dark template",
+      "useCase": "Slide decks",
+      "author": "Zara Zhang",
+      "repo": "https://github.com/zarazhangrui/frontend-slides",
+      "license": "MIT",
+      "githubStars": 33195,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add zarazhangrui/frontend-slides --skill frontend-slides",
+      "result": {
+        "wins": 20,
+        "judgements": 20,
+        "winRate": 100,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 10,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 10,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 15,
+          "with": 14
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0,
+          "with": 0
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/frontend-slides-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/frontend-slides-portrait-1080x1350.png",
+        "gif": "/skills/img/frontend-slides-before-after.gif"
+      }
+    },
+    {
+      "id": "impeccable",
+      "name": "impeccable",
+      "problem": "AI landing pages look generic and break on phones",
+      "useCase": "Landing page design",
+      "author": "Paul Bakaus",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "githubStars": 118925,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add pbakaus/impeccable --skill impeccable",
+      "result": {
+        "wins": 17,
+        "judgements": 20,
+        "winRate": 85,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 8,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 9,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 165
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.2
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/impeccable-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/impeccable-portrait-1080x1350.png",
+        "gif": "/skills/img/impeccable-before-after.gif"
+      }
+    },
+    {
+      "id": "humanizer",
+      "name": "humanizer",
+      "problem": "AI writing sounds like AI",
+      "useCase": "Plain, human writing",
+      "author": "Siqi Chen (blader)",
+      "repo": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "githubStars": 74965,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add blader/humanizer --skill humanizer",
+      "result": {
+        "wins": 16,
+        "judgements": 20,
+        "winRate": 80,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 8,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 8,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 50,
+          "with": 46
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0,
+          "with": 0.1
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/humanizer-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/humanizer-portrait-1080x1350.png",
+        "gif": "/skills/img/humanizer-before-after.gif"
+      }
+    },
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "problem": "Every AI-built page looks like the same template",
+      "useCase": "Landing page design",
+      "author": "Anthropic",
+      "repo": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "license": "Apache-2.0",
+      "githubStars": 202276,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add anthropics/skills --skill frontend-design",
+      "result": {
+        "wins": 15,
+        "judgements": 20,
+        "winRate": 75,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 8,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 7,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 147
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.4
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/frontend-design-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/frontend-design-portrait-1080x1350.png",
+        "gif": "/skills/img/frontend-design-before-after.gif"
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "problem": "AI UI lacks a real design system",
+      "useCase": "Landing page design",
+      "author": "Next Level Builder",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "githubStars": 155904,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
+      "result": {
+        "wins": 15,
+        "judgements": 20,
+        "winRate": 75,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 7,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 8,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 217
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.2
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/ui-ux-pro-max-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/ui-ux-pro-max-portrait-1080x1350.png",
+        "gif": "/skills/img/ui-ux-pro-max-before-after.gif"
+      }
+    },
+    {
+      "id": "unslop",
+      "name": "unslop",
+      "problem": "Vibecoded UI looks AI-made",
+      "useCase": "Landing page design",
+      "author": "heydamir",
+      "repo": "https://github.com/heydamir/unslop",
+      "license": "CC-BY-4.0",
+      "githubStars": 23524,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add heydamir/unslop --skill unslop",
+      "result": {
+        "wins": 14,
+        "judgements": 20,
+        "winRate": 70,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 7,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 7,
+            "n": 10
+          }
+        },
+        "verdict": "lives-up",
+        "stamp": "Recommended",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 175
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.5
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/unslop-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/unslop-portrait-1080x1350.png",
+        "gif": "/skills/img/unslop-before-after.gif"
+      }
+    },
+    {
+      "id": "copywriting",
+      "name": "copywriting (marketingskills)",
+      "problem": "Marketing copy from AI is vague and full of hype",
+      "useCase": "Marketing copy",
+      "author": "Corey Haines",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "githubStars": 63394,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add coreyhaines31/marketingskills --skill copywriting",
+      "result": {
+        "wins": 13,
+        "judgements": 20,
+        "winRate": 65,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 7,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 6,
+            "n": 10
+          }
+        },
+        "verdict": "partly",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 98,
+          "with": 103
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.3,
+          "with": 0.2
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/copywriting-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/copywriting-portrait-1080x1350.png",
+        "gif": "/skills/img/copywriting-before-after.gif"
+      }
+    },
+    {
+      "id": "i-have-adhd",
+      "name": "i-have-adhd",
+      "problem": "Answers bury the next step under too much text",
+      "useCase": "Short, direct answers",
+      "author": "Ayoub Ghriss",
+      "repo": "https://github.com/ayghri/i-have-adhd",
+      "license": "MIT",
+      "githubStars": 63006,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add ayghri/i-have-adhd --skill i-have-adhd",
+      "result": {
+        "wins": 13,
+        "judgements": 20,
+        "winRate": 65,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 8,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 5,
+            "n": 10
+          }
+        },
+        "verdict": "partly",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 384,
+          "with": 230
+        },
+        "madeUpDetailsPerOutput": {
+          "without": null,
+          "with": null
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/i-have-adhd-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/i-have-adhd-portrait-1080x1350.png",
+        "gif": "/skills/img/i-have-adhd-before-after.gif"
+      }
+    },
+    {
+      "id": "diagram-design",
+      "name": "diagram-design",
+      "problem": "AI diagrams look plain and cluttered",
+      "useCase": "Diagrams",
+      "author": "Cathryn Lavery",
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "license": "MIT",
+      "githubStars": 75405,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add cathrynlavery/diagram-design --skill diagram-design",
+      "result": {
+        "wins": 12,
+        "judgements": 20,
+        "winRate": 60,
+        "perJudge": {
+          "claude-opus-5-5": {
+            "w": 5,
+            "n": 10
+          },
+          "claude-fable-5-2": {
+            "w": 7,
+            "n": 10
+          }
+        },
+        "verdict": "partly",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 57,
+          "with": 43
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.1,
+          "with": 0
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/diagram-design-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/diagram-design-portrait-1080x1350.png",
+        "gif": "/skills/img/diagram-design-before-after.gif"
+      }
+    },
+    {
+      "id": "hallmark",
+      "name": "hallmark",
+      "problem": "AI design slop",
+      "useCase": "Landing page design",
+      "author": "Nutlope",
+      "repo": "https://github.com/Nutlope/hallmark",
+      "license": "MIT",
+      "githubStars": 62900,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add Nutlope/hallmark --skill hallmark",
+      "result": {
+        "wins": 10,
+        "judgements": 20,
+        "winRate": 50,
+        "perJudge": {
+          "claude-opus-5-5": {
+            "w": 6,
+            "n": 10
+          },
+          "claude-fable-5-2": {
+            "w": 4,
+            "n": 10
+          }
+        },
+        "verdict": "does-not-live-up",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 143
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.2
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/hallmark-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/hallmark-portrait-1080x1350.png",
+        "gif": "/skills/img/hallmark-before-after.gif"
+      }
+    },
+    {
+      "id": "caveman",
+      "name": "caveman",
+      "problem": "Answers use too many words",
+      "useCase": "Short, direct answers",
+      "author": "Julius Brussee",
+      "repo": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "githubStars": 123690,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add JuliusBrussee/caveman --skill caveman",
+      "result": {
+        "wins": 9,
+        "judgements": 20,
+        "winRate": 45,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 5,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 4,
+            "n": 10
+          }
+        },
+        "verdict": "does-not-live-up",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 384,
+          "with": 243
+        },
+        "madeUpDetailsPerOutput": {
+          "without": null,
+          "with": null
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/caveman-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/caveman-portrait-1080x1350.png",
+        "gif": "/skills/img/caveman-before-after.gif"
+      }
+    },
+    {
+      "id": "taste-skill",
+      "name": "taste-skill",
+      "problem": "AI-built front ends have no taste",
+      "useCase": "Landing page design",
+      "author": "Leonxlnx",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "githubStars": 122998,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add Leonxlnx/taste-skill --skill taste-skill",
+      "result": {
+        "wins": 9,
+        "judgements": 20,
+        "winRate": 45,
+        "perJudge": {
+          "claude-opus-5-5": {
+            "w": 5,
+            "n": 10
+          },
+          "claude-fable-5-2": {
+            "w": 4,
+            "n": 10
+          }
+        },
+        "verdict": "does-not-live-up",
+        "stamp": "Listed",
+        "note": null
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 162
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.1
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {
+        "landscape": "/skills/img/taste-skill-x-linkedin-1200x675.png",
+        "portrait": "/skills/img/taste-skill-portrait-1080x1350.png",
+        "gif": "/skills/img/taste-skill-before-after.gif"
+      }
+    },
+    {
+      "id": "apple-design",
+      "name": "apple-design (emilkowalski/skills)",
+      "problem": "Web motion and gestures feel stiff",
+      "useCase": "Landing page design",
+      "author": "Emil Kowalski",
+      "repo": "https://github.com/emilkowalski/skills",
+      "license": "MIT",
+      "githubStars": 61192,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add emilkowalski/skills --skill apple-design",
+      "result": {
+        "wins": 2,
+        "judgements": 20,
+        "winRate": 10,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 1,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 1,
+            "n": 10
+          }
+        },
+        "verdict": "not-a-fair-test",
+        "stamp": "Listed",
+        "note": "Built for motion and gesture UI, not static landing pages. Tested outside its main purpose, so not a fair verdict."
+      },
+      "checks": {
+        "avgWords": {
+          "without": 162,
+          "with": 145
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.4,
+          "with": 0.4
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {}
+    },
+    {
+      "id": "archify",
+      "name": "archify",
+      "problem": "Plans and codebases are hard to see at a glance",
+      "useCase": "Diagrams",
+      "author": "tt-a1i",
+      "repo": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0",
+      "githubStars": 101418,
+      "starsCheckedOn": "2026-11-29",
+      "install": "npx skills add tt-a1i/archify --skill archify",
+      "result": {
+        "wins": 0,
+        "judgements": 20,
+        "winRate": 0,
+        "perJudge": {
+          "claude-fable-5-2": {
+            "w": 0,
+            "n": 10
+          },
+          "claude-opus-5-5": {
+            "w": 0,
+            "n": 10
+          }
+        },
+        "verdict": "not-a-fair-test",
+        "stamp": "Listed",
+        "note": "Makes interactive diagram apps with a viewer, not a single shareable diagram. Our task favours the latter, so not a fair verdict."
+      },
+      "checks": {
+        "avgWords": {
+          "without": 57,
+          "with": 108
+        },
+        "madeUpDetailsPerOutput": {
+          "without": 0.1,
+          "with": 0.4
+        }
+      },
+      "test": {
+        "tasks": 10,
+        "generator": "claude-sonnet-5-5",
+        "judges": [
+          "claude-opus-5-5",
+          "claude-fable-5-2"
+        ],
+        "tested": "2026-11-29",
+        "method": "https://tasteindexindustries.com/skills/method/"
+      },
+      "images": {}
+    }
+  ]
+}

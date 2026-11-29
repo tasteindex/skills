@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/L01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has more distinctive, polished typography and a clearer booking path, while Y is stricter on facts but has a faded Book button, sparse sections and a mobile hero where the illustration collides with the text.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L01": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, polished layout with clear booking calls to action and a clean mobile view, while X's hero illustration overlaps the text on mobile and its nav Book button looks disabled.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's editorial type and red counter graphic look distinctive and work well on mobile, while X looks like a generic dark template and its mobile hero text has no left padding, though X does have the clearer booking button.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, polished editorial design and a clean mobile layout, while Y looks like a generic dark card template with hero text flush to the screen edge on mobile, though Y has the clearer booking button.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is more distinctive and polished with a fitting illustration and a real booking form, while Y's hero has overlapping, low-contrast text on desktop and mobile; X's blank nav button and 'any day' claim are smaller faults.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Version X has the more distinctive vineyard illustration and winery map, but its header overlaps the headline on desktop and mobile, while Version Y is clean, polished and easy to book from on both screens.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is clean and clear on desktop and mobile, while X's more distinctive design is undermined by the logo and Reserve button overlapping the hero headline, most visibly on mobile.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinctive, cohesive beach-sauna design with clear pricing and a real booking form, while Y's hero is visibly broken, with text crossing the colour bands and the sun circle covering the headline on mobile, despite X's blank nav button.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's custom climbing-wall illustration and hero showing price and hours make it more distinct and suited to a climbing gym than X's generic dark-and-orange template, despite a slight hero misalignment on desktop.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a distinctive drawn climbing-wall hero, clearer explanation of the offer and a header booking button, while X looks like a generic dark gym template.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X is more polished and distinctive, with a bread illustration, a clear day-by-day bake table, a prominent 6pm preorder callout and a clean mobile layout; Y is plainer, looks more like a template, and adds embellishment ('so they feel like a treat').",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinct, polished design with a loaf illustration, a clear day-by-day bake schedule and key facts in the hero, while X is clean but a generic template; neither invents facts.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a distinctive pod illustration, clear \"Book a float\" buttons and fuller navigation, while X has no booking action and its First-timers badge overlaps the card title, though Y adds a small unsupported line (\"Nothing to bring. Shower before and after your float\").",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a distinctive pod-themed design with clear 'Book a float' calls to action and clean mobile layout, while Y has no booking action, a generic template look and an overlapping badge, though X adds one small instruction not in the brief.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive and better-organised design, with its table drawing and facts table, while X is a generic centred template with a placeholder ticket button; Y's drawing shows 10 place settings against a '12 places' caption, which keeps the margin small.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinct, polished design with a custom table illustration and scannable fact list, while X is a generic centred template, though Y's illustration shows 10 places instead of 12 and its final button is weak.",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive design with its birch-and-stone illustration, a gift card visual and a clear \"Book a visit\" button in the header and hero, while Y is a generic centred card template with no booking button and adds an unsupported \"open every day\" claim.",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive look that suits a spa (an illustrated birch-and-stone hero, a clean price list and a styled gift card), a clear Book a visit button in the header and hero, and a solid mobile layout, while X is clean but looks like a generic centred template with no booking button; both add a small detail not in the brief ('open every day' in X, 'an afternoon in the sauna' gift card in Y).",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y looks more distinctive and better suited to a lake tour, with its boat-silhouette sunset illustration, refined serif type and clean spec table, and it sticks closer to the brief, while X is polished but more template-like (stat bar and card grids) and adds small embellishments like \"friends, couples and families\" and \"Small boat\".",
+    "X": "raw",
+    "Y": "unslop",
+    "winnerCond": "unslop"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, cohesive sunset illustration with a boat and sticks strictly to the brief, while Y looks more like a stat-strip-and-cards template, overlays hero text on the sun and reflection lines, and adds unsupported framing such as \"Small boat\" and \"friends, couples and families alike\".",
+    "X": "unslop",
+    "Y": "raw",
+    "winnerCond": "unslop"
+  }
+}

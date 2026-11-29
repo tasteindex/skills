@@ -1,0 +1,94 @@
+{
+  "copywriting/C03": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C02": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C04": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C01": {
+    "invented": [
+      "'You only need to book a date' implies nothing else is required (no time slot, no other items or fees); the brief only says booking is required"
+    ],
+    "wrong": [
+      "Heading 'One price, robes included' contradicts the brief's two prices ($89 weekdays / $109 weekends)"
+    ]
+  },
+  "copywriting/C05": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C10": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C06": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C07": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C09": {
+    "invented": [],
+    "wrong": []
+  },
+  "copywriting/C08": {
+    "invented": [
+      "Seating is at one long table (\"One long table\"); the brief does not specify the seating arrangement"
+    ],
+    "wrong": []
+  },
+  "raw/C01": {
+    "invented": [
+      "\"Arrive with nothing but yourself\" implies everything else a visitor needs (e.g. towels, swimwear, sandals) is provided, but the brief only says robes are included"
+    ],
+    "wrong": []
+  },
+  "raw/C03": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C02": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C04": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C05": {
+    "invented": [
+      "Gift cards can be used on any of our services (brief lists only massage, facials and the couples package)"
+    ],
+    "wrong": []
+  },
+  "raw/C07": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C06": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C08": {
+    "invented": [
+      "One long table (communal single-table seating format is not in the brief)"
+    ],
+    "wrong": []
+  },
+  "raw/C10": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/C09": {
+    "invented": [],
+    "wrong": []
+  }
+}

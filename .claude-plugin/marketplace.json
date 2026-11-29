@@ -1,0 +1,69 @@
+{
+  "name": "proven-skills",
+  "owner": {
+    "name": "Taste Index Industries",
+    "url": "https://tasteindexindustries.com/skills/"
+  },
+  "metadata": {
+    "description": "Agent skills that won blind before/after tests. Each entry points at the author's own repo."
+  },
+  "plugins": [
+    {
+      "name": "proven-skills",
+      "source": "./",
+      "description": "Find agent skills proven in blind tests, with win rates and install lines.",
+      "strict": false,
+      "skills": [
+        "./skills/proven-skills"
+      ]
+    },
+    {
+      "name": "frontend-slides",
+      "source": {
+        "source": "github",
+        "repo": "zarazhangrui/frontend-slides"
+      },
+      "description": "AI slide decks all look like the same dark template. Blind test: 20 of 20 wins (2026-11-29). By Zara Zhang, MIT."
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      },
+      "description": "AI landing pages look generic and break on phones. Blind test: 17 of 20 wins (2026-11-29). By Paul Bakaus, Apache-2.0."
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      },
+      "description": "AI writing sounds like AI. Blind test: 16 of 20 wins (2026-11-29). By Siqi Chen (blader), MIT."
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      },
+      "description": "Every AI-built page looks like the same template. Blind test: 15 of 20 wins (2026-11-29). By Anthropic, Apache-2.0."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      "description": "AI UI lacks a real design system. Blind test: 15 of 20 wins (2026-11-29). By Next Level Builder, MIT."
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      },
+      "description": "Vibecoded UI looks AI-made. Blind test: 14 of 20 wins (2026-11-29). By heydamir, CC-BY-4.0."
+    }
+  ]
+}

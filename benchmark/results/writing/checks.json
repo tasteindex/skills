@@ -1,0 +1,146 @@
+{
+  "humanizer/W01": {
+    "words": 35,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W02": {
+    "words": 34,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W03": {
+    "words": 61,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W04": {
+    "words": 39,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W05": {
+    "words": 55,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W06": {
+    "words": 49,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W07": {
+    "words": 51,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W08": {
+    "words": 44,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W09": {
+    "words": 46,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "humanizer/W10": {
+    "words": 49,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "game-changer"
+    ],
+    "unsupportedNumbers": []
+  },
+  "raw/W01": {
+    "words": 38,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W02": {
+    "words": 41,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W03": {
+    "words": 55,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W04": {
+    "words": 35,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W05": {
+    "words": 56,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W06": {
+    "words": 73,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W07": {
+    "words": 53,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W08": {
+    "words": 49,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  },
+  "raw/W09": {
+    "words": 48,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [
+      "truly"
+    ],
+    "unsupportedNumbers": []
+  },
+  "raw/W10": {
+    "words": 56,
+    "emDashes": 0,
+    "enDashes": 0,
+    "aiTells": [],
+    "unsupportedNumbers": []
+  }
+}

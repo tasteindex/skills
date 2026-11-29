@@ -1,0 +1,12 @@
+{"set":"slides","output":"html","instruction":"Make a 5-slide presentation as a single self-contained index.html in the current folder (inline CSS/JS, no external images; Google Fonts allowed). The first slide must be visible when the page opens. Use only the facts given; do not add numbers, quotes, names or claims that are not in the brief.","tasks":[
+{"id":"S01","brief":"Deck: 'Why we're opening a Nordic spa'. Facts: lakeside site 40 minutes north of the city; 3 saunas, 2 cold plunges, 1 hot pool; day pass $89 weekdays, $109 weekends; adults 18+; opening date June 1."},
+{"id":"S02","brief":"Deck: quarterly update for a 14-seat restaurant. Facts: Q3 covers 3,120; average spend $212; wine pairing take-up 41%; one new sous chef hired; next quarter goal: open Sundays."},
+{"id":"S03","brief":"Deck: pitch for a mobile sauna business to a beach town council. Facts: trailer holds 8; Sundays 8am-1pm drop-in $28; private hire $240 for 2 hours; asks for a permit to park at North Beach May to October."},
+{"id":"S04","brief":"Deck: onboarding for new front desk staff at an inn. Facts: check-in 3pm, check-out 11am; breakfast 7:30-10am; adults only; 2-night minimum on weekends; free bikes, sign the bike log."},
+{"id":"S05","brief":"Deck: climbing gym's plan for a kids programme. Facts: Saturdays 9-11am; ages 6-12; $18 per session; max 12 kids; 2 coaches; shoes included."},
+{"id":"S06","brief":"Deck: a bakery's case for a second location. Facts: sells out by 11am on weekends; 340 loaves a week; preorders grew from 40 to 110 a week this year; proposed site 1.2 km away; rent $2,400/month."},
+{"id":"S07","brief":"Deck: float studio results for first-time customers. Facts: 62% of first-timers book again within 30 days; most popular: 60-minute float; package of 3 for $180 is the top seller."},
+{"id":"S08","brief":"Deck: supper club year in review. Facts: 12 dinners; 144 guests; 5 courses each; waitlist 380 people; most requested dish: smoked trout."},
+{"id":"S09","brief":"Deck: day spa holiday gift card plan. Facts: gift cards from $50; last year holiday gift card sales $18,400; goal this year $25,000; email to 2,100 past guests on Dec 1."},
+{"id":"S10","brief":"Deck: boat tour safety briefing. Facts: life jackets under every seat; 20 guests max; stay seated while moving; no tours in lightning; the captain's instructions come first."}
+]}

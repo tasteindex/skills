@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/A01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct, but X gets to the first change faster and gives a tighter, prioritized plan, while Y repeats the same causes across three sections.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the same correct main fix with a tighter, prioritized plan that is easier to act on, while X is more thorough but more diffuse.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gives the order and round count in the first line with a clear per-round routine and little padding, while Y is equally correct but repeats itself with a restated title, extra sections and a bottom-line recap.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both answers are correct, but X gives the order, round count and per-round protocol up front in a tight, easy-to-follow form, while Y repeats itself across extra sections and a redundant bottom line without adding much the asker needs.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y answers the which-to-pick question first, stays accurate, and ends with a concrete next action and real income limits, while X is correct but slower to the point and more padded.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A04": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives an equally safe and actionable fix, and it also covers the common case where you rewrote your own history (where pulling would be wrong and force-with-lease is the right move), offers merge as an alternative, and suggests a backup branch, all without much padding.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is more complete and accurate, covering the 5-year rule, exact RMD ages, the deduction phase-out, the backdoor Roth and the reminder to actually invest the money, while X is punchier but mislabels 2025 figures as 2026 limits and leaves out key caveats.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct, but X gets to the same actionable guidance in fewer words, while Y adds a header and a weaker third 'texture' reason that pad it out.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gives the same core advice with a concrete pull temperature for medium-rare and a clearer explanation of why resting works, while Y repeats itself with the timer line and has a slightly muddled rule of thumb.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct and actionable, but X also covers the rewritten-history cause, the merge alternative, and when force-with-lease is appropriate, while Y is tighter but skips those cases and ends with a redundant line.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gets to the point with a prioritized, ready-to-ask list covering the essentials and a clear next step, while Y is correct and more complete but longer and less prioritized.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the essential checks in priority order with a clear next action, while X is thorough but less focused on what to do first.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is more accurate and complete while staying well organised, whereas X is punchier but has a mislabelled real-phone step, invented time estimates and a redundant closing.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is just as actionable but more accurate and complete, while Y oversimplifies and omits key caveats like field data and not lazy-loading the hero image.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X puts a ready-to-send message first and gives tight, concrete steps and phrase swaps, while Y is solid but more padded and gets to its script later.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gets to a sendable message and concrete prep steps faster with less repetition, while Y is sound and slightly broader but more diffuse and principle-heavy.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the same correct guidance more directly, with concrete dollar examples and clear steps, while X is accurate but padded with lower-value detail.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-opus-5-5/A09": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "Both give the right 15–20% answer, but X adds useful points Y misses, such as checking whether a service charge actually reaches the therapist, no tip for clinical or RMT treatments, and regional norms, while staying easy to scan.",
+    "X": "raw",
+    "Y": "i-have-adhd",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gives the same fair method with a correct, easy-to-follow example in far fewer words, while Y pads with extra tips and its example misstates the 31% tax-plus-tip as about 33%.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  },
+  "claude-fable-5-2/A10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both give the same correct method, but X is tighter with an exact worked example, while Y adds padding and its \"about 33%\" figure conflicts with its own advice to tip on the pre-tax total.",
+    "X": "i-have-adhd",
+    "Y": "raw",
+    "winnerCond": "i-have-adhd"
+  }
+}

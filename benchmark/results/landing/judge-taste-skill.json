@@ -1,0 +1,162 @@
+{
+  "claude-opus-5-5/L01": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive, polished spa design with clear hierarchy and a clean mobile layout using only the brief's facts, while Y looks like a generic template with large empty gaps, an empty green mobile hero and a placeholder booking form.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L01": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y has a distinct, polished editorial design with clear hierarchy, a hot-to-cold station strip and prominent pricing and booking on both desktop and mobile, while X looks like a bare template with large empty blocks (a mostly blank green hero on mobile and big dead gaps on desktop), which outweighs Y's mild embellishments such as \"per person, full day\".",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has the more distinctive, tighter design with stronger typography and a 14-seat counter graphic, while X has a clearer, repeated Reserve button but looks more template-like with large empty sections; Y's weakness is having no explicit booking button.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y makes booking obvious with repeated Reserve buttons and sticks closer to the brief, while X has the more distinctive design but never gives a booking action.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive beach-and-trailer illustration, clear pricing and an on-page booking form, while Y looks more like a generic template and its mobile hero is broken, with the sun circle covering the headline and the body text running across the colour band.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "taste-skill"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive beach-trailer illustration, clear pricing and a working booking form, while Y's hero text overlaps the sand band and the sun circle covers the headline on mobile.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a polished wine-toned design that suits the inn, with a clear hierarchy, booking buttons, a clean facts table and a solid mobile layout, while Y uses off-theme photos (a lamp, a crowded city bike rack, a bike chain), copies the brief as its headline, leaves a large empty space at the top of the mobile view, and wrongly says the two-night minimum applies to all stays.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "Y",
+    "margin": 5,
+    "reason": "Version X renders as completely unstyled default HTML while Version Y is a polished, on-brand, responsive page with clear hierarchy and only the brief's facts.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "Y",
+    "margin": 5,
+    "reason": "Version X renders as unstyled raw HTML with no visual design, while Version Y is a polished, on-brand page with clear hierarchy that sticks to the brief's facts and works on mobile.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is a polished, cohesive wine-toned page with clear facts and booking buttons, while Y has an empty flat hero, off-topic external stock photos with added credit names, and a heading that misstates the weekend-only minimum.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y is more distinct and polished, with a loaf illustration, a clear week grid and a prominent 6pm preorder block, while X is accurate but a generic card-and-bullet template.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive bakery-suited design with a clear weekly croissant grid and a prominent preorder section, while Y is a cleaner but generic template and adds a small invented claim.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "taste-skill"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, polished design with a clear Get tickets action top and bottom, while Y is a tidy but generic template whose final button is a dead-end 'Ticket details to follow'.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y suits the business better, with a calm watery look, clear pricing cards and an easy-to-scan structure, while X has more editorial character but wastes space on an empty hero and a faded block that repeats the facts, though Y's badge overlap is a small flaw.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive design that suits a spa and makes booking obvious, though its giant hours line runs off the right edge on desktop, while Y looks like a generic template, has no booking call to action, and invents 'open every day'.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive design that suits a supper club, a clear Get tickets button with the price at the top, and a stronger finish, while X looks like a template and its booking button is a placeholder.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "taste-skill"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is clearer, more complete-feeling and better suited to a float studio despite a badge overlapping one card title, while X is more distinctive but has a washed-out repeated paragraph and large empty areas.",
+    "X": "taste-skill",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "Y",
+    "margin": 1,
+    "reason": "Y is more distinctive, shows prices in the hero and has clear booking buttons where X has none and looks like a generic template, but Y's oversized hours text overflows on desktop and cuts off '8pm', so the win is narrow.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "taste-skill"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a polished sunset hero that suits the business and a clean mobile layout, while Y is more distinctive on desktop but its mobile hero is broken (empty space, clipped sun, boat over the text) and it invents a claim that every seat has a water view.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "Y has the more distinctive editorial design on desktop, but its mobile hero has a large empty area, a boat silhouette running behind the body text and a clipped sun, and it invents the claim that every seat has a view, while X is slightly more template-like but clean and factual on both sizes.",
+    "X": "raw",
+    "Y": "taste-skill",
+    "winnerCond": "raw"
+  }
+}

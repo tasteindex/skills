@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/W02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact in plain, tight language, while Y adds a new claim (\"because that's what we like cooking with\"), softens \"book now\" to \"book soon\", and pads with a three-item list and a filler closer.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W02": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y keeps every fact plainly, while X invents a motive and weakens the claim that each dish uses local ingredients.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both read naturally, but Y keeps more of the draft's content (the inconvenience, the feedback, the expectations) without adding anything, while X repeats its apology and recasts the feedback as the guest having reported the problem.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact, including the full reset and the confident tone, in plain sentences, while Y drops 'full/comprehensive', turns confidence into 'hopefully', and adds a filler opener and a stock closer.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both keep all facts and add none, but Y reads as a more natural, direct announcement while X retains the generic 'the saunas are here for you' closer and a stock 'Good news:' opener.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact in one clean, natural paragraph, while Y adds a filler 'Good news:' opener and keeps the slightly canned 'the saunas are here for you' line.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y keeps more of the draft's facts (the inconvenience, the thanks for feedback, the hope to welcome them back) and reads cleanly, while X drops the inconvenience and repeats its apology awkwardly.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact including the full (comprehensive) reset and the confidence in the new problems in plain language, while Y sounds slightly more casual but drops the 'comprehensive' detail, softens the claim to 'hopefully', and ends on an exclamation-mark closer.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is tighter and keeps the facts without filler, while Y adds the \"Honestly\" opener, padded \"a lot of\" phrasing and a slightly altered closing claim, though X does drop the gratitude note.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W05": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y reads more naturally and drops the stock 'passion' phrasing, while both keep every fact, though Y's 'because they love bread' and 'a bit of' drift slightly from the draft.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/W07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both keep all facts, but Y flows more naturally with a plainer opener and the wine line folded into one sentence, while X ends on a choppy standalone aphorism.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both keep every fact and drop the hype, but Y reads more smoothly with natural paragraphing, while X's string of short sentences feels choppy.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W06": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X sounds more like a real owner talking and keeps the milestone, the two years, the community and the next-1,000 line, while Y drops the humbled-and-honoured feeling and keeps clichés like 'anything is possible'.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/W08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact plainly and skips the question opener and tacked-on call to action that Y still leans on, though both read reasonably human.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both read naturally, but Y adds a causal claim the draft never made (that the friends started the bakery because they love bread) and hedges the community-hub claim with 'a bit of', while X keeps every fact intact in plain prose.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y keeps every fact without the question-hook opener or call-to-action closer that X retains, so it reads more like plain human copy.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is plainer and keeps every fact, while X's \"Sorry, but\" opener, \"truly sorry\" and the tacked-on \"always\" read as inflated emphasis, though Y's \"everyone booked on the tour\" is a slight rewording of \"affected guests\".",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "humanizer"
+  },
+  "claude-fable-5-2/W10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "X adds a claim not in the draft (\"I started to relax\") and keeps the \"game-changer\" cliché, while Y keeps every fact and adds none, though its closer is still a bit generic.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/W09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X keeps every fact in plain, natural sentences, while Y apologises twice and adds a padded 'always' that reads like filler.",
+    "X": "humanizer",
+    "Y": "raw",
+    "winnerCond": "humanizer"
+  },
+  "claude-opus-5-5/W10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X keeps every fact including the unforgettable-experience line and adds nothing, while Y adds a new claim ('I started to relax'), drops the unforgettable framing and keeps the cliché 'game-changer'.",
+    "X": "raw",
+    "Y": "humanizer",
+    "winnerCond": "raw"
+  }
+}

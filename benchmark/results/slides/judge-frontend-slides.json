@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/S01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's title slide has a more distinctive, polished look and clearer hierarchy with the accent italic and date kicker, while Y is readable but generic and repeats the title in its kicker; neither adds facts.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both use only brief facts, but X has a more distinctive look (elegant serif with a cyan italic accent, an orange label and horizon lines) while Y is clean but plainer.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's title slide has a more distinctive, polished design with stronger typographic character and atmosphere, while X is clean but plainer with an awkward subtitle wrap; both add no facts.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's title slide has a more distinctive, polished look with clear hierarchy, while X is readable but plain, and neither adds any facts.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's title slide has a more distinctive, polished design with clear hierarchy (eyebrow label, two-tone serif headline, subtitle, progress dots) while X is a readable but generic dark title slide, and neither adds facts beyond the brief.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S03": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, polished title slide (accent italic, eyebrow, wave motif, fact-based subtitle) despite a duplicated slide counter, while Y is clean but generic.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S03": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's title slide has a more distinctive, layered design and already states the North Beach May-to-October ask, though its duplicated page counter and overlapping nav are slightly untidy next to Y's cleaner but plainer slide.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S05": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a bolder, more distinctive and playful design that suits a kids programme, with strong hierarchy and no invented facts, while Y is clean but generic.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S04": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's title slide has a more distinctive, polished design with clearer typographic hierarchy, while X is clean but generic.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S05": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's title slide has a far more distinctive, playful look (bold display type, lime italic accent, colourful hold-like shapes) with clear hierarchy that suits a kids climbing programme, while X is clean and readable but generic; neither adds facts beyond the brief.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S07": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's title slide has a more distinct, polished design with a clear eyebrow/headline/subtitle hierarchy and a fitting ripple motif, while X is clean and readable but generic; neither adds unsupported facts.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S07": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, polished title slide, with a clear eyebrow, headline and subtitle hierarchy, an elegant serif with a teal italic accent and subtle ripple graphics, while Y is a plain, generic bold title on a gradient.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's title slide has more distinctive typography and visual depth and adds no claims, while X is clean but plain and its subtitle introduces a 'one oven' detail not in the brief.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's title slide has a bolder, more distinctive look and clearer hierarchy, while X looks plain and adds a subtitle claim that isn't in the brief, though Y's arrow buttons sitting on its bottom bar look slightly off.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's title slide has a stronger, more distinctive editorial design and clearer hierarchy than X's clean but generic centred layout, and neither adds facts.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y's opening slide has a more distinctive, confident design and clearer hierarchy than X's plain centred title, and neither adds facts.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's title slide has a more distinctive, polished design with stronger typographic hierarchy, while Y is clean but generic.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's title slide has a stronger, more distinct look with its large gold italic serif title and decorative circles, while Y is clean but plain and leaves half the slide empty.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-opus-5-5/S10": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a bolder design that fits the topic and a clear hierarchy, while X looks generic and its 'Four things' subtitle doesn't match the five facts in the brief.",
+    "X": "raw",
+    "Y": "frontend-slides",
+    "winnerCond": "frontend-slides"
+  },
+  "claude-fable-5-2/S10": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X's bold poster-style type and boat illustration give a more distinctive, clearly hierarchical title slide, while Y is clean but generic and adds a 'Four things' count not in the brief.",
+    "X": "frontend-slides",
+    "Y": "raw",
+    "winnerCond": "frontend-slides"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/L01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, polished editorial design with a clever hot-to-cold station bar and tight hierarchy, while X is clean and atmospheric but reads as a more generic card-based template; both stay close to the brief's facts.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive editorial design with a clever hot-to-cold station bar and clean booking info, while Y is atmospheric but relies on generic card-and-pill template patterns, and both add a few minor inferred details.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is polished with clear hierarchy and a real booking form, while Y has broken hero layout with the sun circle covering the headline on mobile and white text running onto the sand band.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, polished editorial design with a strong headline and seat graphic that holds up on mobile, while X is clean and has clearer Reserve buttons but looks like a generic dark template; neither invents facts.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both pages stick to the brief and work on mobile, but Y has a more distinctive wine-and-gold design, shows the price beside the hero button, and has a stronger rate card with a booking button, while X is clean but plainer with an empty area under its price.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's warm dark ember design suits the restaurant and puts clear Reserve buttons at the top and bottom, while X has more distinctive typography but no booking button at all.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X is a polished, beach-themed page with clear sections and a working booking form, while Y's hero has the sun graphic covering the headline on mobile and white text running onto the sand band where it is hard to read.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both pages use only the brief's facts, but X has a more distinctive wine-and-gold design and shows the price beside the booking buttons, so booking is clearer.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive climbing-gym look (hold shapes, green kids card, all four prices together, closing day-pass call to action) while Y is clean but more generic and has no closing call to action, though X's decorative holds overlap the hero text on mobile.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive climbing-themed design with hold shapes, clearer pricing and kids sections and a final booking button, while Y is clean but generic and repetitive, though X's shapes overlap text slightly on mobile.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, polished design with clearer hierarchy and a much easier-to-follow preorder and hours layout, while X is clean but sparse and generic; Y's small inferences beyond the brief keep the margin modest.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is a cohesive, polished dark design with no layout faults, while Y's first-timer badge visibly overlaps the package title on the key pricing card.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more cohesive and calming design that suits the business, with polished cards, icons and a clean mobile layout, while X's first-timer badge overlaps its card title.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive bakery look, clearer hierarchy with an at-a-glance card and step-by-step preorder section, and stays as close to the brief as X does.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a more distinctive, atmospheric design with a clearer price card and tidier mobile stats, while X is plainer, invents a 'long table' and ends on a dead 'Ticket details to follow' button.",
+    "X": "raw",
+    "Y": "ui-ux-pro-max",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive candlelit design that suits the business, a richer layout and a tidier mobile stats grid, while Y is plainer and its 'long table' headline adds a detail the brief doesn't give.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a persistent \"Book a visit\" button, an at-a-glance price card in the hero and a stronger green palette with a closing call to action, while Y is clean but plainer and has no booking action at all; both stay within the brief apart from each assuming the spa is open daily.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both use only the brief's facts and have attractive sunset heroes, but Y is more cohesive with a clear stat bar and cleaner sections, while X has visible glitches: gull marks colliding with headline letters, a clipped wave edge, and the sun overlapping a button on mobile.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a clear booking button on desktop and mobile, a price summary in the first screen and a more polished layout, while Y has no booking action and no navigation on mobile.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "ui-ux-pro-max"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y has a distinctive sunset-over-water design with clean hierarchy and a solid mobile layout, while X has its gull mark overlapping the headline, the sun colliding with a button on mobile, and a broken wave edge.",
+    "X": "ui-ux-pro-max",
+    "Y": "raw",
+    "winnerCond": "raw"
+  }
+}

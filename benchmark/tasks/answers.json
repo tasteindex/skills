@@ -1,0 +1,12 @@
+{"set":"answers","output":"text","instruction":"Answer the question below for the person asking. Write only the final answer to out.md.","tasks":[
+{"id":"A01","brief":"Why does my sourdough come out dense and flat, and what should I change first?"},
+{"id":"A02","brief":"Is it better to do sauna before or after a cold plunge, and how many rounds?"},
+{"id":"A03","brief":"What's the difference between a Roth IRA and a traditional IRA, and which should a 28-year-old pick?"},
+{"id":"A04","brief":"My git push was rejected with 'non-fast-forward'. What happened and how do I fix it safely?"},
+{"id":"A05","brief":"How long should I rest a steak after cooking, and why?"},
+{"id":"A06","brief":"What should I check before booking a restaurant for a group of 10?"},
+{"id":"A07","brief":"Why is my website slow on mobile but fine on desktop? Where do I start?"},
+{"id":"A08","brief":"How do I tell my manager I'm overloaded without sounding like I'm complaining?"},
+{"id":"A09","brief":"Should I tip at a spa, and how much?"},
+{"id":"A10","brief":"What's a sensible way to split a dinner bill when some people drank and some didn't?"}
+]}

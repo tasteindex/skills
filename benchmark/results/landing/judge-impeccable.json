@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/L01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y shows both prices at once, has a calm editorial look that suits a spa and a clear hot-to-cold station bar, while X's bolder illustrated hero is more distinctive but hides the $109 weekend price behind a toggle and has an awkward orange-to-dark break through its feature list.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L01": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's calm serif design suits a Nordic spa and shows both day-pass prices and the key facts clearly, while X is more distinctive but louder, hides the weekend price behind a toggle and has an awkward orange band break.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/L03": {
+    "winner": "X",
+    "margin": 4,
+    "reason": "X has a distinctive illustrated design, clean mobile layout and a real booking form, while Y's hero has text straddling the colour split and a circle overlapping the headline on mobile.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L03": {
+    "winner": "Y",
+    "margin": 4,
+    "reason": "Y looks distinct and suits the business, with a custom trailer drawing, a clear path to booking and a clean mobile layout, while X looks generic and has overlapping elements in its hero on mobile.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y's ember palette, big type and repeated Reserve buttons make it more distinctive and easier to book from on desktop and mobile, though 'faces the fire' is a small invented claim that X avoids.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L02": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive ember-toned design and clear repeated Reserve calls to action, while Y is elegant and slightly more faithful to the facts but offers no way to book.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X's serif, wine-toned design suits a small inn and is cleanly polished on desktop and mobile, while Y is more distinctive but feels off-tone for the business and has a map label overlap on mobile.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/L05": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a bold, climbing-hold visual identity that suits the gym and holds up on mobile, while Y is a generic dark template that repeats the intro lesson, has an awkward stat wrap on mobile, and adds the unstated claim 'Climb all day'.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X has a more distinctive, memorable design with a clear booking path and fact layout, while Y is elegant but reads as a generic luxury-hotel template, though X has minor map-alignment flaws.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L05": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive, climbing-specific design with clearer hierarchy and stays within the brief, while X is a generic dark template with repeated content and a mildly invented 'Climb all day' claim.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L06": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a far more distinctive, confident design with a useful weekly schedule and a prominent 6pm preorder deadline, while Y is clean but a generic cream-and-serif template that also calls Friday to Sunday 'weekends only'.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L06": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive design that suits the business, and its weekly shelf grid shows when croissants are available, while X looks like a generic template and adds a small invented claim about the croissants.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L07": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive water-themed design, a clear 'Book a float' call to action and strong mobile layout using only the brief's facts, though its desktop nav is partly covered by the artwork, while X is polished but generic and never offers a way to book.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L07": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X is more distinctive with prices and a clear booking button in the hero, despite a partly hidden nav link, while Y is a generic template with an overlapping badge and no booking call to action.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L08": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, polished design (table-for-twelve illustration, strong type and colour, clear three-step ticket flow) that holds up on mobile, while Y is a cleaner but generic centred template with a dead \"Ticket details to follow\" button and an invented \"long table\" detail.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L09": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a far more distinctive, on-brand design (birch-trunk hero, stacked stones, gift-card mock, large clear prices) and sticks to the brief, while Y is a clean but generic cream card template that also adds \"open every day\" and \"the whole day\", which the brief does not state; X's mobile hero is slightly busy behind the text but still readable.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L08": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a distinctive design that suits a supper club, with a custom table drawing and strong hierarchy that works on mobile, while X is clean but generic and ends on a weak placeholder button.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-fable-5-2/L10": {
+    "winner": "X",
+    "margin": 3,
+    "reason": "X has a more distinctive, polished sunset design with cleaner hierarchy and no overlap issues, while Y looks more like a template and its hero has the sun and reflection lines colliding with text.",
+    "X": "impeccable",
+    "Y": "raw",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L10": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a more distinctive look and fits the business better, with a boat-silhouette sunset hero and bold price cards, while X looks more like a template and its hero graphics overlap the text and button.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  },
+  "claude-opus-5-5/L09": {
+    "winner": "Y",
+    "margin": 3,
+    "reason": "Y has a distinctive birch-and-stone look that suits the business and a clear price list, while X is clean but looks like a generic template, and both stick closely to the brief's facts.",
+    "X": "raw",
+    "Y": "impeccable",
+    "winnerCond": "impeccable"
+  }
+}

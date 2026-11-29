@@ -1,0 +1,162 @@
+{
+  "claude-fable-5-2/A01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct and lead with extending bulk fermentation, but X gets to the point with a clear prioritized order and concrete cues, while Y repeats the same causes across three sections and its action list puts the starter check ahead of the fix it says to change first.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "caveman"
+  },
+  "claude-fable-5-2/A02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are correct and give the same core advice, but Y delivers the order, round count, timings and key cautions in a fraction of the length, while X repeats itself with a bottom line and extra sections that add little.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "caveman"
+  },
+  "claude-opus-5-5/A02": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the same correct order, round count, timings and safety notes as X but more directly and with less padding, making it easier to act on.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "caveman"
+  },
+  "claude-opus-5-5/A01": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is tighter and keeps a consistent first-second-then order that is easy to act on, while Y repeats itself and its step order contradicts its own advice to change bulk fermentation first.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "caveman"
+  },
+  "claude-opus-5-5/A03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y covers the same correct content in a clearer table and adds practical next steps that make it easier for a 28-year-old to act on.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A03": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are correct, but Y leads with the answer, includes the actual Roth income limits and a clear funding order, and has less padding, while X's table is nice but its tips are more generic.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "caveman"
+  },
+  "claude-fable-5-2/A04": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "Both are correct, but X's explicit `git pull --no-rebase` avoids the \"need to specify how to reconcile divergent branches\" error that Y's bare `git pull` hits on modern Git, and its clear steps and full sentences are easier to act on than Y's clipped wording, at the cost of a little extra length.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A05": {
+    "winner": "X",
+    "margin": 1,
+    "reason": "Both are correct and nearly identical in content, but X is slightly tighter and easier to act on, with a clear pull-temperature range and the tip to pour the resting juices back over, while Y adds a redundant heading and a little more prose.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "caveman"
+  },
+  "claude-opus-5-5/A04": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both are correct, but Y is clearer to follow and adds useful safety steps like merge abort and a backup branch.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A05": {
+    "winner": "Y",
+    "margin": 1,
+    "reason": "Both are equally correct and complete on timing, carryover, and tenting, but Y reads more clearly and naturally while X's choppy phrasing costs a little readability for only a minor extra tip.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y covers the same essentials plus useful extras (minimum spend, corkage, off-peak timing, who handles the bill) in a clearer grouping, while X is slightly tighter but includes a contradictory item and omits a few practical cost checks.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A06": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both cover the key checks, but Y is tighter and grouped by who to ask, and it adds practical items X misses (agreeing a budget, booking early, checking reviews for how the place handles groups).",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "caveman"
+  },
+  "claude-fable-5-2/A07": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y is clearer and more actionable, adding the throttling caveat, field-data-first advice, mobile-only checks, platform guidance and a 30-minute quick-win list, while X is correct but terser and written in clipped, less readable prose.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y covers the same core advice and adds practical scripts for new requests, a brushed-off manager and chronic overload, which makes it more useful without losing clarity.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A09": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the same correct guidance more tightly, adds a worked example and the no-tipping-policy and day-pass cases, and skips X's closing offer and looser padding.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "caveman"
+  },
+  "claude-opus-5-5/A07": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is clearer, adds useful context about mobile throttling and mobile-only problems, and gives a quick-win list, while Y's clipped style reads worse and lists a weak cause.",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "raw"
+  },
+  "claude-fable-5-2/A08": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Both give the same sound framing and a usable script, but Y adds actionable lines for situations X omits (being handed new work, a manager who brushes it off, chronic overload) without losing clarity, while X is tighter but repeats itself in its tips.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A09": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X gives the same core guidance more tightly, adds a worked example and the day-pass no-tip case, and is easier to act on, while Y is a bit wordier with a closing offer that adds nothing.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "caveman"
+  },
+  "claude-fable-5-2/A10": {
+    "winner": "X",
+    "margin": 2,
+    "reason": "X is internally consistent and includes a worked example that makes it easy to act on, while Y is tighter but its steps contradict each other on tax and tip (lumped into the food total in step 1, then split proportionally in step 4).",
+    "X": "raw",
+    "Y": "caveman",
+    "winnerCond": "raw"
+  },
+  "claude-opus-5-5/A10": {
+    "winner": "Y",
+    "margin": 2,
+    "reason": "Y gives the same core method with clearer steps and a worked numeric example that makes it easy to act on, while X's first step muddles the order by bundling tax and tip into the food total before adding drinks, though Y is somewhat padded and its example rounding is slightly loose.",
+    "X": "caveman",
+    "Y": "raw",
+    "winnerCond": "raw"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "frontend-design/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L03": {
+    "invented": [
+      "The water is steps from the door (the brief says it parks on a beach but makes no claim about distance to the water or that guests can walk into it)"
+    ],
+    "wrong": []
+  },
+  "frontend-design/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L06": {
+    "invented": [
+      "\"Today: sourdough and croissants\": the brief gives no current day, and croissants are only available Friday to Sunday, so this could mislead customers on Monday to Thursday"
+    ],
+    "wrong": []
+  },
+  "frontend-design/L09": {
+    "invented": [
+      "Gift cards work for any treatment on the menu"
+    ],
+    "wrong": []
+  },
+  "frontend-design/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "frontend-design/L08": {
+    "invented": [
+      "All 12 guests sit at one shared table ('12 at one table', 'Twelve people sit down together'); the brief gives the guest count but not the seating arrangement"
+    ],
+    "wrong": []
+  },
+  "raw/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/L03": {
+    "invented": [
+      "Towels can be rented at the time of booking ('Rent a towel when you book'); the brief only gives a $5 towel rental, not when or how it is arranged"
+    ],
+    "wrong": []
+  },
+  "raw/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/L01": {
+    "invented": [
+      "The hot pool is located on the lake (the brief says only that the spa is on a lake, not where the hot pool sits)"
+    ],
+    "wrong": []
+  },
+  "raw/L06": {
+    "invented": [],
+    "wrong": [
+      "Croissants described as 'baked on weekends only', but the brief says Friday to Sunday, and Friday is not usually part of the weekend (the label 'Friday to Sunday' beside it is correct)"
+    ]
+  },
+  "raw/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/L09": {
+    "invented": [
+      "Open every day (brief gives hours 10am-8pm but does not say the spa is open seven days a week)"
+    ],
+    "wrong": []
+  },
+  "raw/L08": {
+    "invented": [
+      "One long table (a single shared long table seating arrangement is not stated in the brief)"
+    ],
+    "wrong": []
+  },
+  "taste-skill/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "raw/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L03": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L06": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L04": {
+    "invented": [],
+    "wrong": [
+      "\"Six rooms for two nights or more\" implies a 2-night minimum on every stay; the brief sets the minimum only on weekends"
+    ]
+  },
+  "taste-skill/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L09": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "taste-skill/L08": {
+    "invented": [
+      "Seating is at one long shared table where all guests sit down together (the brief does not describe the table layout or communal seating)"
+    ],
+    "wrong": []
+  },
+  "hallmark/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L08": {
+    "invented": [
+      "All 12 guests are seated at one single shared table (the brief says 12 guests but never mentions a single table)"
+    ],
+    "wrong": []
+  },
+  "hallmark/L06": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L03": {
+    "invented": [
+      "Towels: 'Or bring your own' (the brief only says towels are a $5 rental; it never says guests may bring their own)"
+    ],
+    "wrong": []
+  },
+  "hallmark/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "hallmark/L09": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L06": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L02": {
+    "invented": [
+      "Every seat faces the fire (the brief does not describe the seating layout or any open fire or hearth)"
+    ],
+    "wrong": []
+  },
+  "impeccable/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L03": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L08": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "impeccable/L09": {
+    "invented": [
+      "Couples package massages are given side by side, with sauna access taken together (the brief lists only '2 massages + sauna access')"
+    ],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L03": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L06": {
+    "invented": [
+      "Preorder pickup from 7am / collect when the bakery opens (the brief gives no pickup time or pickup policy for preorders)"
+    ],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L09": {
+    "invented": [
+      "Open daily (the brief gives hours of 10am-8pm but does not say the spa is open every day)"
+    ],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "ui-ux-pro-max/L08": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L07": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L06": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L08": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L03": {
+    "invented": [
+      "Private hire includes exclusive use of 'the stretch of beach, just for your group' (the brief gives no beach exclusivity)",
+      "A swimsuit is 'the only thing you need to pack' (the brief only says to bring a swimsuit)"
+    ],
+    "wrong": []
+  },
+  "apple-design/L10": {
+    "invented": [],
+    "wrong": []
+  },
+  "apple-design/L09": {
+    "invented": [
+      "Open daily (brief gives hours 10am-8pm but does not say the spa is open every day)",
+      "\"What you see is what you pay\" (implies no taxes, fees or gratuity on top of listed prices, which the brief does not state)"
+    ],
+    "wrong": []
+  },
+  "unslop/L01": {
+    "invented": [],
+    "wrong": []
+  },
+  "unslop/L02": {
+    "invented": [],
+    "wrong": []
+  },
+  "unslop/L03": {
+    "invented": [
+      "Private hire is available any day"
+    ],
+    "wrong": []
+  },
+  "unslop/L05": {
+    "invented": [],
+    "wrong": []
+  },
+  "unslop/L04": {
+    "invented": [],
+    "wrong": []
+  },
+  "unslop/L06": {
+    "invented": [],
+    "wrong": [
+      "Hero line says 'croissants on the weekend', but the brief says Friday to Sunday. 'Weekend' usually means Saturday and Sunday, so this could lead a customer to think there are no croissants on Friday. The rest of the page correctly says Friday to Sunday."
+    ]
+  },
+  "unslop/L08": {
+    "invented": [
+      "Guests are seated together at a single table (\"one table\", \"around a single table\", \"Seated together at one table\")"
+    ],
+    "wrong": []
+  },
+  "unslop/L07": {
+    "invented": [
+      "\"Nothing to bring\" (brief only says shower and toiletries are provided; it says nothing about towels, swimwear, earplugs or other items)",
+      "\"Shower before and after your float\" (a pre- and post-float showering requirement is not in the brief)"
+    ],
+    "wrong": [
+      "\"If you have your hair dyed, book your float at least 2 hours after\" narrows the brief's rule (no booking within 2 hours of a hair dye appointment) to after the appointment only, which implies booking shortly before a dye appointment is fine"
+    ]
+  },
+  "unslop/L09": {
+    "invented": [
+      "Gift cards can be used for 'an afternoon in the sauna', which implies standalone sauna sessions. The brief only mentions sauna access as part of the couples package."
+    ],
+    "wrong": []
+  },
+  "unslop/L10": {
+    "invented": [],
+    "wrong": []
+  }
+}

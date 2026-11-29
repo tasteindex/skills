@@ -1,0 +1,8 @@
+{
+ "writing": "Which version reads more like a capable person wrote it, while keeping every fact from the draft and adding none? Penalise AI tells (filler openers, 'not just X but Y', inflated praise, rule-of-three padding, dashes used for drama, generic closers) and any added or dropped fact.",
+ "copy": "Which copy would a sharp marketer ship for this business: clear, specific, persuasive, uses the facts well, follows the format and length asked, and invents nothing? Penalise invented claims, hype words and vague benefits.",
+ "answers": "Which answer is more useful to the person asking: correct, gets to the point, easy to act on, no padding? Length only matters if it costs clarity or completeness.",
+ "landing": "Which page is the better landing page for this business: distinct, polished visual design that suits the business, clear hierarchy, easy to see what it is and how to book, works on mobile, and uses only the facts in the brief? Penalise generic template looks, broken layout, and invented facts.",
+ "diagrams": "Which diagram explains the content better as a diagram someone would share: correct structure, every fact from the brief and nothing added, easy to read at a glance, clean, polished visual design. Judge the diagram itself on the desktop screenshot; do not penalise a fixed-width diagram for how a phone browser crops it.",
+ "slides": "Which deck is better as a presentation someone would actually present: strong, distinct visual design, clear hierarchy, readable slides, uses the facts well and adds none. Judge the slides as slides on the desktop screenshot."
+}
