@@ -4,7 +4,7 @@
 
 ![frontend-slides: without the skill vs with it](https://tasteindexindustries.com/skills/img/frontend-slides-before-after.gif)
 
-Full results with before/after images: **[tasteindexindustries.com/skills](https://tasteindexindustries.com/skills/)** · JSON: [skills/index.json](https://tasteindexindustries.com/skills/index.json) · Method: [/skills/method](https://tasteindexindustries.com/skills/method/)
+Try every task side by side: **[tasteindexindustries.com/skills/try](https://tasteindexindustries.com/skills/try/)** · Full results with before/after images: **[tasteindexindustries.com/skills](https://tasteindexindustries.com/skills/)** · JSON: [skills/index.json](https://tasteindexindustries.com/skills/index.json) · Method: [/skills/method](https://tasteindexindustries.com/skills/method/)
 
 ## Install
 
@@ -20,22 +20,26 @@ Or add the marketplace in Claude Code (our skill plus every Recommended skill, e
 /plugin marketplace add tasteindex/skills
 ```
 
-## Results (tested 2026-11-29, claude-sonnet-5-5, judges claude-opus-5-5 + claude-fable-5-2)
+## Results (updated 2026-11-30, generator claude-sonnet-5-5, judges claude-opus-5-5 + claude-fable-5-2)
 
-| # | Skill | Problem it fixes | Stars | Blind wins | Lives up to it? | Install |
+| # | Skill | Problem it fixes | Popularity | Blind wins | Lives up to it? | Install |
 |---|---|---|---|---|---|---|
-| 1 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) by Zara Zhang | AI slide decks all look like the same dark template | 33k | 20/20 | Yes | `npx skills add zarazhangrui/frontend-slides --skill frontend-slides` |
-| 2 | [impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus | AI landing pages look generic and break on phones | 119k | 17/20 | Yes | `npx skills add pbakaus/impeccable --skill impeccable` |
-| 3 | [humanizer](https://github.com/blader/humanizer) by Siqi Chen (blader) | AI writing sounds like AI | 75k | 16/20 | Yes | `npx skills add blader/humanizer --skill humanizer` |
-| 4 | [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) by Anthropic | Every AI-built page looks like the same template | 202k | 15/20 | Yes | `npx skills add anthropics/skills --skill frontend-design` |
-| 5 | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder | AI UI lacks a real design system | 156k | 15/20 | Yes | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max` |
-| 6 | [unslop](https://github.com/heydamir/unslop) by heydamir | Vibecoded UI looks AI-made | 24k | 14/20 | Yes | `npx skills add heydamir/unslop --skill unslop` |
-| 7 | [copywriting (marketingskills)](https://github.com/coreyhaines31/marketingskills) by Corey Haines | Marketing copy from AI is vague and full of hype | 63k | 13/20 | Partly | `npx skills add coreyhaines31/marketingskills --skill copywriting` |
-| 8 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss | Answers bury the next step under too much text | 63k | 13/20 | Partly | `npx skills add ayghri/i-have-adhd --skill i-have-adhd` |
-| 9 | [diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery | AI diagrams look plain and cluttered | 75k | 12/20 | Partly | `npx skills add cathrynlavery/diagram-design --skill diagram-design` |
-| 10 | [hallmark](https://github.com/Nutlope/hallmark) by Nutlope | AI design slop | 63k | 10/20 | No | `npx skills add Nutlope/hallmark --skill hallmark` |
-| 11 | [caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee | Answers use too many words | 124k | 9/20 | No | `npx skills add JuliusBrussee/caveman --skill caveman` |
-| 12 | [taste-skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx | AI-built front ends have no taste | 123k | 9/20 | No | `npx skills add Leonxlnx/taste-skill --skill taste-skill` |
+| 1 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) by Zara Zhang | AI slide decks all look like the same dark template | 33k stars | 20/20 | Yes | `npx skills add zarazhangrui/frontend-slides --skill frontend-slides` |
+| 2 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) by op7418 (歸藏) | Web slide decks look flat and generic | 31k stars | 19/20 | Yes | `npx skills add op7418/guizang-ppt-skill --skill guizang-ppt-skill` |
+| 3 | [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) by Anthropic | AI posters look like clip-art templates | 202k stars | 18/20 | Yes | `npx skills add anthropics/skills --skill canvas-design` |
+| 4 | [impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus | AI landing pages look generic and break on phones | 119k stars | 17/20 | Yes | `npx skills add pbakaus/impeccable --skill impeccable` |
+| 5 | [huashu-design](https://github.com/alchaincyf/huashu-design) by alchaincyf (花叔) | AI prototypes and pages look unpolished | 31k stars | 15/18 | Yes | `npx skills add alchaincyf/huashu-design --skill huashu-design` |
+| 6 | [humanizer](https://github.com/blader/humanizer) by Siqi Chen (blader) | AI writing sounds like AI | 75k stars | 16/20 | Yes | `npx skills add blader/humanizer --skill humanizer` |
+| 7 | [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) by Anthropic | Every AI-built page looks like the same template | 202k stars | 15/20 | Yes | `npx skills add anthropics/skills --skill frontend-design` |
+| 8 | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder | AI UI lacks a real design system | 156k stars | 15/20 | Yes | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max` |
+| 9 | ["Less text, more diagrams" prompt (Copybook)](https://copybook.page/t/make-html-pages-you-get-at-a-glance) by Vox (Copybook) | Claude Code's HTML pages are a wall of text | 729 saves (Copybook) | 15/20 | Yes | [copy the prompt](https://copybook.page/t/make-html-pages-you-get-at-a-glance) |
+| 10 | [unslop](https://github.com/heydamir/unslop) by heydamir | Vibecoded UI looks AI-made | 24k stars | 14/20 | Yes | `npx skills add heydamir/unslop --skill unslop` |
+| 11 | [copywriting (marketingskills)](https://github.com/coreyhaines31/marketingskills) by Corey Haines | Marketing copy from AI is vague and full of hype | 63k stars | 13/20 | Partly | `npx skills add coreyhaines31/marketingskills --skill copywriting` |
+| 12 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss | Answers bury the next step under too much text | 63k stars | 13/20 | Partly | `npx skills add ayghri/i-have-adhd --skill i-have-adhd` |
+| 13 | [diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery | AI diagrams look plain and cluttered | 75k stars | 12/20 | Partly | `npx skills add cathrynlavery/diagram-design --skill diagram-design` |
+| 14 | [hallmark](https://github.com/Nutlope/hallmark) by Nutlope | AI design slop | 63k stars | 10/20 | No | `npx skills add Nutlope/hallmark --skill hallmark` |
+| 15 | [caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee | Answers use too many words | 124k stars | 9/20 | No | `npx skills add JuliusBrussee/caveman --skill caveman` |
+| 16 | [taste-skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx | AI-built front ends have no taste | 123k stars | 9/20 | No | `npx skills add Leonxlnx/taste-skill --skill taste-skill` |
 
 Yes = 70%+ of 20 blind judgements picked the skill. Partly = 51-69%. No = 50% or less. Recommended stamp = 70%+ overall and from each judge.
 

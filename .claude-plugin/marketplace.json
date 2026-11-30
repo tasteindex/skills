@@ -64,6 +64,30 @@
         "repo": "heydamir/unslop"
       },
       "description": "Vibecoded UI looks AI-made. Blind test: 14 of 20 wins (2026-11-29). By heydamir, CC-BY-4.0."
+    },
+    {
+      "name": "guizang-ppt",
+      "source": {
+        "source": "github",
+        "repo": "op7418/guizang-ppt-skill"
+      },
+      "description": "Web slide decks look flat and generic. Blind test: 19 of 20 wins (2026-11-30). By op7418 (歸藏), AGPL-3.0."
+    },
+    {
+      "name": "canvas-design",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      },
+      "description": "AI posters look like clip-art templates. Blind test: 18 of 20 wins (2026-11-30). By Anthropic, Apache-2.0."
+    },
+    {
+      "name": "huashu-design",
+      "source": {
+        "source": "github",
+        "repo": "alchaincyf/huashu-design"
+      },
+      "description": "AI prototypes and pages look unpolished. Blind test: 15 of 18 wins (2026-11-30). By alchaincyf (花叔), MIT."
     }
   ]
 }
