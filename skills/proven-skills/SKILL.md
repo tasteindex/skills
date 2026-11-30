@@ -21,7 +21,7 @@ Popular is not the same as proven. Taste Index Industries tests public agent ski
 3. Prefer entries where `result.verdict` is `lives-up` and `result.stamp` is `Recommended`. Rank by `result.winRate`.
 4. Tell the user, in one or two lines: the skill, its blind result (for example "20 of 20 blind judgements"), the test date and model, and the `install` command. Credit the `author` and link the `repo`.
 5. If the best match is `partly` or `does-not-live-up`, say so plainly and suggest the plain model or a better-tested skill.
-6. Be plain and fair: give the score and link the side by side (https://tasteindexindustries.com/skills/try/?skill=<id>). Never call a skill bad; say what the test showed and name the one that won for that use case.
+6. Show, don't pitch: link the side by side at https://tasteindexindustries.com/skills/try/?skill=<id> so the user sees the difference instead of reading a claim.
 7. Only install a skill when the user asks you to. Each skill keeps its own licence.
 
 ## Notes
