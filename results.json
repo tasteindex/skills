@@ -1,5 +1,5 @@
 {
-  "name": "Taste Index Industries skills index",
+  "name": "Taste Index skills index",
   "description": "Public agent skills tested blind: the same model on the same 10 tasks, with and without the skill.",
   "updated": "2026-11-30",
   "license": "CC BY 4.0 (our results and images); each skill keeps its own licence",
@@ -52,7 +52,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/frontend-slides-x-linkedin-1200x675.png",
@@ -108,7 +108,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-30",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     },
@@ -160,7 +160,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-30",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     },
@@ -212,7 +212,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/impeccable-x-linkedin-1200x675.png",
@@ -268,7 +268,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-30",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     },
@@ -320,7 +320,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/humanizer-x-linkedin-1200x675.png",
@@ -376,7 +376,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/frontend-design-x-linkedin-1200x675.png",
@@ -432,7 +432,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/ui-ux-pro-max-x-linkedin-1200x675.png",
@@ -489,7 +489,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-30",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     },
@@ -541,7 +541,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/unslop-x-linkedin-1200x675.png",
@@ -597,7 +597,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/copywriting-x-linkedin-1200x675.png",
@@ -653,7 +653,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/i-have-adhd-x-linkedin-1200x675.png",
@@ -709,7 +709,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/diagram-design-x-linkedin-1200x675.png",
@@ -765,7 +765,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/hallmark-x-linkedin-1200x675.png",
@@ -821,7 +821,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/caveman-x-linkedin-1200x675.png",
@@ -877,7 +877,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {
         "landscape": "/skills/img/taste-skill-x-linkedin-1200x675.png",
@@ -933,7 +933,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     },
@@ -985,7 +985,7 @@
           "claude-fable-5-2"
         ],
         "tested": "2026-11-29",
-        "method": "https://tasteindexindustries.com/skills/method/"
+        "method": "https://tasteindex.co/skills/method/"
       },
       "images": {}
     }

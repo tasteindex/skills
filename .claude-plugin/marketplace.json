@@ -1,8 +1,8 @@
 {
   "name": "proven-skills",
   "owner": {
-    "name": "Taste Index Industries",
-    "url": "https://tasteindexindustries.com/skills/"
+    "name": "Taste Index",
+    "url": "https://tasteindex.co/skills/"
   },
   "metadata": {
     "description": "Agent skills that won blind before/after tests. Each entry points at the author's own repo."

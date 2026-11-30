@@ -2,9 +2,9 @@
 
 **Popular is not the same as proven.** We test public agent skills blind: the same model does the same 10 tasks, once without the skill and once with it, and two judge models pick the better output without knowing which is which.
 
-![frontend-slides: without the skill vs with it](https://tasteindexindustries.com/skills/img/frontend-slides-before-after.gif)
+![frontend-slides: without the skill vs with it](https://tasteindex.co/skills/img/frontend-slides-before-after.gif)
 
-Try every task side by side: **[tasteindexindustries.com/skills/try](https://tasteindexindustries.com/skills/try/)** · Full results with before/after images: **[tasteindexindustries.com/skills](https://tasteindexindustries.com/skills/)** · JSON: [skills/index.json](https://tasteindexindustries.com/skills/index.json) · Method: [/skills/method](https://tasteindexindustries.com/skills/method/)
+Try every task side by side: **[tasteindex.co/skills/try](https://tasteindex.co/skills/try/)** · Full results with before/after images: **[tasteindex.co/skills](https://tasteindex.co/skills/)** · JSON: [skills/index.json](https://tasteindex.co/skills/index.json) · Method: [/skills/method](https://tasteindex.co/skills/method/)
 
 ## Install
 
@@ -59,4 +59,4 @@ Our results, images, tasks and the proven-skills skill: CC BY 4.0. Every listed 
 
 Skill authors: if a task was unfair to your skill, open an issue.
 
-Taste Index Industries · independent · nobody pays to be listed or tested.
+Taste Index · independent · nobody pays to be listed or tested.
