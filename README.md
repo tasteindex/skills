@@ -20,6 +20,10 @@ Or add the marketplace in Claude Code (our skill plus every Recommended skill, e
 /plugin marketplace add tasteindex/skills
 ```
 
+## Use it as a connector (MCP)
+
+Ask Claude, ChatGPT or Cursor "does this skill work?" and get the blind test result back. Add `https://skilldemo.ai/mcp` (no sign-in, read-only). Setup for each client: [mcp/README.md](mcp/README.md).
+
 ## Results (updated 2026-11-30, generator claude-sonnet-5-5, judges claude-opus-5-5 + claude-fable-5-2)
 
 | # | Skill | Problem it fixes | Popularity | Blind wins | Lives up to it? | Install |

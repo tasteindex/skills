@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "ai.skilldemo/skill-demo",
+  "title": "Skill Demo",
+  "description": "Blind before/after tests of popular AI agent skills: does a skill beat the plain model?",
+  "version": "1.0.0",
+  "websiteUrl": "https://skilldemo.ai/",
+  "remotes": [{ "type": "streamable-http", "url": "https://skilldemo.ai/mcp" }]
+}
