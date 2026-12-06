@@ -14,7 +14,8 @@
       "description": "Find agent skills proven in blind tests, with win rates and install lines.",
       "strict": false,
       "skills": [
-        "./skills/proven-skills"
+        "./skills/proven-skills",
+        "./skills/skill-demo-try"
       ]
     },
     {
