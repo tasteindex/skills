@@ -9,7 +9,7 @@ metadata:
 
 # Skill Demo: try a skill on your own task
 
-Many skills don't beat the plain model. Of the 49 skills Skill Demo has tested in full (Dec 2026), 20 clearly beat plain Claude. This skill lets the user see for themselves, on their own task, before they install anything.
+Many popular skills don't clearly beat the plain model. Skill Demo publishes the current count on its home page (https://skilldemo.ai/), updated with every nightly test run. This skill lets the user see for themselves, on their own task, before they install anything.
 
 ## When to use
 - The user names a skill (repo URL, `owner/repo`, skills.sh link, or a folder with a SKILL.md) and wants to know if it helps.
