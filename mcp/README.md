@@ -12,8 +12,10 @@ Look up blind before/after test results for popular AI agent skills (SKILL.md) f
 | `search_skills` | Find tested skills by name, GitHub repo, task or use case: verdict, blind win rate, install command, plus popular skills not tested yet |
 | `get_skill` | One skill's full result by id, with a link to the side-by-side outputs |
 | `best_skills` | Top tested skills for a use case (call with no use case to list them) |
+| `recommend_skill` | Describe a task in plain words; get the best tested skill for it, or advice to skip because no tested skill beats the bare model yet |
+| `compare_skills` | Two skills side by side (id, name or GitHub repo): verdict, win rate, test tier, and which tested better |
 
-All three are read-only and annotated `readOnlyHint: true`, `destructiveHint: false`.
+All five are read-only and annotated `readOnlyHint: true`, `destructiveHint: false`.
 
 ## Connect
 
@@ -33,6 +35,8 @@ All three are read-only and annotated `readOnlyHint: true`, `destructiveHint: fa
 - "Does the humanizer skill actually work?"
 - "What's the best skill for slide decks?"
 - "Is anthropics/skills frontend-design worth installing?"
+- "Which skill should I use to make a pitch deck?"
+- "Compare humanizer and sepia."
 
 ## Data and privacy
 
