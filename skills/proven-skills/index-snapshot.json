@@ -1,993 +1,3612 @@
 {
-  "name": "Taste Index skills index",
-  "description": "Public agent skills tested blind: the same model on the same 10 tasks, with and without the skill.",
-  "updated": "2026-11-30",
-  "license": "CC BY 4.0 (our results and images); each skill keeps its own licence",
-  "skills": [
-    {
-      "id": "frontend-slides",
-      "name": "frontend-slides",
-      "problem": "AI slide decks all look like the same dark template",
-      "useCase": "Slide decks",
-      "author": "Zara Zhang",
-      "repo": "https://github.com/zarazhangrui/frontend-slides",
-      "license": "MIT",
-      "githubStars": 33195,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add zarazhangrui/frontend-slides --skill frontend-slides",
-      "result": {
-        "wins": 20,
-        "judgements": 20,
-        "winRate": 100,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 10,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 10,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 15,
-          "with": 14
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0,
-          "with": 0
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/frontend-slides-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/frontend-slides-portrait-1080x1350.png",
-        "gif": "/skills/img/frontend-slides-before-after.gif"
-      }
-    },
-    {
-      "id": "guizang-ppt",
-      "name": "guizang-ppt-skill",
-      "problem": "Web slide decks look flat and generic",
-      "useCase": "Slide decks",
-      "author": "op7418 (歸藏)",
-      "repo": "https://github.com/op7418/guizang-ppt-skill",
-      "license": "AGPL-3.0",
-      "githubStars": 30608,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add op7418/guizang-ppt-skill --skill guizang-ppt-skill",
-      "result": {
-        "wins": 19,
-        "judgements": 20,
-        "winRate": 95,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 10,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 9,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 15,
-          "with": 127
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0,
-          "with": 0.1
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-30",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    },
-    {
-      "id": "canvas-design",
-      "name": "canvas-design",
-      "problem": "AI posters look like clip-art templates",
-      "useCase": "Posters",
-      "author": "Anthropic",
-      "repo": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-      "license": "Apache-2.0",
-      "githubStars": 202276,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add anthropics/skills --skill canvas-design",
-      "result": {
-        "wins": 18,
-        "judgements": 20,
-        "winRate": 90,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 9,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 9,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 0,
-          "with": 0
-        },
-        "madeUpDetailsPerOutput": {
-          "without": null,
-          "with": null
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-30",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    },
-    {
-      "id": "impeccable",
-      "name": "impeccable",
-      "problem": "AI landing pages look generic and break on phones",
-      "useCase": "Landing page design",
-      "author": "Paul Bakaus",
-      "repo": "https://github.com/pbakaus/impeccable",
-      "license": "Apache-2.0",
-      "githubStars": 118925,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add pbakaus/impeccable --skill impeccable",
-      "result": {
-        "wins": 17,
-        "judgements": 20,
-        "winRate": 85,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 8,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 9,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 165
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.2
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/impeccable-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/impeccable-portrait-1080x1350.png",
-        "gif": "/skills/img/impeccable-before-after.gif"
-      }
-    },
-    {
-      "id": "huashu-design",
-      "name": "huashu-design",
-      "problem": "AI prototypes and pages look unpolished",
-      "useCase": "Landing page design",
-      "author": "alchaincyf (花叔)",
-      "repo": "https://github.com/alchaincyf/huashu-design",
-      "license": "MIT",
-      "githubStars": 31228,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add alchaincyf/huashu-design --skill huashu-design",
-      "result": {
-        "wins": 15,
-        "judgements": 18,
-        "winRate": 83,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 9
-          },
-          "claude-opus-5-5": {
-            "w": 8,
-            "n": 9
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 205
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.6
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-30",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    },
-    {
-      "id": "humanizer",
-      "name": "humanizer",
-      "problem": "AI writing sounds like AI",
-      "useCase": "Plain, human writing",
-      "author": "Siqi Chen (blader)",
-      "repo": "https://github.com/blader/humanizer",
-      "license": "MIT",
-      "githubStars": 74965,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add blader/humanizer --skill humanizer",
-      "result": {
-        "wins": 16,
-        "judgements": 20,
-        "winRate": 80,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 8,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 8,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 50,
-          "with": 46
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0,
-          "with": 0.1
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/humanizer-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/humanizer-portrait-1080x1350.png",
-        "gif": "/skills/img/humanizer-before-after.gif"
-      }
-    },
-    {
-      "id": "frontend-design",
-      "name": "frontend-design",
-      "problem": "Every AI-built page looks like the same template",
-      "useCase": "Landing page design",
-      "author": "Anthropic",
-      "repo": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
-      "license": "Apache-2.0",
-      "githubStars": 202276,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add anthropics/skills --skill frontend-design",
-      "result": {
-        "wins": 15,
-        "judgements": 20,
-        "winRate": 75,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 8,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 7,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 147
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.4
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/frontend-design-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/frontend-design-portrait-1080x1350.png",
-        "gif": "/skills/img/frontend-design-before-after.gif"
-      }
-    },
-    {
-      "id": "ui-ux-pro-max",
-      "name": "ui-ux-pro-max",
-      "problem": "AI UI lacks a real design system",
-      "useCase": "Landing page design",
-      "author": "Next Level Builder",
-      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "license": "MIT",
-      "githubStars": 155904,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
-      "result": {
-        "wins": 15,
-        "judgements": 20,
-        "winRate": 75,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 8,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 217
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.2
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/ui-ux-pro-max-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/ui-ux-pro-max-portrait-1080x1350.png",
-        "gif": "/skills/img/ui-ux-pro-max-before-after.gif"
-      }
-    },
-    {
-      "id": "more-diagrams-prompt",
-      "name": "\"Less text, more diagrams\" prompt (Copybook)",
-      "problem": "Claude Code's HTML pages are a wall of text",
-      "useCase": "Explainer pages",
-      "author": "Vox (Copybook)",
-      "repo": "https://copybook.page/t/make-html-pages-you-get-at-a-glance",
-      "license": "prompt, linked only",
-      "githubStars": null,
-      "saves": 729,
-      "kind": "prompt",
-      "starsCheckedOn": "2026-11-29",
-      "install": "Copy the prompt from https://copybook.page/t/make-html-pages-you-get-at-a-glance",
-      "result": {
-        "wins": 15,
-        "judgements": 20,
-        "winRate": 75,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 8,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 143,
-          "with": 184
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.2,
-          "with": 0.5
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-30",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    },
-    {
-      "id": "unslop",
-      "name": "unslop",
-      "problem": "Vibecoded UI looks AI-made",
-      "useCase": "Landing page design",
-      "author": "heydamir",
-      "repo": "https://github.com/heydamir/unslop",
-      "license": "CC-BY-4.0",
-      "githubStars": 23524,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add heydamir/unslop --skill unslop",
-      "result": {
-        "wins": 14,
-        "judgements": 20,
-        "winRate": 70,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 7,
-            "n": 10
-          }
-        },
-        "verdict": "lives-up",
-        "stamp": "Recommended",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 175
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.5
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/unslop-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/unslop-portrait-1080x1350.png",
-        "gif": "/skills/img/unslop-before-after.gif"
-      }
-    },
-    {
-      "id": "copywriting",
-      "name": "copywriting (marketingskills)",
-      "problem": "Marketing copy from AI is vague and full of hype",
-      "useCase": "Marketing copy",
-      "author": "Corey Haines",
-      "repo": "https://github.com/coreyhaines31/marketingskills",
-      "license": "MIT",
-      "githubStars": 63394,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add coreyhaines31/marketingskills --skill copywriting",
-      "result": {
-        "wins": 13,
-        "judgements": 20,
-        "winRate": 65,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 6,
-            "n": 10
-          }
-        },
-        "verdict": "partly",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 98,
-          "with": 103
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.3,
-          "with": 0.2
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/copywriting-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/copywriting-portrait-1080x1350.png",
-        "gif": "/skills/img/copywriting-before-after.gif"
-      }
-    },
-    {
-      "id": "i-have-adhd",
-      "name": "i-have-adhd",
-      "problem": "Answers bury the next step under too much text",
-      "useCase": "Short, direct answers",
-      "author": "Ayoub Ghriss",
-      "repo": "https://github.com/ayghri/i-have-adhd",
-      "license": "MIT",
-      "githubStars": 63006,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add ayghri/i-have-adhd --skill i-have-adhd",
-      "result": {
-        "wins": 13,
-        "judgements": 20,
-        "winRate": 65,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 8,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 5,
-            "n": 10
-          }
-        },
-        "verdict": "partly",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 384,
-          "with": 230
-        },
-        "madeUpDetailsPerOutput": {
-          "without": null,
-          "with": null
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/i-have-adhd-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/i-have-adhd-portrait-1080x1350.png",
-        "gif": "/skills/img/i-have-adhd-before-after.gif"
-      }
-    },
-    {
-      "id": "diagram-design",
-      "name": "diagram-design",
-      "problem": "AI diagrams look plain and cluttered",
-      "useCase": "Diagrams",
-      "author": "Cathryn Lavery",
-      "repo": "https://github.com/cathrynlavery/diagram-design",
-      "license": "MIT",
-      "githubStars": 75405,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add cathrynlavery/diagram-design --skill diagram-design",
-      "result": {
-        "wins": 12,
-        "judgements": 20,
-        "winRate": 60,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 5,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 7,
-            "n": 10
-          }
-        },
-        "verdict": "partly",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 57,
-          "with": 43
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.1,
-          "with": 0
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/diagram-design-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/diagram-design-portrait-1080x1350.png",
-        "gif": "/skills/img/diagram-design-before-after.gif"
-      }
-    },
-    {
-      "id": "hallmark",
-      "name": "hallmark",
-      "problem": "AI design slop",
-      "useCase": "Landing page design",
-      "author": "Nutlope",
-      "repo": "https://github.com/Nutlope/hallmark",
-      "license": "MIT",
-      "githubStars": 62900,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add Nutlope/hallmark --skill hallmark",
-      "result": {
-        "wins": 10,
-        "judgements": 20,
-        "winRate": 50,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 6,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 4,
-            "n": 10
-          }
-        },
-        "verdict": "does-not-live-up",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 143
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.2
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/hallmark-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/hallmark-portrait-1080x1350.png",
-        "gif": "/skills/img/hallmark-before-after.gif"
-      }
-    },
-    {
-      "id": "caveman",
-      "name": "caveman",
-      "problem": "Answers use too many words",
-      "useCase": "Short, direct answers",
-      "author": "Julius Brussee",
-      "repo": "https://github.com/JuliusBrussee/caveman",
-      "license": "Apache-2.0",
-      "githubStars": 123690,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add JuliusBrussee/caveman --skill caveman",
-      "result": {
-        "wins": 9,
-        "judgements": 20,
-        "winRate": 45,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 5,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 4,
-            "n": 10
-          }
-        },
-        "verdict": "does-not-live-up",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 384,
-          "with": 243
-        },
-        "madeUpDetailsPerOutput": {
-          "without": null,
-          "with": null
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/caveman-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/caveman-portrait-1080x1350.png",
-        "gif": "/skills/img/caveman-before-after.gif"
-      }
-    },
-    {
-      "id": "taste-skill",
-      "name": "taste-skill",
-      "problem": "AI-built front ends have no taste",
-      "useCase": "Landing page design",
-      "author": "Leonxlnx",
-      "repo": "https://github.com/Leonxlnx/taste-skill",
-      "license": "MIT",
-      "githubStars": 122998,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add Leonxlnx/taste-skill --skill taste-skill",
-      "result": {
-        "wins": 9,
-        "judgements": 20,
-        "winRate": 45,
-        "perJudge": {
-          "claude-opus-5-5": {
-            "w": 5,
-            "n": 10
-          },
-          "claude-fable-5-2": {
-            "w": 4,
-            "n": 10
-          }
-        },
-        "verdict": "does-not-live-up",
-        "stamp": "Listed",
-        "note": null
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 162
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.1
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {
-        "landscape": "/skills/img/taste-skill-x-linkedin-1200x675.png",
-        "portrait": "/skills/img/taste-skill-portrait-1080x1350.png",
-        "gif": "/skills/img/taste-skill-before-after.gif"
-      }
-    },
-    {
-      "id": "apple-design",
-      "name": "apple-design (emilkowalski/skills)",
-      "problem": "Web motion and gestures feel stiff",
-      "useCase": "Landing page design",
-      "author": "Emil Kowalski",
-      "repo": "https://github.com/emilkowalski/skills",
-      "license": "MIT",
-      "githubStars": 61192,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add emilkowalski/skills --skill apple-design",
-      "result": {
-        "wins": 2,
-        "judgements": 20,
-        "winRate": 10,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 1,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 1,
-            "n": 10
-          }
-        },
-        "verdict": "not-a-fair-test",
-        "stamp": "Listed",
-        "note": "Built for motion and gesture UI, not static landing pages. Tested outside its main purpose, so not a fair verdict."
-      },
-      "checks": {
-        "avgWords": {
-          "without": 162,
-          "with": 145
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.4,
-          "with": 0.4
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    },
-    {
-      "id": "archify",
-      "name": "archify",
-      "problem": "Plans and codebases are hard to see at a glance",
-      "useCase": "Diagrams",
-      "author": "tt-a1i",
-      "repo": "https://github.com/tt-a1i/archify",
-      "license": "Apache-2.0",
-      "githubStars": 101418,
-      "kind": "skill",
-      "starsCheckedOn": "2026-11-29",
-      "install": "npx skills add tt-a1i/archify --skill archify",
-      "result": {
-        "wins": 0,
-        "judgements": 20,
-        "winRate": 0,
-        "perJudge": {
-          "claude-fable-5-2": {
-            "w": 0,
-            "n": 10
-          },
-          "claude-opus-5-5": {
-            "w": 0,
-            "n": 10
-          }
-        },
-        "verdict": "not-a-fair-test",
-        "stamp": "Listed",
-        "note": "Makes interactive diagram apps with a viewer, not a single shareable diagram. Our task favours the latter, so not a fair verdict."
-      },
-      "checks": {
-        "avgWords": {
-          "without": 57,
-          "with": 108
-        },
-        "madeUpDetailsPerOutput": {
-          "without": 0.1,
-          "with": 0.4
-        }
-      },
-      "test": {
-        "tasks": 10,
-        "generator": "claude-sonnet-5-5",
-        "judges": [
-          "claude-opus-5-5",
-          "claude-fable-5-2"
-        ],
-        "tested": "2026-11-29",
-        "method": "https://tasteindex.co/skills/method/"
-      },
-      "images": {}
-    }
-  ]
+ "name": "Skill Demo skills index (full tests)",
+ "description": "Agent skills tested blind on Skill Demo: the same model on the same tasks, with and without the skill. Full tests only; quick tests and every page are at https://skilldemo.ai/skills/.",
+ "source": "https://skilldemo.ai/skills/index.json",
+ "updated": "2026-12-16",
+ "fullTests": 180,
+ "quickTests": 874,
+ "license": "CC BY 4.0 (our results); each skill keeps its own licence",
+ "verdicts": "lives-up = 70%+ of blind judgements picked the skill; partly = 51-69%; does-not-live-up = 50% or less",
+ "skills": [
+  {
+   "id": "frontend-slides",
+   "name": "frontend-slides",
+   "useCase": "Slide decks",
+   "problem": "AI slide decks all look like the same dark template",
+   "author": "Zara Zhang",
+   "repo": "https://github.com/zarazhangrui/frontend-slides",
+   "license": "MIT",
+   "install": "npx skills add zarazhangrui/frontend-slides --skill frontend-slides",
+   "page": "https://skilldemo.ai/skills/frontend-slides/",
+   "result": {
+    "wins": 20,
+    "judgements": 20,
+    "winRate": 100,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "one-pager",
+   "name": "one-pager (effective-html)",
+   "useCase": "Explainer pages",
+   "problem": "Ideas shared with teammates in too many words",
+   "author": "plannotator",
+   "repo": "https://github.com/plannotator/effective-html",
+   "license": "MIT",
+   "install": "npx skills add plannotator/effective-html --skill one-pager",
+   "page": "https://skilldemo.ai/skills/one-pager/",
+   "result": {
+    "wins": 20,
+    "judgements": 20,
+    "winRate": 100,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ui-design-uizze",
+   "name": "ui-design",
+   "useCase": "Landing page design",
+   "problem": "Interfaces look generic and fail basic usability",
+   "author": "uizze",
+   "repo": "https://github.com/uizze/uizze",
+   "license": "MIT",
+   "install": "npx skills add uizze/uizze --skill ui-design",
+   "page": "https://skilldemo.ai/skills/ui-design-uizze/",
+   "result": {
+    "wins": 20,
+    "judgements": 20,
+    "winRate": 100,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "interface-design",
+   "name": "interface-design",
+   "useCase": "Landing page design",
+   "problem": "Dashboards and admin panels look generic and unfinished",
+   "author": "dammyjay93",
+   "repo": "https://github.com/dammyjay93/interface-design",
+   "license": "MIT",
+   "install": "npx skills add dammyjay93/interface-design --skill interface-design",
+   "page": "https://skilldemo.ai/skills/interface-design/",
+   "result": {
+    "wins": 20,
+    "judgements": 20,
+    "winRate": 100,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "prove-it",
+   "name": "prove-it",
+   "useCase": "Working in a codebase",
+   "problem": "Claims of done that were never checked",
+   "author": "DeadInternetStudios",
+   "repo": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "license": "MIT",
+   "install": "npx skills add DeadInternetStudios/100x-engineer-skill --skill prove-it",
+   "page": "https://skilldemo.ai/skills/prove-it/",
+   "result": {
+    "wins": 10,
+    "judgements": 10,
+    "winRate": 100,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "guizang-ppt",
+   "name": "guizang-ppt-skill",
+   "useCase": "Slide decks",
+   "problem": "Web slide decks look flat and generic",
+   "author": "op7418 (歸藏)",
+   "repo": "https://github.com/op7418/guizang-ppt-skill",
+   "license": "AGPL-3.0",
+   "install": "npx skills add op7418/guizang-ppt-skill --skill guizang-ppt-skill",
+   "page": "https://skilldemo.ai/skills/guizang-ppt/",
+   "result": {
+    "wins": 19,
+    "judgements": 20,
+    "winRate": 95,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "more-diagrams-prompt",
+   "name": "\"Less text, more diagrams\" prompt (Copybook)",
+   "useCase": "Explainer pages",
+   "problem": "Claude Code's HTML pages are a wall of text",
+   "author": "Vox (Copybook)",
+   "repo": "https://copybook.page/t/make-html-pages-you-get-at-a-glance",
+   "license": "prompt, linked only",
+   "install": "Copy the prompt from https://copybook.page/t/make-html-pages-you-get-at-a-glance",
+   "page": "https://skilldemo.ai/skills/more-diagrams-prompt/",
+   "result": {
+    "wins": 19,
+    "judgements": 20,
+    "winRate": 95,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "design",
+   "name": "design",
+   "useCase": "Landing page design",
+   "problem": "Visual identity and UI lacking coherent system",
+   "author": "jeremylongshore",
+   "repo": "https://github.com/jeremylongshore/tons-of-skills-marketplace",
+   "license": "MIT",
+   "install": "npx skills add jeremylongshore/tons-of-skills-marketplace --skill design",
+   "page": "https://skilldemo.ai/skills/design/",
+   "result": {
+    "wins": 19,
+    "judgements": 20,
+    "winRate": 95,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ui-tw93",
+   "name": "ui",
+   "useCase": "Landing page design",
+   "problem": "Interfaces look generic and visually unpolished",
+   "author": "tw93",
+   "repo": "https://github.com/tw93/Waza",
+   "license": "MIT",
+   "install": "npx skills add tw93/Waza --skill ui",
+   "page": "https://skilldemo.ai/skills/ui-tw93/",
+   "result": {
+    "wins": 19,
+    "judgements": 20,
+    "winRate": 95,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "canvas-design",
+   "name": "canvas-design",
+   "useCase": "Posters",
+   "problem": "AI posters look like clip-art templates",
+   "author": "Anthropic",
+   "repo": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+   "license": "Apache-2.0",
+   "install": "npx skills add anthropics/skills --skill canvas-design",
+   "page": "https://skilldemo.ai/skills/canvas-design/",
+   "result": {
+    "wins": 18,
+    "judgements": 20,
+    "winRate": 90,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "oil-ui",
+   "name": "oil-ui",
+   "useCase": "Landing page design",
+   "problem": "UI changes made without checking the design direction",
+   "author": "oil-oil",
+   "repo": "https://github.com/oil-oil/oil-ui",
+   "license": "MIT",
+   "install": "npx skills add oil-oil/oil-ui --skill oil-ui",
+   "page": "https://skilldemo.ai/skills/oil-ui/",
+   "result": {
+    "wins": 18,
+    "judgements": 20,
+    "winRate": 90,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "baoyu-slide-deck",
+   "name": "baoyu-slide-deck",
+   "useCase": "Slide decks",
+   "problem": "Slide decks take hours to design by hand",
+   "author": "JimLiu",
+   "repo": "https://github.com/JimLiu/baoyu-skills",
+   "license": "MIT",
+   "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-slide-deck",
+   "page": "https://skilldemo.ai/skills/baoyu-slide-deck/",
+   "result": {
+    "wins": 18,
+    "judgements": 20,
+    "winRate": 90,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "data-storytelling",
+   "name": "data-storytelling",
+   "useCase": "Slide decks",
+   "problem": "Numbers presented without a clear story",
+   "author": "wshobson",
+   "repo": "https://github.com/wshobson/agents",
+   "license": "MIT",
+   "install": "npx skills add wshobson/agents --skill data-storytelling",
+   "page": "https://skilldemo.ai/skills/data-storytelling/",
+   "result": {
+    "wins": 18,
+    "judgements": 20,
+    "winRate": 90,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "writing-plans",
+   "name": "writing-plans",
+   "useCase": "Specs and planning",
+   "problem": "Multi-step tasks start coding before a plan exists",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill writing-plans",
+   "page": "https://skilldemo.ai/skills/writing-plans/",
+   "result": {
+    "wins": 9,
+    "judgements": 10,
+    "winRate": 90,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "impeccable",
+   "name": "impeccable",
+   "useCase": "Landing page design",
+   "problem": "AI landing pages look generic and break on phones",
+   "author": "Paul Bakaus",
+   "repo": "https://github.com/pbakaus/impeccable",
+   "license": "Apache-2.0",
+   "install": "npx skills add pbakaus/impeccable --skill impeccable",
+   "page": "https://skilldemo.ai/skills/impeccable/",
+   "result": {
+    "wins": 17,
+    "judgements": 20,
+    "winRate": 85,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "web-design-engineer",
+   "name": "web-design-engineer (garden-skills)",
+   "useCase": "Landing page design",
+   "problem": "Websites built without a clear visual system",
+   "author": "ConardLi",
+   "repo": "https://github.com/ConardLi/garden-skills",
+   "license": "MIT",
+   "install": "npx skills add ConardLi/garden-skills --skill web-design-engineer",
+   "page": "https://skilldemo.ai/skills/web-design-engineer/",
+   "result": {
+    "wins": 17,
+    "judgements": 20,
+    "winRate": 85,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "sepia",
+   "name": "sepia",
+   "useCase": "Plain, human writing",
+   "problem": "AI fiction and prose that read machine-made",
+   "author": "Nanako0129",
+   "repo": "https://github.com/Nanako0129/sepia",
+   "license": "MIT",
+   "install": "npx skills add Nanako0129/sepia --skill sepia",
+   "page": "https://skilldemo.ai/skills/sepia/",
+   "result": {
+    "wins": 17,
+    "judgements": 20,
+    "winRate": 85,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "auteur",
+   "name": "auteur",
+   "useCase": "Landing page design",
+   "problem": "Landing pages look like generic templates",
+   "author": "NousResearch",
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "license": "MIT",
+   "install": "npx skills add NousResearch/hermes-agent --skill auteur",
+   "page": "https://skilldemo.ai/skills/auteur/",
+   "result": {
+    "wins": 17,
+    "judgements": 20,
+    "winRate": 85,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "logo-design",
+   "name": "logo-design",
+   "useCase": "Landing page design",
+   "problem": "Logos that look generic or fail at scale",
+   "author": "kaankiziltug",
+   "repo": "https://github.com/kaankiziltug/logo-design-skill",
+   "license": "MIT",
+   "install": "npx skills add kaankiziltug/logo-design-skill --skill logo-design",
+   "page": "https://skilldemo.ai/skills/logo-design/",
+   "result": {
+    "wins": 17,
+    "judgements": 20,
+    "winRate": 85,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "huashu-design",
+   "name": "huashu-design",
+   "useCase": "Landing page design",
+   "problem": "AI prototypes and pages look unpolished",
+   "author": "alchaincyf (花叔)",
+   "repo": "https://github.com/alchaincyf/huashu-design",
+   "license": "MIT",
+   "install": "npx skills add alchaincyf/huashu-design --skill huashu-design",
+   "page": "https://skilldemo.ai/skills/huashu-design/",
+   "result": {
+    "wins": 15,
+    "judgements": 18,
+    "winRate": 83,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "humanizer",
+   "name": "humanizer",
+   "useCase": "Plain, human writing",
+   "problem": "AI writing sounds like AI",
+   "author": "Siqi Chen (blader)",
+   "repo": "https://github.com/blader/humanizer",
+   "license": "MIT",
+   "install": "npx skills add blader/humanizer --skill humanizer",
+   "page": "https://skilldemo.ai/skills/humanizer/",
+   "result": {
+    "wins": 16,
+    "judgements": 20,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "unslop-text",
+   "name": "unslop-text",
+   "useCase": "Plain, human writing",
+   "problem": "Stiff, padded text that reads like AI",
+   "author": "DeadInternetStudios",
+   "repo": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "license": "MIT",
+   "install": "npx skills add DeadInternetStudios/100x-engineer-skill --skill unslop-text",
+   "page": "https://skilldemo.ai/skills/unslop-text/",
+   "result": {
+    "wins": 16,
+    "judgements": 20,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "offers",
+   "name": "offers",
+   "useCase": "Marketing copy",
+   "problem": "Strong services fail because the offer lacks value",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill offers",
+   "page": "https://skilldemo.ai/skills/offers/",
+   "result": {
+    "wins": 16,
+    "judgements": 20,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "design-taste",
+   "name": "design-taste",
+   "useCase": "Landing page design",
+   "problem": "Designs default to generic fonts and colours",
+   "author": "ethanplusai",
+   "repo": "https://github.com/ethanplusai/designtaste",
+   "license": "MIT",
+   "install": "npx skills add ethanplusai/designtaste --skill design-taste",
+   "page": "https://skilldemo.ai/skills/design-taste/",
+   "result": {
+    "wins": 16,
+    "judgements": 20,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "test-driven-development",
+   "name": "test-driven-development",
+   "useCase": "Coding",
+   "problem": "Changes break existing behaviour without warning",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill test-driven-development",
+   "page": "https://skilldemo.ai/skills/test-driven-development/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "codebase-design",
+   "name": "codebase-design",
+   "useCase": "Coding",
+   "problem": "Modules hard to test, change or navigate",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill codebase-design",
+   "page": "https://skilldemo.ai/skills/codebase-design/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "security-review",
+   "name": "security-review",
+   "useCase": "Code review",
+   "problem": "Auth, input and payment code ships with holes",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill security-review",
+   "page": "https://skilldemo.ai/skills/security-review/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "test-scenarios",
+   "name": "test-scenarios",
+   "useCase": "Specs and planning",
+   "problem": "Test cases missing steps, roles and expected outcomes",
+   "author": "phuryn",
+   "repo": "https://github.com/phuryn/pm-skills",
+   "license": "MIT",
+   "install": "npx skills add phuryn/pm-skills --skill test-scenarios",
+   "page": "https://skilldemo.ai/skills/test-scenarios/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "a-philosophy-of-software-design",
+   "name": "a-philosophy-of-software-design",
+   "useCase": "Coding",
+   "problem": "Software grows complex with tangled module boundaries",
+   "author": "ciembor",
+   "repo": "https://github.com/ciembor/agent-rules-books",
+   "license": "MIT",
+   "install": "npx skills add ciembor/agent-rules-books --skill a-philosophy-of-software-design",
+   "page": "https://skilldemo.ai/skills/a-philosophy-of-software-design/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "openspec-propose",
+   "name": "openspec-propose",
+   "useCase": "Specs and planning",
+   "problem": "Feature ideas stall before becoming implementable specs",
+   "author": "Fission-AI",
+   "repo": "https://github.com/Fission-AI/OpenSpec",
+   "license": "MIT",
+   "install": "npx skills add Fission-AI/OpenSpec --skill openspec-propose",
+   "page": "https://skilldemo.ai/skills/openspec-propose/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "frontend-patterns",
+   "name": "frontend-patterns",
+   "useCase": "Coding",
+   "problem": "React components re-render too often and feel slow",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill frontend-patterns",
+   "page": "https://skilldemo.ai/skills/frontend-patterns/",
+   "result": {
+    "wins": 7,
+    "judgements": 9,
+    "winRate": 78,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "frontend-design",
+   "name": "frontend-design",
+   "useCase": "Landing page design",
+   "problem": "Every AI-built page looks like the same template",
+   "author": "Anthropic",
+   "repo": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+   "license": "Apache-2.0",
+   "install": "npx skills add anthropics/skills --skill frontend-design",
+   "page": "https://skilldemo.ai/skills/frontend-design/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ui-ux-pro-max",
+   "name": "ui-ux-pro-max",
+   "useCase": "Landing page design",
+   "problem": "AI UI lacks a real design system",
+   "author": "Next Level Builder",
+   "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "license": "MIT",
+   "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
+   "page": "https://skilldemo.ai/skills/ui-ux-pro-max/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "algorithmic-art",
+   "name": "algorithmic-art",
+   "useCase": "Posters",
+   "problem": "Generative art hard to build and tune",
+   "author": "Anthropic",
+   "repo": "https://github.com/anthropics/skills",
+   "license": "Apache-2.0",
+   "install": "npx skills add anthropics/skills --skill algorithmic-art",
+   "page": "https://skilldemo.ai/skills/algorithmic-art/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "internal-comms",
+   "name": "internal-comms",
+   "useCase": "Plain, human writing",
+   "problem": "Internal updates written in the wrong format",
+   "author": "Anthropic",
+   "repo": "https://github.com/anthropics/skills",
+   "license": "Apache-2.0",
+   "install": "npx skills add anthropics/skills --skill internal-comms",
+   "page": "https://skilldemo.ai/skills/internal-comms/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "copy-editing",
+   "name": "copy-editing (marketingskills)",
+   "useCase": "Plain, human writing",
+   "problem": "Existing copy full of AI tells",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill copy-editing",
+   "page": "https://skilldemo.ai/skills/copy-editing/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "marketing-psychology",
+   "name": "marketing-psychology (marketingskills)",
+   "useCase": "Marketing copy",
+   "problem": "Marketing that ignores how buyers decide",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill marketing-psychology",
+   "page": "https://skilldemo.ai/skills/marketing-psychology/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "cro",
+   "name": "cro (marketingskills)",
+   "useCase": "Marketing copy",
+   "problem": "Pages visitors leave without converting",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill cro",
+   "page": "https://skilldemo.ai/skills/cro/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "writing-guidelines",
+   "name": "writing-guidelines",
+   "useCase": "Plain, human writing",
+   "problem": "Docs drift from the house writing style",
+   "author": "vercel-labs",
+   "repo": "https://github.com/vercel-labs/agent-skills",
+   "license": "none",
+   "install": "npx skills add vercel-labs/agent-skills --skill writing-guidelines",
+   "page": "https://skilldemo.ai/skills/writing-guidelines/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ljg-explain",
+   "name": "ljg-explain",
+   "useCase": "Plain, human writing",
+   "problem": "Formulas and mechanisms memorised but not understood",
+   "author": "lijigang",
+   "repo": "https://github.com/lijigang/ljg-skills",
+   "license": "MIT",
+   "install": "npx skills add lijigang/ljg-skills --skill ljg-explain",
+   "page": "https://skilldemo.ai/skills/ljg-explain/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "hook-opening",
+   "name": "hook-opening",
+   "useCase": "Marketing copy",
+   "problem": "Videos lose viewers in the first seconds",
+   "author": "sakuraoxo-clio",
+   "repo": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "license": "none",
+   "install": "npx skills add sakuraoxo-clio/weiyu-vibevideo-skills --skill hook-opening",
+   "page": "https://skilldemo.ai/skills/hook-opening/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "explainer-video-kaomei",
+   "name": "explainer-video",
+   "useCase": "Diagrams",
+   "problem": "Recreating famous explainer channel styles costs too much",
+   "author": "kaomei",
+   "repo": "https://github.com/kaomei/explainer-video",
+   "license": "MIT",
+   "install": "npx skills add kaomei/explainer-video --skill explainer-video",
+   "page": "https://skilldemo.ai/skills/explainer-video-kaomei/",
+   "result": {
+    "wins": 15,
+    "judgements": 20,
+    "winRate": 75,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "unslop",
+   "name": "unslop",
+   "useCase": "Landing page design",
+   "problem": "Vibecoded UI looks AI-made",
+   "author": "heydamir",
+   "repo": "https://github.com/heydamir/unslop",
+   "license": "CC-BY-4.0",
+   "install": "npx skills add heydamir/unslop --skill unslop",
+   "page": "https://skilldemo.ai/skills/unslop/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "big-pics-little-words",
+   "name": "big-pics-little-words (effective-html)",
+   "useCase": "Explainer pages",
+   "problem": "Technical subjects explained with too much text",
+   "author": "plannotator",
+   "repo": "https://github.com/plannotator/effective-html",
+   "license": "MIT",
+   "install": "npx skills add plannotator/effective-html --skill big-pics-little-words",
+   "page": "https://skilldemo.ai/skills/big-pics-little-words/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "frontend-dev",
+   "name": "frontend-dev",
+   "useCase": "Landing page design",
+   "problem": "Landing pages look generic and fail to convert",
+   "author": "MiniMax-AI",
+   "repo": "https://github.com/MiniMax-AI/skills",
+   "license": "MIT",
+   "install": "npx skills add MiniMax-AI/skills --skill frontend-dev",
+   "page": "https://skilldemo.ai/skills/frontend-dev/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "linkedin-humanizer",
+   "name": "linkedin-humanizer",
+   "useCase": "Plain, human writing",
+   "problem": "LinkedIn posts read like obvious AI-written filler",
+   "author": "sergebulaev",
+   "repo": "https://github.com/sergebulaev/linkedin-skills",
+   "license": "MIT",
+   "install": "npx skills add sergebulaev/linkedin-skills --skill linkedin-humanizer",
+   "page": "https://skilldemo.ai/skills/linkedin-humanizer/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "paper-polish",
+   "name": "paper-polish",
+   "useCase": "Plain, human writing",
+   "problem": "Academic drafts read stiff and sound machine-written",
+   "author": "HKUSTDial",
+   "repo": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "license": "none",
+   "install": "npx skills add HKUSTDial/Supervisor-Skills --skill paper-polish",
+   "page": "https://skilldemo.ai/skills/paper-polish/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "outreach-manager",
+   "name": "outreach-manager",
+   "useCase": "Marketing copy",
+   "problem": "Creator pitches get ignored with no follow-up",
+   "author": "aaron-he-zhu",
+   "repo": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+   "license": "Apache-2.0",
+   "install": "npx skills add aaron-he-zhu/aaron-marketing-skills --skill outreach-manager",
+   "page": "https://skilldemo.ai/skills/outreach-manager/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "no-ai-slop",
+   "name": "no-ai-slop",
+   "useCase": "Plain, human writing",
+   "problem": "Drafts that sound generic and obviously machine-written",
+   "author": "petergyang",
+   "repo": "https://github.com/petergyang/no-ai-slop",
+   "license": "MIT",
+   "install": "npx skills add petergyang/no-ai-slop --skill no-ai-slop",
+   "page": "https://skilldemo.ai/skills/no-ai-slop/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "code-review-and-quality",
+   "name": "code-review-and-quality",
+   "useCase": "Code review",
+   "problem": "Risky changes merged without multi-angle review",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill code-review-and-quality",
+   "page": "https://skilldemo.ai/skills/code-review-and-quality/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "tdd",
+   "name": "tdd",
+   "useCase": "Coding",
+   "problem": "Bugs return because tests came too late",
+   "author": "yikart",
+   "repo": "https://github.com/yikart/AiToEarn",
+   "license": "MIT",
+   "install": "npx skills add yikart/AiToEarn --skill tdd",
+   "page": "https://skilldemo.ai/skills/tdd/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "antislop",
+   "name": "antislop",
+   "useCase": "Coding",
+   "problem": "AI code fills with generic, padded filler",
+   "author": "miqdadbadjuber",
+   "repo": "https://github.com/miqdadbadjuber/anti-slop",
+   "license": "MIT",
+   "install": "npx skills add miqdadbadjuber/anti-slop --skill antislop",
+   "page": "https://skilldemo.ai/skills/antislop/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "grill-me",
+   "name": "grill-me",
+   "useCase": "Planning with the user",
+   "problem": "Half-formed plans go ahead with holes",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill grill-me",
+   "page": "https://skilldemo.ai/skills/grill-me/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "mcp-builder-codewhale-hq",
+   "name": "mcp-builder",
+   "useCase": "Coding",
+   "problem": "Hard to build and debug MCP tool servers",
+   "author": "codewhale-hq",
+   "repo": "https://github.com/codewhale-hq/Codewhale",
+   "license": "MIT",
+   "install": "npx skills add codewhale-hq/Codewhale --skill mcp-builder",
+   "page": "https://skilldemo.ai/skills/mcp-builder-codewhale-hq/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "doc-coauthoring",
+   "name": "doc-coauthoring",
+   "useCase": "Specs and planning",
+   "problem": "Specs and proposals stalled in endless rewrites",
+   "author": "anthropics",
+   "repo": "https://github.com/anthropics/skills",
+   "license": "none",
+   "install": "npx skills add anthropics/skills --skill doc-coauthoring",
+   "page": "https://skilldemo.ai/skills/doc-coauthoring/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "copywriting",
+   "name": "copywriting (marketingskills)",
+   "useCase": "Marketing copy",
+   "problem": "Marketing copy from AI is vague and full of hype",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill copywriting",
+   "page": "https://skilldemo.ai/skills/copywriting/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "i-have-adhd",
+   "name": "i-have-adhd",
+   "useCase": "Short, direct answers",
+   "problem": "Answers bury the next step under too much text",
+   "author": "Ayoub Ghriss",
+   "repo": "https://github.com/ayghri/i-have-adhd",
+   "license": "MIT",
+   "install": "npx skills add ayghri/i-have-adhd --skill i-have-adhd",
+   "page": "https://skilldemo.ai/skills/i-have-adhd/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "html-ppt",
+   "name": "html-ppt",
+   "useCase": "Slide decks",
+   "problem": "Slide decks built by hand take too long",
+   "author": "lewislulu",
+   "repo": "https://github.com/lewislulu/html-ppt-skill",
+   "license": "MIT",
+   "install": "npx skills add lewislulu/html-ppt-skill --skill html-ppt",
+   "page": "https://skilldemo.ai/skills/html-ppt/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "design-artifact",
+   "name": "design-artifact (effective-html)",
+   "useCase": "Landing page design",
+   "problem": "HTML deliverables with no coherent visual direction",
+   "author": "plannotator",
+   "repo": "https://github.com/plannotator/effective-html",
+   "license": "MIT",
+   "install": "npx skills add plannotator/effective-html --skill design-artifact",
+   "page": "https://skilldemo.ai/skills/design-artifact/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "anti-defensive-writing",
+   "name": "anti-defensive-writing",
+   "useCase": "Plain, human writing",
+   "problem": "Writing hedged and over-qualified by default",
+   "author": "Kiterlin",
+   "repo": "https://github.com/Kiterlin/anti-defensive-writing",
+   "license": "MIT",
+   "install": "npx skills add Kiterlin/anti-defensive-writing --skill anti-defensive-writing",
+   "page": "https://skilldemo.ai/skills/anti-defensive-writing/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ad-creative",
+   "name": "ad-creative (marketingskills)",
+   "useCase": "Marketing copy",
+   "problem": "Ads fatigue and stop getting clicks",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill ad-creative",
+   "page": "https://skilldemo.ai/skills/ad-creative/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ads",
+   "name": "ads",
+   "useCase": "Marketing copy",
+   "problem": "Paid ad spend rises while results quietly drop",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill ads",
+   "page": "https://skilldemo.ai/skills/ads/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "emails",
+   "name": "emails",
+   "useCase": "Marketing copy",
+   "problem": "Automated email flows that read like AI spam",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill emails",
+   "page": "https://skilldemo.ai/skills/emails/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "investor-outreach",
+   "name": "investor-outreach",
+   "useCase": "Marketing copy",
+   "problem": "Cold investor emails get ignored or sound generic",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill investor-outreach",
+   "page": "https://skilldemo.ai/skills/investor-outreach/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "stack-diagram",
+   "name": "stack-diagram",
+   "useCase": "Diagrams",
+   "problem": "Tech stacks hard to show clearly",
+   "author": "caru-ini",
+   "repo": "https://github.com/caru-ini/stack-diagram",
+   "license": "MIT",
+   "install": "npx skills add caru-ini/stack-diagram --skill stack-diagram",
+   "page": "https://skilldemo.ai/skills/stack-diagram/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ai-copywriter",
+   "name": "ai-copywriter",
+   "useCase": "Marketing copy",
+   "problem": "Marketing copy that sounds generic and bland",
+   "author": "mikiarlo3",
+   "repo": "https://github.com/mikiarlo3/ai-copywriter",
+   "license": "MIT",
+   "install": "npx skills add mikiarlo3/ai-copywriter --skill ai-copywriter",
+   "page": "https://skilldemo.ai/skills/ai-copywriter/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "emil-design-eng",
+   "name": "emil-design-eng (emilkowalski/skills)",
+   "useCase": "Landing page design",
+   "problem": "UI interactions that feel flat and unpolished",
+   "author": "Emil Kowalski",
+   "repo": "https://github.com/emilkowalski/skills",
+   "license": "MIT",
+   "install": "npx skills add emilkowalski/skills --skill emil-design-eng",
+   "page": "https://skilldemo.ai/skills/emil-design-eng/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "concept-diagrams",
+   "name": "concept-diagrams",
+   "useCase": "Diagrams",
+   "problem": "Concepts need simple visuals that teach fast",
+   "author": "NousResearch",
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "license": "MIT",
+   "install": "npx skills add NousResearch/hermes-agent --skill concept-diagrams",
+   "page": "https://skilldemo.ai/skills/concept-diagrams/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "vite",
+   "name": "vite",
+   "useCase": "Landing page design",
+   "problem": "Slow builds and fiddly bundler setup",
+   "author": "debpalash",
+   "repo": "https://github.com/debpalash/VoiceStudio",
+   "license": "AGPL-3.0",
+   "install": "npx skills add debpalash/VoiceStudio --skill vite",
+   "page": "https://skilldemo.ai/skills/vite/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "karpathy-guidelines",
+   "name": "karpathy-guidelines",
+   "useCase": "Coding",
+   "problem": "LLM code bloated, overcomplicated and unverified",
+   "author": "yikart",
+   "repo": "https://github.com/yikart/AiToEarn",
+   "license": "MIT",
+   "install": "npx skills add yikart/AiToEarn --skill karpathy-guidelines",
+   "page": "https://skilldemo.ai/skills/karpathy-guidelines/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "caveman-review",
+   "name": "caveman-review",
+   "useCase": "Code review",
+   "problem": "PR reviews bury the key issues in long prose",
+   "author": "JuliusBrussee",
+   "repo": "https://github.com/JuliusBrussee/caveman",
+   "license": "Apache-2.0",
+   "install": "npx skills add JuliusBrussee/caveman --skill caveman-review",
+   "page": "https://skilldemo.ai/skills/caveman-review/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "verification-before-completion",
+   "name": "verification-before-completion",
+   "useCase": "Working in a codebase",
+   "problem": "Work gets called done without being checked",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill verification-before-completion",
+   "page": "https://skilldemo.ai/skills/verification-before-completion/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "grilling",
+   "name": "grilling",
+   "useCase": "Planning with the user",
+   "problem": "Plans and ideas go untested until too late",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill grilling",
+   "page": "https://skilldemo.ai/skills/grilling/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "pre-mortem",
+   "name": "pre-mortem",
+   "useCase": "Specs and planning",
+   "problem": "Launch plans fail on risks nobody named",
+   "author": "phuryn",
+   "repo": "https://github.com/phuryn/pm-skills",
+   "license": "MIT",
+   "install": "npx skills add phuryn/pm-skills --skill pre-mortem",
+   "page": "https://skilldemo.ai/skills/pre-mortem/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "improve-codebase-architecture",
+   "name": "improve-codebase-architecture",
+   "useCase": "Working in a codebase",
+   "problem": "Codebase modules are hard to change safely",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill improve-codebase-architecture",
+   "page": "https://skilldemo.ai/skills/improve-codebase-architecture/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "bmad-brainstorming",
+   "name": "bmad-brainstorming",
+   "useCase": "Planning with the user",
+   "problem": "Stuck with no fresh ideas to explore",
+   "author": "bmad-code-org",
+   "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "license": "none",
+   "install": "npx skills add bmad-code-org/BMAD-METHOD --skill bmad-brainstorming",
+   "page": "https://skilldemo.ai/skills/bmad-brainstorming/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "accessibility-engineering",
+   "name": "accessibility-engineering",
+   "useCase": "Code review",
+   "problem": "Interfaces failing WCAG checks before launch",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill accessibility-engineering",
+   "page": "https://skilldemo.ai/skills/accessibility-engineering/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "perfect-docs",
+   "name": "perfect-docs",
+   "useCase": "Working in a codebase",
+   "problem": "Library docs repeat facts and break old links",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill perfect-docs",
+   "page": "https://skilldemo.ai/skills/perfect-docs/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "write-swift",
+   "name": "write-swift",
+   "useCase": "Coding",
+   "problem": "Swift code has data races and clumsy concurrency",
+   "author": "emilkowalski",
+   "repo": "https://github.com/emilkowalski/skills",
+   "license": "MIT",
+   "install": "npx skills add emilkowalski/skills --skill write-swift",
+   "page": "https://skilldemo.ai/skills/write-swift/",
+   "result": {
+    "wins": 5,
+    "judgements": 9,
+    "winRate": 56,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "avoid-ai-writing",
+   "name": "avoid-ai-writing",
+   "useCase": "Plain, human writing",
+   "problem": "Prose that reads as machine-generated",
+   "author": "Conor Bronsdon",
+   "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
+   "license": "MIT",
+   "install": "npx skills add conorbronsdon/avoid-ai-writing --skill avoid-ai-writing",
+   "page": "https://skilldemo.ai/skills/avoid-ai-writing/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "direct-response-copy",
+   "name": "direct-response-copy (boring-marketing-skills)",
+   "useCase": "Marketing copy",
+   "problem": "Marketing copy that fails to prompt action",
+   "author": "boringmarketer",
+   "repo": "https://github.com/boringmarketer/boring-marketing-skills",
+   "license": "MIT",
+   "install": "npx skills add boringmarketer/boring-marketing-skills --skill direct-response-copy",
+   "page": "https://skilldemo.ai/skills/direct-response-copy/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "motion-design",
+   "name": "motion-design (LottieFiles)",
+   "useCase": "Landing page design",
+   "problem": "Animations that feel arbitrary or jarring",
+   "author": "LottieFiles",
+   "repo": "https://github.com/LottieFiles/motion-design-skill",
+   "license": "MIT",
+   "install": "npx skills add LottieFiles/motion-design-skill --skill motion-design",
+   "page": "https://skilldemo.ai/skills/motion-design/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "product-marketing",
+   "name": "product-marketing (marketingskills)",
+   "useCase": "Marketing copy",
+   "problem": "Product positioning unclear to buyers",
+   "author": "Corey Haines",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill product-marketing",
+   "page": "https://skilldemo.ai/skills/product-marketing/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "design-taste-frontend-yikart",
+   "name": "design-taste-frontend",
+   "useCase": "Landing page design",
+   "problem": "Landing pages look templated and generic",
+   "author": "yikart",
+   "repo": "https://github.com/yikart/AiToEarn",
+   "license": "MIT",
+   "install": "npx skills add yikart/AiToEarn --skill taste-skill",
+   "page": "https://skilldemo.ai/skills/design-taste-frontend-yikart/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "cold-email",
+   "name": "cold-email",
+   "useCase": "Marketing copy",
+   "problem": "Cold outreach gets ignored or lands in spam",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill cold-email",
+   "page": "https://skilldemo.ai/skills/cold-email/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "content-research-writer",
+   "name": "content-research-writer",
+   "useCase": "Plain, human writing",
+   "problem": "Long-form writing lacks research, structure and sources",
+   "author": "anbeime",
+   "repo": "https://github.com/anbeime/skill",
+   "license": "none",
+   "install": "npx skills add anbeime/skill --skill content-research-writer",
+   "page": "https://skilldemo.ai/skills/content-research-writer/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "product-ad-video-script",
+   "name": "product-ad-video-script",
+   "useCase": "Marketing copy",
+   "problem": "Product ads open flat and never ask",
+   "author": "0xsline",
+   "repo": "https://github.com/0xsline/OpenChatCut",
+   "license": "AGPL-3.0",
+   "install": "npx skills add 0xsline/OpenChatCut --skill product-ad-video-script",
+   "page": "https://skilldemo.ai/skills/product-ad-video-script/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "content-strategy",
+   "name": "content-strategy",
+   "useCase": "Marketing copy",
+   "problem": "Blog posts that bring no customers",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill content-strategy",
+   "page": "https://skilldemo.ai/skills/content-strategy/",
+   "result": {
+    "wins": 11,
+    "judgements": 20,
+    "winRate": 55,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "hallmark",
+   "name": "hallmark",
+   "useCase": "Landing page design",
+   "problem": "AI design slop",
+   "author": "Nutlope",
+   "repo": "https://github.com/Nutlope/hallmark",
+   "license": "MIT",
+   "install": "npx skills add Nutlope/hallmark --skill hallmark",
+   "page": "https://skilldemo.ai/skills/hallmark/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "html-diagram",
+   "name": "html-diagram (effective-html)",
+   "useCase": "Diagrams",
+   "problem": "Relationships and flows lost in static diagrams",
+   "author": "plannotator",
+   "repo": "https://github.com/plannotator/effective-html",
+   "license": "MIT",
+   "install": "npx skills add plannotator/effective-html --skill html-diagram",
+   "page": "https://skilldemo.ai/skills/html-diagram/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "first-screen-check",
+   "name": "first-screen-check (boring-marketing-skills)",
+   "useCase": "Marketing copy",
+   "problem": "Landing page first screen fails to hook",
+   "author": "boringmarketer",
+   "repo": "https://github.com/boringmarketer/boring-marketing-skills",
+   "license": "MIT",
+   "install": "npx skills add boringmarketer/boring-marketing-skills --skill first-screen-check",
+   "page": "https://skilldemo.ai/skills/first-screen-check/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "research-paper-writing",
+   "name": "research-paper-writing",
+   "useCase": "Plain, human writing",
+   "problem": "Papers read poorly and claims lack clear support",
+   "author": "Master-cai",
+   "repo": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
+   "license": "MIT",
+   "install": "npx skills add Master-cai/Research-Paper-Writing-Skills --skill research-paper-writing",
+   "page": "https://skilldemo.ai/skills/research-paper-writing/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "excalidraw",
+   "name": "excalidraw",
+   "useCase": "Diagrams",
+   "problem": "System diagrams take too long to draw",
+   "author": "NousResearch",
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "license": "MIT",
+   "install": "npx skills add NousResearch/hermes-agent --skill excalidraw",
+   "page": "https://skilldemo.ai/skills/excalidraw/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ljg-map",
+   "name": "ljg-map",
+   "useCase": "Diagrams",
+   "problem": "Articles and notes hide how their concepts connect",
+   "author": "lijigang",
+   "repo": "https://github.com/lijigang/ljg-skills",
+   "license": "MIT",
+   "install": "npx skills add lijigang/ljg-skills --skill ljg-map",
+   "page": "https://skilldemo.ai/skills/ljg-map/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "inkworks",
+   "name": "inkworks",
+   "useCase": "Diagrams",
+   "problem": "Machine explanations are hard to picture",
+   "author": "Moh4696",
+   "repo": "https://github.com/Moh4696/inkworks-skill",
+   "license": "MIT",
+   "install": "npx skills add Moh4696/inkworks-skill --skill inkworks",
+   "page": "https://skilldemo.ai/skills/inkworks/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "archify-tuning",
+   "name": "archify-tuning",
+   "useCase": "Diagrams",
+   "problem": "Archify diagrams come out wrong or messy",
+   "author": "tt-a1i",
+   "repo": "https://github.com/tt-a1i/archify",
+   "license": "Apache-2.0",
+   "install": "npx skills add tt-a1i/archify --skill archify-tuning",
+   "page": "https://skilldemo.ai/skills/archify-tuning/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "reddit-ad-copy",
+   "name": "reddit-ad-copy",
+   "useCase": "Marketing copy",
+   "problem": "Reddit ad headlines that readers scroll past",
+   "author": "Ryze-AI-Adgent",
+   "repo": "https://github.com/Ryze-AI-Adgent/reddit-ads-mcp",
+   "license": "MIT",
+   "install": "npx skills add Ryze-AI-Adgent/reddit-ads-mcp --skill reddit-ad-copy",
+   "page": "https://skilldemo.ai/skills/reddit-ad-copy/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "systematic-debugging",
+   "name": "systematic-debugging",
+   "useCase": "Debugging",
+   "problem": "Bugs fixed by guessing instead of cause",
+   "author": "jnMetaCode",
+   "repo": "https://github.com/jnMetaCode/superpowers-zh",
+   "license": "MIT",
+   "install": "npx skills add jnMetaCode/superpowers-zh --skill systematic-debugging",
+   "page": "https://skilldemo.ai/skills/systematic-debugging/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ponytail",
+   "name": "ponytail",
+   "useCase": "Coding",
+   "problem": "Coding replies bury the fix under excess work",
+   "author": "DietrichGebert",
+   "repo": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT",
+   "install": "npx skills add DietrichGebert/ponytail --skill ponytail",
+   "page": "https://skilldemo.ai/skills/ponytail/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "web-design-guidelines-vercel-labs",
+   "name": "web-design-guidelines",
+   "useCase": "Code review",
+   "problem": "UI shipped without accessibility or design best-practice checks",
+   "author": "vercel-labs",
+   "repo": "https://github.com/vercel-labs/agent-skills",
+   "license": "none",
+   "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+   "page": "https://skilldemo.ai/skills/web-design-guidelines-vercel-labs/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "backend-patterns",
+   "name": "backend-patterns",
+   "useCase": "Coding",
+   "problem": "Node and Next.js API routes grow messy and slow",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill backend-patterns",
+   "page": "https://skilldemo.ai/skills/backend-patterns/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "better-accessibility",
+   "name": "better-accessibility",
+   "useCase": "Code review",
+   "problem": "Keyboard, focus and screen-reader behaviour broken for users",
+   "author": "jakubkrehel",
+   "repo": "https://github.com/jakubkrehel/skills",
+   "license": "MIT",
+   "install": "npx skills add jakubkrehel/skills --skill better-accessibility",
+   "page": "https://skilldemo.ai/skills/better-accessibility/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "brainstorming",
+   "name": "brainstorming",
+   "useCase": "Planning with the user",
+   "problem": "Creative work starts before anyone agrees on the idea",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill brainstorming",
+   "page": "https://skilldemo.ai/skills/brainstorming/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "strategy-red-team",
+   "name": "strategy-red-team",
+   "useCase": "Specs and planning",
+   "problem": "Strategies rest on untested, fragile assumptions",
+   "author": "phuryn",
+   "repo": "https://github.com/phuryn/pm-skills",
+   "license": "MIT",
+   "install": "npx skills add phuryn/pm-skills --skill strategy-red-team",
+   "page": "https://skilldemo.ai/skills/strategy-red-team/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "executing-plans",
+   "name": "executing-plans",
+   "useCase": "Working in a codebase",
+   "problem": "Implementation plans never get carried out inline",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill executing-plans",
+   "page": "https://skilldemo.ai/skills/executing-plans/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "understand-domain",
+   "name": "understand-domain",
+   "useCase": "Working in a codebase",
+   "problem": "New developers can't see the business logic",
+   "author": "Egonex-AI",
+   "repo": "https://github.com/Egonex-AI/Understand-Anything",
+   "license": "MIT",
+   "install": "npx skills add Egonex-AI/Understand-Anything --skill understand-domain",
+   "page": "https://skilldemo.ai/skills/understand-domain/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "openaeo",
+   "name": "openaeo",
+   "useCase": "AI search visibility (AEO)",
+   "problem": "Brands are invisible in AI search answers",
+   "author": "Jam (spreadjam)",
+   "repo": "https://github.com/wespreadjam/openaeo",
+   "license": "MIT",
+   "install": "npx skills add wespreadjam/openaeo --skill openaeo",
+   "page": "https://skilldemo.ai/skills/openaeo/",
+   "result": {
+    "wins": 3,
+    "judgements": 6,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "caveman",
+   "name": "caveman",
+   "useCase": "Short, direct answers",
+   "problem": "Answers use too many words",
+   "author": "Julius Brussee",
+   "repo": "https://github.com/JuliusBrussee/caveman",
+   "license": "Apache-2.0",
+   "install": "npx skills add JuliusBrussee/caveman --skill caveman",
+   "page": "https://skilldemo.ai/skills/caveman/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "taste-skill",
+   "name": "taste-skill",
+   "useCase": "Landing page design",
+   "problem": "AI-built front ends have no taste",
+   "author": "Leonxlnx",
+   "repo": "https://github.com/Leonxlnx/taste-skill",
+   "license": "MIT",
+   "install": "npx skills add Leonxlnx/taste-skill --skill taste-skill",
+   "page": "https://skilldemo.ai/skills/taste-skill/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "diagram-design",
+   "name": "diagram-design",
+   "useCase": "Diagrams",
+   "problem": "AI diagrams look plain and cluttered",
+   "author": "Cathryn Lavery",
+   "repo": "https://github.com/cathrynlavery/diagram-design",
+   "license": "MIT",
+   "install": "npx skills add cathrynlavery/diagram-design --skill diagram-design",
+   "page": "https://skilldemo.ai/skills/diagram-design/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "generative-ui",
+   "name": "generative-ui",
+   "useCase": "Diagrams",
+   "problem": "Data and ideas stuck as plain text",
+   "author": "himself65",
+   "repo": "https://github.com/himself65/finance-skills",
+   "license": "MIT",
+   "install": "npx skills add himself65/finance-skills --skill generative-ui",
+   "page": "https://skilldemo.ai/skills/generative-ui/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ljg-analogy",
+   "name": "ljg-analogy",
+   "useCase": "Plain, human writing",
+   "problem": "Hard-to-grasp differences between two things stay confusing",
+   "author": "lijigang",
+   "repo": "https://github.com/lijigang/ljg-skills",
+   "license": "MIT",
+   "install": "npx skills add lijigang/ljg-skills --skill ljg-analogy",
+   "page": "https://skilldemo.ai/skills/ljg-analogy/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "excalidraw-diagram",
+   "name": "excalidraw-diagram",
+   "useCase": "Diagrams",
+   "problem": "Rough sketches needed for quick diagrams",
+   "author": "Cole Medin",
+   "repo": "https://github.com/coleam00/excalidraw-diagram-skill",
+   "license": "none stated (test only, link only)",
+   "install": "npx skills add coleam00/excalidraw-diagram-skill --skill excalidraw-diagram",
+   "page": "https://skilldemo.ai/skills/excalidraw-diagram/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "prototype",
+   "name": "prototype",
+   "useCase": "Landing page design",
+   "problem": "Design debates stall without a working example",
+   "author": "emilkowalski",
+   "repo": "https://github.com/emilkowalski/skills",
+   "license": "MIT",
+   "install": "npx skills add emilkowalski/skills --skill prototype",
+   "page": "https://skilldemo.ai/skills/prototype/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "dataviz",
+   "name": "dataviz",
+   "useCase": "Diagrams",
+   "problem": "Charts that are hard to read or misleading",
+   "author": "codewhale-hq",
+   "repo": "https://github.com/codewhale-hq/Codewhale",
+   "license": "MIT",
+   "install": "npx skills add codewhale-hq/Codewhale --skill dataviz",
+   "page": "https://skilldemo.ai/skills/dataviz/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "stop-slop",
+   "name": "stop-slop",
+   "useCase": "Plain, human writing",
+   "problem": "Prose full of predictable AI writing tells",
+   "author": "hardikpandya",
+   "repo": "https://github.com/hardikpandya/stop-slop",
+   "license": "MIT",
+   "install": "npx skills add hardikpandya/stop-slop --skill stop-slop",
+   "page": "https://skilldemo.ai/skills/stop-slop/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "vercel-react-best-practices",
+   "name": "vercel-react-best-practices",
+   "useCase": "Coding",
+   "problem": "React and Next.js apps running slowly",
+   "author": "CherryHQ",
+   "repo": "https://github.com/CherryHQ/cherry-studio",
+   "license": "AGPL-3.0",
+   "install": "npx skills add CherryHQ/cherry-studio --skill vercel-react-best-practices",
+   "page": "https://skilldemo.ai/skills/vercel-react-best-practices/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "clean-code",
+   "name": "clean-code",
+   "useCase": "Coding",
+   "problem": "Tangled code with long functions and vague names",
+   "author": "ciembor",
+   "repo": "https://github.com/ciembor/agent-rules-books",
+   "license": "MIT",
+   "install": "npx skills add ciembor/agent-rules-books --skill clean-code",
+   "page": "https://skilldemo.ai/skills/clean-code/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ponytail-review",
+   "name": "ponytail-review",
+   "useCase": "Code review",
+   "problem": "Diffs ship bugs, slow paths and dead code",
+   "author": "DietrichGebert",
+   "repo": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT",
+   "install": "npx skills add DietrichGebert/ponytail --skill ponytail-review",
+   "page": "https://skilldemo.ai/skills/ponytail-review/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "procedural-gen",
+   "name": "procedural-gen",
+   "useCase": "Coding",
+   "problem": "Generated maps repeat or break in odd ways",
+   "author": "gamedev-skills",
+   "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "license": "Apache-2.0",
+   "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill procedural-gen",
+   "page": "https://skilldemo.ai/skills/procedural-gen/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "diagnosing-bugs",
+   "name": "diagnosing-bugs",
+   "useCase": "Debugging",
+   "problem": "Hard bugs and slow regressions with no clear cause",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill diagnosing-bugs",
+   "page": "https://skilldemo.ai/skills/diagnosing-bugs/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "vercel-composition-patterns-vercel-labs",
+   "name": "vercel-composition-patterns",
+   "useCase": "Coding",
+   "problem": "Components bloated with boolean props, hard to extend",
+   "author": "vercel-labs",
+   "repo": "https://github.com/vercel-labs/agent-skills",
+   "license": "none",
+   "install": "npx skills add vercel-labs/agent-skills --skill composition-patterns",
+   "page": "https://skilldemo.ai/skills/vercel-composition-patterns-vercel-labs/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "code-review-shareai-lab",
+   "name": "code-review",
+   "useCase": "Code review",
+   "problem": "Code changes ship with bugs and unchecked security risks",
+   "author": "shareAI-lab",
+   "repo": "https://github.com/shareAI-lab/learn-claude-code",
+   "license": "MIT",
+   "install": "npx skills add shareAI-lab/learn-claude-code --skill code-review",
+   "page": "https://skilldemo.ai/skills/code-review-shareai-lab/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "api-design",
+   "name": "api-design",
+   "useCase": "Specs and planning",
+   "problem": "Inconsistent REST endpoints, status codes and error formats",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill api-design",
+   "page": "https://skilldemo.ai/skills/api-design/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "implement",
+   "name": "implement",
+   "useCase": "Working in a codebase",
+   "problem": "Specs and tickets sit unbuilt for weeks",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill implement",
+   "page": "https://skilldemo.ai/skills/implement/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "api-and-interface-design",
+   "name": "api-and-interface-design",
+   "useCase": "Working in a codebase",
+   "problem": "APIs and module boundaries break when callers change",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill api-and-interface-design",
+   "page": "https://skilldemo.ai/skills/api-and-interface-design/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "pair-programming",
+   "name": "Pair Programming",
+   "useCase": "Working in a codebase",
+   "problem": "Solo coding without a second pair of eyes",
+   "author": "ruvnet",
+   "repo": "https://github.com/ruvnet/RuView",
+   "license": "MIT",
+   "install": "npx skills add ruvnet/RuView --skill pair-programming",
+   "page": "https://skilldemo.ai/skills/pair-programming/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "change-impact",
+   "name": "change-impact",
+   "useCase": "Working in a codebase",
+   "problem": "Code changes break things nobody checked first",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill change-impact",
+   "page": "https://skilldemo.ai/skills/change-impact/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "context-and-decisions",
+   "name": "context-and-decisions",
+   "useCase": "Working in a codebase",
+   "problem": "Domain terms mean different things across modules",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill context-and-decisions",
+   "page": "https://skilldemo.ai/skills/context-and-decisions/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "poteto-mode",
+   "name": "poteto-mode",
+   "useCase": "Coding",
+   "problem": "Agent replies are verbose, sloppy and unverified",
+   "author": "backnotprop",
+   "repo": "https://github.com/backnotprop/pstack",
+   "license": "MIT",
+   "install": "npx skills add backnotprop/pstack --skill poteto-mode",
+   "page": "https://skilldemo.ai/skills/poteto-mode/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "office-hours",
+   "name": "office-hours",
+   "useCase": "Planning with the user",
+   "problem": "Unclear whether an idea deserves building",
+   "author": "garrytan",
+   "repo": "https://github.com/garrytan/gstack",
+   "license": "MIT",
+   "install": "npx skills add garrytan/gstack --skill office-hours",
+   "page": "https://skilldemo.ai/skills/office-hours/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "archify-review",
+   "name": "archify-review",
+   "useCase": "Code review",
+   "problem": "Maintenance decisions made without weighing value and cost",
+   "author": "tt-a1i",
+   "repo": "https://github.com/tt-a1i/archify",
+   "license": "Apache-2.0",
+   "install": "npx skills add tt-a1i/archify --skill archify-review",
+   "page": "https://skilldemo.ai/skills/archify-review/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "baoyu-diagram",
+   "name": "baoyu-diagram",
+   "useCase": "Diagrams",
+   "problem": "AI diagrams look plain and inconsistent",
+   "author": "Jim Liu (baoyu)",
+   "repo": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-diagram",
+   "license": "MIT",
+   "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-diagram",
+   "page": "https://skilldemo.ai/skills/baoyu-diagram/",
+   "result": {
+    "wins": 7,
+    "judgements": 20,
+    "winRate": 35,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "architecture-diagram",
+   "name": "architecture-diagram",
+   "useCase": "Diagrams",
+   "problem": "System architecture hard to explain visually",
+   "author": "Cocoon AI",
+   "repo": "https://github.com/Cocoon-AI/architecture-diagram-generator",
+   "license": "MIT",
+   "install": "npx skills add Cocoon-AI/architecture-diagram-generator --skill architecture-diagram",
+   "page": "https://skilldemo.ai/skills/architecture-diagram/",
+   "result": {
+    "wins": 7,
+    "judgements": 20,
+    "winRate": 35,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "data-visualization-discipline",
+   "name": "data-visualization-discipline",
+   "useCase": "Diagrams",
+   "problem": "Charts mislead with wrong averages, stacks and colors",
+   "author": "daymade",
+   "repo": "https://github.com/daymade/claude-code-skills",
+   "license": "MIT",
+   "install": "npx skills add daymade/claude-code-skills --skill data-visualization-discipline",
+   "page": "https://skilldemo.ai/skills/data-visualization-discipline/",
+   "result": {
+    "wins": 7,
+    "judgements": 20,
+    "winRate": 35,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "lanshu-architecture",
+   "name": "lanshu animated architecture diagram",
+   "useCase": "Diagrams",
+   "problem": "Architecture diagrams that look static and flat",
+   "author": "cclank",
+   "repo": "https://github.com/cclank/lanshu-animated-architecture-diagram",
+   "license": "MIT",
+   "install": "npx skills add cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram",
+   "page": "https://skilldemo.ai/skills/lanshu-architecture/",
+   "result": {
+    "wins": 6,
+    "judgements": 20,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "beautiful-article",
+   "name": "beautiful-article (garden-skills)",
+   "useCase": "Explainer pages",
+   "problem": "Long articles that are hard to read",
+   "author": "ConardLi",
+   "repo": "https://github.com/ConardLi/garden-skills",
+   "license": "MIT",
+   "install": "npx skills add ConardLi/garden-skills --skill beautiful-article",
+   "page": "https://skilldemo.ai/skills/beautiful-article/",
+   "result": {
+    "wins": 6,
+    "judgements": 20,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "crosspost",
+   "name": "crosspost",
+   "useCase": "Marketing copy",
+   "problem": "Same post copied across social platforms looks lazy",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill crosspost",
+   "page": "https://skilldemo.ai/skills/crosspost/",
+   "result": {
+    "wins": 6,
+    "judgements": 20,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "scroll-craft",
+   "name": "scroll-craft",
+   "useCase": "Landing page design",
+   "problem": "Brand landing pages feel flat and forgettable",
+   "author": "nateherkai",
+   "repo": "https://github.com/nateherkai/scroll-craft",
+   "license": "MIT",
+   "install": "npx skills add nateherkai/scroll-craft --skill scroll-craft",
+   "page": "https://skilldemo.ai/skills/scroll-craft/",
+   "result": {
+    "wins": 6,
+    "judgements": 20,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "fastapi-templates",
+   "name": "fastapi-templates",
+   "useCase": "Coding",
+   "problem": "Backend API projects start messy and inconsistent",
+   "author": "wshobson",
+   "repo": "https://github.com/wshobson/agents",
+   "license": "MIT",
+   "install": "npx skills add wshobson/agents --skill fastapi-templates",
+   "page": "https://skilldemo.ai/skills/fastapi-templates/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "domain-modeling",
+   "name": "domain-modeling",
+   "useCase": "Working in a codebase",
+   "problem": "Team terms drift and nobody writes them down",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill domain-modeling",
+   "page": "https://skilldemo.ai/skills/domain-modeling/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "triage-vectorize-io",
+   "name": "triage",
+   "useCase": "Working in a codebase",
+   "problem": "Reported bugs get fixed before anyone checks they're real",
+   "author": "vectorize-io",
+   "repo": "https://github.com/vectorize-io/hindsight",
+   "license": "MIT",
+   "install": "npx skills add vectorize-io/hindsight --skill triage",
+   "page": "https://skilldemo.ai/skills/triage-vectorize-io/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "security-audit",
+   "name": "security-audit",
+   "useCase": "Working in a codebase",
+   "problem": "Security questions get vague answers with no evidence",
+   "author": "cloudflare",
+   "repo": "https://github.com/cloudflare/security-audit-skill",
+   "license": "MIT",
+   "install": "npx skills add cloudflare/security-audit-skill --skill security-audit",
+   "page": "https://skilldemo.ai/skills/security-audit/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "acquire-codebase-knowledge",
+   "name": "acquire-codebase-knowledge",
+   "useCase": "Working in a codebase",
+   "problem": "Onboarding to a repo with no usable docs",
+   "author": "github",
+   "repo": "https://github.com/github/awesome-copilot",
+   "license": "MIT",
+   "install": "npx skills add github/awesome-copilot --skill acquire-codebase-knowledge",
+   "page": "https://skilldemo.ai/skills/acquire-codebase-knowledge/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "grill-with-docs",
+   "name": "grill-with-docs",
+   "useCase": "Planning with the user",
+   "problem": "Design decisions vanish and nobody remembers why",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill grill-with-docs",
+   "page": "https://skilldemo.ai/skills/grill-with-docs/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "caveman-explore",
+   "name": "caveman-explore",
+   "useCase": "Working in a codebase",
+   "problem": "Codebase orientation burns context on broad searches",
+   "author": "JuliusBrussee",
+   "repo": "https://github.com/JuliusBrussee/caveman",
+   "license": "Apache-2.0",
+   "install": "npx skills add JuliusBrussee/caveman --skill caveman-explore",
+   "page": "https://skilldemo.ai/skills/caveman-explore/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "mcp-server-patterns",
+   "name": "mcp-server-patterns",
+   "useCase": "Coding",
+   "problem": "Hand-rolled MCP servers with fragile tools and transports",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill mcp-server-patterns",
+   "page": "https://skilldemo.ai/skills/mcp-server-patterns/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "smart-explore",
+   "name": "smart-explore",
+   "useCase": "Working in a codebase",
+   "problem": "Reading whole files burns tokens to find one function",
+   "author": "thedotmack",
+   "repo": "https://github.com/thedotmack/claude-mem",
+   "license": "Apache-2.0",
+   "install": "npx skills add thedotmack/claude-mem --skill smart-explore",
+   "page": "https://skilldemo.ai/skills/smart-explore/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "fastapi-python",
+   "name": "fastapi-python",
+   "useCase": "Coding",
+   "problem": "FastAPI services with sloppy async and API design",
+   "author": "debpalash",
+   "repo": "https://github.com/debpalash/VoiceStudio",
+   "license": "AGPL-3.0",
+   "install": "npx skills add debpalash/VoiceStudio --skill fastapi-python",
+   "page": "https://skilldemo.ai/skills/fastapi-python/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "subagent-driven-development",
+   "name": "subagent-driven-development",
+   "useCase": "Working in a codebase",
+   "problem": "Independent plan tasks run one after another",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill subagent-driven-development",
+   "page": "https://skilldemo.ai/skills/subagent-driven-development/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "product-capability",
+   "name": "product-capability",
+   "useCase": "Specs and planning",
+   "problem": "Vague PRDs leave multi-service work underspecified",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill product-capability",
+   "page": "https://skilldemo.ai/skills/product-capability/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "documd-visuals",
+   "name": "documd-visuals (markdown-viewer)",
+   "useCase": "Diagrams",
+   "problem": "Markdown docs missing clear visuals",
+   "author": "markdown-viewer",
+   "repo": "https://github.com/markdown-viewer/skills",
+   "license": "CC-BY-4.0",
+   "install": "npx skills add markdown-viewer/skills --skill documd-visuals",
+   "page": "https://skilldemo.ai/skills/documd-visuals/",
+   "result": {
+    "wins": 5,
+    "judgements": 20,
+    "winRate": 25,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "seo",
+   "name": "seo",
+   "useCase": "Landing page design",
+   "problem": "Website invisible to search engines and AI",
+   "author": "AgriciDaniel",
+   "repo": "https://github.com/AgriciDaniel/claude-seo",
+   "license": "MIT",
+   "install": "npx skills add AgriciDaniel/claude-seo --skill seo",
+   "page": "https://skilldemo.ai/skills/seo/",
+   "result": {
+    "wins": 5,
+    "judgements": 20,
+    "winRate": 25,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "presentation-structure",
+   "name": "presentation-structure",
+   "useCase": "Slide decks",
+   "problem": "Slide decks lose their structure and navigation",
+   "author": "shanraisshan",
+   "repo": "https://github.com/shanraisshan/claude-code-best-practice",
+   "license": "MIT",
+   "install": "npx skills add shanraisshan/claude-code-best-practice --skill presentation-structure",
+   "page": "https://skilldemo.ai/skills/presentation-structure/",
+   "result": {
+    "wins": 5,
+    "judgements": 20,
+    "winRate": 25,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ponytail-audit",
+   "name": "ponytail-audit",
+   "useCase": "Working in a codebase",
+   "problem": "Repos hide bugs, dead code and missing tests",
+   "author": "DietrichGebert",
+   "repo": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT",
+   "install": "npx skills add DietrichGebert/ponytail --skill ponytail-audit",
+   "page": "https://skilldemo.ai/skills/ponytail-audit/",
+   "result": {
+    "wins": 2,
+    "judgements": 8,
+    "winRate": 25,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "landing-page-design",
+   "name": "landing-page-design (ai-design-skills)",
+   "useCase": "Landing page design",
+   "problem": "Landing pages look generic and fail to convert",
+   "author": "elayadesign",
+   "repo": "https://github.com/elayadesign/ai-design-skills",
+   "license": "MIT",
+   "install": "npx skills add elayadesign/ai-design-skills --skill landing-page-design",
+   "page": "https://skilldemo.ai/skills/landing-page-design/",
+   "result": {
+    "wins": 4,
+    "judgements": 19,
+    "winRate": 21,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "theme-factory",
+   "name": "theme-factory",
+   "useCase": "Landing page design",
+   "problem": "AI pages have no coherent colour and type theme",
+   "author": "Anthropic",
+   "repo": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+   "license": "Apache-2.0",
+   "install": "npx skills add anthropics/skills --skill theme-factory",
+   "page": "https://skilldemo.ai/skills/theme-factory/",
+   "result": {
+    "wins": 4,
+    "judgements": 20,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-11-30",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "pretty-mermaid",
+   "name": "pretty-mermaid",
+   "useCase": "Diagrams",
+   "problem": "Mermaid diagrams that look unpolished",
+   "author": "imxv",
+   "repo": "https://github.com/imxv/Pretty-mermaid-skills",
+   "license": "MIT",
+   "install": "npx skills add imxv/Pretty-mermaid-skills --skill pretty-mermaid",
+   "page": "https://skilldemo.ai/skills/pretty-mermaid/",
+   "result": {
+    "wins": 4,
+    "judgements": 20,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "industrial-brutalist-ui",
+   "name": "industrial-brutalist-ui",
+   "useCase": "Landing page design",
+   "problem": "Dashboards and landing pages look generic and forgettable",
+   "author": "nexu-io",
+   "repo": "https://github.com/nexu-io/openmotion",
+   "license": "Apache-2.0",
+   "install": "npx skills add nexu-io/openmotion --skill brutalist-skill",
+   "page": "https://skilldemo.ai/skills/industrial-brutalist-ui/",
+   "result": {
+    "wins": 4,
+    "judgements": 20,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "simple-english-copilotkit",
+   "name": "simple-english",
+   "useCase": "Plain, human writing",
+   "problem": "Technical docs are wordy, vague and confusing",
+   "author": "CopilotKit",
+   "repo": "https://github.com/CopilotKit/CopilotKit",
+   "license": "MIT",
+   "install": "npx skills add CopilotKit/CopilotKit --skill simple-english",
+   "page": "https://skilldemo.ai/skills/simple-english-copilotkit/",
+   "result": {
+    "wins": 4,
+    "judgements": 20,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "accessibility",
+   "name": "accessibility",
+   "useCase": "Landing page design",
+   "problem": "Sites unusable with keyboard or screen reader",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/web-quality-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/web-quality-skills --skill accessibility",
+   "page": "https://skilldemo.ai/skills/accessibility/",
+   "result": {
+    "wins": 4,
+    "judgements": 20,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "user-stories",
+   "name": "user-stories",
+   "useCase": "Specs and planning",
+   "problem": "Backlog items too vague to build",
+   "author": "phuryn",
+   "repo": "https://github.com/phuryn/pm-skills",
+   "license": "MIT",
+   "install": "npx skills add phuryn/pm-skills --skill user-stories",
+   "page": "https://skilldemo.ai/skills/user-stories/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "coding-standards",
+   "name": "coding-standards",
+   "useCase": "Code review",
+   "problem": "Code reviews argue about names and readability",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill coding-standards",
+   "page": "https://skilldemo.ai/skills/coding-standards/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "gitnexus-exploring",
+   "name": "gitnexus-exploring",
+   "useCase": "Working in a codebase",
+   "problem": "Unfamiliar code is hard to trace",
+   "author": "abhigyanpatwari",
+   "repo": "https://github.com/abhigyanpatwari/GitNexus",
+   "license": "none",
+   "install": "npx skills add abhigyanpatwari/GitNexus --skill gitnexus-exploring",
+   "page": "https://skilldemo.ai/skills/gitnexus-exploring/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "brand-brief",
+   "name": "brand-brief",
+   "useCase": "Planning with the user",
+   "problem": "Content lacks a clear brand voice and audience",
+   "author": "blotato",
+   "repo": "https://github.com/blotato/contentskills",
+   "license": "MIT",
+   "install": "npx skills add blotato/contentskills --skill brand-brief",
+   "page": "https://skilldemo.ai/skills/brand-brief/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-11",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "shipping-build-artifacts",
+   "name": "shipping-build-artifacts",
+   "useCase": "Working in a codebase",
+   "problem": "Builds pass while shipped artifacts are broken or stale",
+   "author": "kajisho5",
+   "repo": "https://github.com/kajisho5/ffmpeg-skill",
+   "license": "MIT",
+   "install": "npx skills add kajisho5/ffmpeg-skill --skill build-artifacts",
+   "page": "https://skilldemo.ai/skills/shipping-build-artifacts/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "software-factory",
+   "name": "software-factory",
+   "useCase": "Planning with the user",
+   "problem": "Teams lack shared words for designing software factories",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill software-factory",
+   "page": "https://skilldemo.ai/skills/software-factory/",
+   "result": {
+    "wins": 2,
+    "judgements": 10,
+    "winRate": 20,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "visual-explainer",
+   "name": "visual-explainer",
+   "useCase": "Explainer pages",
+   "problem": "Complex topics explained in walls of text",
+   "author": "Nico Bailon",
+   "repo": "https://github.com/nicobailon/visual-explainer",
+   "license": "MIT",
+   "install": "npx skills add nicobailon/visual-explainer --skill visual-explainer",
+   "page": "https://skilldemo.ai/skills/visual-explainer/",
+   "result": {
+    "wins": 3,
+    "judgements": 20,
+    "winRate": 15,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "figure-spec",
+   "name": "figure-spec",
+   "useCase": "Diagrams",
+   "problem": "Architecture diagrams are hand-drawn and hard to edit",
+   "author": "wanshuiyin",
+   "repo": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+   "license": "MIT",
+   "install": "npx skills add wanshuiyin/Auto-claude-code-research-in-sleep --skill figure-spec",
+   "page": "https://skilldemo.ai/skills/figure-spec/",
+   "result": {
+    "wins": 3,
+    "judgements": 20,
+    "winRate": 15,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "scrolltide-ai-studio",
+   "name": "scrolltide-ai-studio",
+   "useCase": "Landing page design",
+   "problem": "Scroll sites are hard to build well",
+   "author": "scrolltide",
+   "repo": "https://github.com/scrolltide/ai-studio-skill",
+   "license": "none",
+   "install": "npx skills add scrolltide/ai-studio-skill --skill scrolltide-ai-studio",
+   "page": "https://skilldemo.ai/skills/scrolltide-ai-studio/",
+   "result": {
+    "wins": 3,
+    "judgements": 20,
+    "winRate": 15,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "brand-guidelines",
+   "name": "brand-guidelines",
+   "useCase": "Landing page design",
+   "problem": "Artifacts drift off the company's brand look",
+   "author": "anthropics",
+   "repo": "https://github.com/anthropics/skills",
+   "license": "none",
+   "install": "npx skills add anthropics/skills --skill brand-guidelines",
+   "page": "https://skilldemo.ai/skills/brand-guidelines/",
+   "result": {
+    "wins": 2,
+    "judgements": 20,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-16",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "baseline-ui",
+   "name": "baseline-ui",
+   "useCase": "Landing page design",
+   "problem": "Interfaces look rough after quick generation",
+   "author": "ibelick",
+   "repo": "https://github.com/ibelick/skills",
+   "license": "MIT",
+   "install": "npx skills add ibelick/skills --skill baseline-ui",
+   "page": "https://skilldemo.ai/skills/baseline-ui/",
+   "result": {
+    "wins": 2,
+    "judgements": 20,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ai-seo",
+   "name": "ai-seo",
+   "useCase": "Landing page design",
+   "problem": "Brand never cited in AI answers",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill ai-seo",
+   "page": "https://skilldemo.ai/skills/ai-seo/",
+   "result": {
+    "wins": 2,
+    "judgements": 20,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ponytail-debt",
+   "name": "ponytail-debt",
+   "useCase": "Working in a codebase",
+   "problem": "Shortcut comments pile up and never get tracked",
+   "author": "DietrichGebert",
+   "repo": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT",
+   "install": "npx skills add DietrichGebert/ponytail --skill ponytail-debt",
+   "page": "https://skilldemo.ai/skills/ponytail-debt/",
+   "result": {
+    "wins": 1,
+    "judgements": 10,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "egm-brainstorm",
+   "name": "egm-brainstorm",
+   "useCase": "Planning with the user",
+   "problem": "Half-baked ideas never become testable hypotheses",
+   "author": "google",
+   "repo": "https://github.com/google/elephant-goldfish-model",
+   "license": "Apache-2.0",
+   "install": "npx skills add google/elephant-goldfish-model --skill egm-brainstorm",
+   "page": "https://skilldemo.ai/skills/egm-brainstorm/",
+   "result": {
+    "wins": 1,
+    "judgements": 10,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "graphify",
+   "name": "graphify",
+   "useCase": "Working in a codebase",
+   "problem": "Codebase questions answered without reading every file",
+   "author": "Graphify-Labs",
+   "repo": "https://github.com/Graphify-Labs/graphify",
+   "license": "Apache-2.0",
+   "install": "npx skills add Graphify-Labs/graphify --skill graphify",
+   "page": "https://skilldemo.ai/skills/graphify/",
+   "result": {
+    "wins": 1,
+    "judgements": 10,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "create-prd",
+   "name": "create-prd",
+   "useCase": "Specs and planning",
+   "problem": "Product requirements written too long to use",
+   "author": "phuryn",
+   "repo": "https://github.com/phuryn/pm-skills",
+   "license": "MIT",
+   "install": "npx skills add phuryn/pm-skills --skill create-prd",
+   "page": "https://skilldemo.ai/skills/create-prd/",
+   "result": {
+    "wins": 0,
+    "judgements": 10,
+    "winRate": 0,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "to-prd",
+   "name": "to-prd",
+   "useCase": "Specs and planning",
+   "problem": "Good conversations never become a written product plan",
+   "author": "yikart",
+   "repo": "https://github.com/yikart/AiToEarn",
+   "license": "MIT",
+   "install": "npx skills add yikart/AiToEarn --skill to-prd",
+   "page": "https://skilldemo.ai/skills/to-prd/",
+   "result": {
+    "wins": 0,
+    "judgements": 10,
+    "winRate": 0,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "to-spec",
+   "name": "to-spec",
+   "useCase": "Specs and planning",
+   "problem": "Vague ideas never become a shared written spec",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill to-spec",
+   "page": "https://skilldemo.ai/skills/to-spec/",
+   "result": {
+    "wins": 0,
+    "judgements": 10,
+    "winRate": 0,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "loop-me",
+   "name": "loop-me",
+   "useCase": "Planning with the user",
+   "problem": "Workflow ideas stay vague until someone questions them",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill loop-me",
+   "page": "https://skilldemo.ai/skills/loop-me/",
+   "result": {
+    "wins": 0,
+    "judgements": 10,
+    "winRate": 0,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  }
+ ]
 }

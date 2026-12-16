@@ -40,4 +40,4 @@ All five are read-only and annotated `readOnlyHint: true`, `destructiveHint: fal
 
 ## Data and privacy
 
-The server stores no queries and no personal data, only a daily count of calls per tool. Results data is CC BY 4.0. Nobody pays to be listed, tested or ranked. Support: hello@tasteindex.co.
+The server stores no queries and no personal data, only a daily count of calls per tool. Results data is CC BY 4.0. Payment never changes a verdict or a ranking. Support: hello@skilldemo.ai.

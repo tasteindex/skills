@@ -1,0 +1,22 @@
+name: Nightly sync from skilldemo.ai
+on:
+  schedule:
+    - cron: '17 9 * * *'   # after the nightly test run has shipped
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/sync.js
+      - name: Commit if changed
+        run: |
+          git config user.name "Taste Index"
+          git config user.email "tasteindex@users.noreply.github.com"
+          git add skills/proven-skills/index-snapshot.json results.json README.md
+          git diff --cached --quiet || { git commit -m "Sync results from skilldemo.ai ($(date -u +%F))" && git push; }
