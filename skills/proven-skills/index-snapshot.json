@@ -2,9 +2,9 @@
  "name": "Skill Demo skills index (full tests)",
  "description": "Agent skills tested blind on Skill Demo: the same model on the same tasks, with and without the skill. Full tests only; quick tests and every page are at https://skilldemo.ai/skills/.",
  "source": "https://skilldemo.ai/skills/index.json",
- "updated": "2026-12-16",
- "fullTests": 180,
- "quickTests": 874,
+ "updated": "2026-12-17",
+ "fullTests": 187,
+ "quickTests": 888,
  "license": "CC BY 4.0 (our results); each skill keeps its own licence",
  "verdicts": "lives-up = 70%+ of blind judgements picked the skill; partly = 51-69%; does-not-live-up = 50% or less",
  "skills": [
@@ -806,6 +806,7 @@
     "stamp": "Recommended"
    },
    "tested": "2026-12-16",
+   "commit": "76b5fb9b657f420287a421737a3a9778c9e53379",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -886,6 +887,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "frontend-ui-engineering",
+   "name": "frontend-ui-engineering",
+   "useCase": "Landing page design",
+   "problem": "Pages look generic and break on phones",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill frontend-ui-engineering",
+   "page": "https://skilldemo.ai/skills/frontend-ui-engineering/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -1086,6 +1108,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-08",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "doubt-driven-development",
+   "name": "doubt-driven-development",
+   "useCase": "Working in a codebase",
+   "problem": "Unchecked assumptions sink decisions in unfamiliar code",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill doubt-driven-development",
+   "page": "https://skilldemo.ai/skills/doubt-driven-development/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -1349,6 +1392,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "anti-ui-slop",
+   "name": "anti-ui-slop",
+   "useCase": "Landing page design",
+   "problem": "Coding agents ship generic interfaces that look alike",
+   "author": "github",
+   "repo": "https://github.com/github/awesome-copilot",
+   "license": "MIT",
+   "install": "npx skills add github/awesome-copilot --skill anti-ui-slop",
+   "page": "https://skilldemo.ai/skills/anti-ui-slop/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "2824beb742e016ff49afa323849982ffadecbf67",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "concept-diagrams",
    "name": "concept-diagrams",
    "useCase": "Diagrams",
@@ -1366,6 +1430,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "scientific-writing-johnson-durui",
+   "name": "scientific-writing",
+   "useCase": "Plain, human writing",
+   "problem": "Academic drafts lack rigor and traceable citations",
+   "author": "Johnson-Durui",
+   "repo": "https://github.com/Johnson-Durui/ApexCluster",
+   "license": "MIT",
+   "install": "npx skills add Johnson-Durui/ApexCluster --skill scientific-writing",
+   "page": "https://skilldemo.ai/skills/scientific-writing-johnson-durui/",
+   "result": {
+    "wins": 12,
+    "judgements": 20,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "4ba4e2ab9ff7fefee895a94c0b3cb141f0858a1b",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -1486,6 +1571,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -1706,6 +1792,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -1746,6 +1833,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "f96502a18e65a09c19324b10feb671bb505056bd",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -2126,6 +2214,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "requesting-code-review",
+   "name": "requesting-code-review",
+   "useCase": "Code review",
+   "problem": "Finished work merged without checking requirements",
+   "author": "obra",
+   "repo": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "install": "npx skills add obra/superpowers --skill requesting-code-review",
+   "page": "https://skilldemo.ai/skills/requesting-code-review/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3029,6 +3138,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "bun-runtime",
+   "name": "bun-runtime",
+   "useCase": "Working in a codebase",
+   "problem": "Choosing and migrating between Node and Bun",
+   "author": "affaan-m",
+   "repo": "https://github.com/affaan-m/ECC",
+   "license": "MIT",
+   "install": "npx skills add affaan-m/ECC --skill bun-runtime",
+   "page": "https://skilldemo.ai/skills/bun-runtime/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "documd-visuals",
    "name": "documd-visuals (markdown-viewer)",
    "useCase": "Diagrams",
@@ -3086,6 +3216,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "a50813df3752ce890adf524c9698fe4306460105",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3226,6 +3357,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3426,6 +3558,7 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-16",
+   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3526,6 +3659,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-12",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "kami",
+   "name": "kami",
+   "useCase": "Landing page design",
+   "problem": "Documents and decks look unprofessionally typeset",
+   "author": "tw93",
+   "repo": "https://github.com/tw93/Kami",
+   "license": "MIT",
+   "install": "npx skills add tw93/Kami --skill kami",
+   "page": "https://skilldemo.ai/skills/kami/",
+   "result": {
+    "wins": 1,
+    "judgements": 20,
+    "winRate": 5,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-17",
+   "commit": "ad1de198c4721902d4601a839b7c85b72fa0e15e",
    "model": "claude-sonnet-5-5"
   },
   {
