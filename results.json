@@ -2,9 +2,9 @@
  "name": "Skill Demo skills index (full tests)",
  "description": "Agent skills tested blind on Skill Demo: the same model on the same tasks, with and without the skill. Full tests only; quick tests and every page are at https://skilldemo.ai/skills/.",
  "source": "https://skilldemo.ai/skills/index.json",
- "updated": "2026-12-17",
- "fullTests": 187,
- "quickTests": 888,
+ "updated": "2026-12-18",
+ "fullTests": 194,
+ "quickTests": 886,
  "license": "CC BY 4.0 (our results); each skill keeps its own licence",
  "verdicts": "lives-up = 70%+ of blind judgements picked the skill; partly = 51-69%; does-not-live-up = 50% or less",
  "skills": [
@@ -931,6 +931,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "positioning-statement",
+   "name": "positioning-statement",
+   "useCase": "Marketing copy",
+   "problem": "Product positioning vague about audience and differences",
+   "author": "deanpeters",
+   "repo": "https://github.com/deanpeters/Product-Manager-Skills",
+   "license": "none",
+   "install": "npx skills add deanpeters/Product-Manager-Skills --skill positioning-statement",
+   "page": "https://skilldemo.ai/skills/positioning-statement/",
+   "result": {
+    "wins": 14,
+    "judgements": 20,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-18",
+   "commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "linkedin-humanizer",
    "name": "linkedin-humanizer",
    "useCase": "Plain, human writing",
@@ -1575,6 +1596,48 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "docs-writer",
+   "name": "docs-writer",
+   "useCase": "Specs and planning",
+   "problem": "Docs are inconsistent, unclear, and go stale fast",
+   "author": "tech-leads-club",
+   "repo": "https://github.com/tech-leads-club/agent-skills",
+   "license": "none",
+   "install": "npx skills add tech-leads-club/agent-skills --skill docs-writer",
+   "page": "https://skilldemo.ai/skills/docs-writer/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "d0c46bfad8b1a428035beb91c1ee70a6d7356536",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "blast-radius-backnotprop",
+   "name": "blast-radius",
+   "useCase": "Working in a codebase",
+   "problem": "Small diffs break things nobody checked elsewhere",
+   "author": "backnotprop",
+   "repo": "https://github.com/backnotprop/pstack",
+   "license": "MIT",
+   "install": "npx skills add backnotprop/pstack --skill blast-radius",
+   "page": "https://skilldemo.ai/skills/blast-radius-backnotprop/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "3d02484fd5f14d624160d7b07cefbffd5e667550",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "improve-codebase-architecture",
    "name": "improve-codebase-architecture",
    "useCase": "Working in a codebase",
@@ -1592,6 +1655,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "codegen-doc",
+   "name": "codegen-doc",
+   "useCase": "Working in a codebase",
+   "problem": "Project docs take too long to write",
+   "author": "xstongxue",
+   "repo": "https://github.com/xstongxue/best-skills",
+   "license": "Apache-2.0",
+   "install": "npx skills add xstongxue/best-skills --skill codegen-doc",
+   "page": "https://skilldemo.ai/skills/codegen-doc/",
+   "result": {
+    "wins": 6,
+    "judgements": 10,
+    "winRate": 60,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "f6d2d5233e1f4fa2d5fbedbcf16360e39fc63dd6",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -2177,6 +2261,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "handoff-spec",
+   "name": "handoff-spec",
+   "useCase": "Specs and planning",
+   "problem": "Engineers guess measurements and states from designs",
+   "author": "Owl-Listener",
+   "repo": "https://github.com/Owl-Listener/designer-skills",
+   "license": "MIT",
+   "install": "npx skills add Owl-Listener/designer-skills --skill handoff-spec",
+   "page": "https://skilldemo.ai/skills/handoff-spec/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "9a6930cf84a822eb458624bd11c61aac5bbdf224",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "executing-plans",
    "name": "executing-plans",
    "useCase": "Working in a codebase",
@@ -2395,6 +2500,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "editorial",
+   "name": "editorial",
+   "useCase": "Landing page design",
+   "problem": "Web articles look like generic blog templates",
+   "author": "bergside",
+   "repo": "https://github.com/bergside/awesome-design-skills",
+   "license": "MIT",
+   "install": "npx skills add bergside/awesome-design-skills --skill editorial",
+   "page": "https://skilldemo.ai/skills/editorial/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3135,6 +3261,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-06",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "4x4",
+   "name": "4x4",
+   "useCase": "Planning with the user",
+   "problem": "Risky changes start without key decisions settled",
+   "author": "davidondrej",
+   "repo": "https://github.com/davidondrej/skills",
+   "license": "MIT",
+   "install": "npx skills add davidondrej/skills --skill 4x4",
+   "page": "https://skilldemo.ai/skills/4x4/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-18",
+   "commit": "0199ba918e835c0801db67ea4fc03039a5cc9974",
    "model": "claude-sonnet-5-5"
   },
   {
