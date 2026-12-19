@@ -2,9 +2,9 @@
  "name": "Skill Demo skills index (full tests)",
  "description": "Agent skills tested blind on Skill Demo: the same model on the same tasks, with and without the skill. Full tests only; quick tests and every page are at https://skilldemo.ai/skills/.",
  "source": "https://skilldemo.ai/skills/index.json",
- "updated": "2026-12-18",
- "fullTests": 194,
- "quickTests": 886,
+ "updated": "2026-12-19",
+ "fullTests": 201,
+ "quickTests": 884,
  "license": "CC BY 4.0 (our results); each skill keeps its own licence",
  "verdicts": "lives-up = 70%+ of blind judgements picked the skill; partly = 51-69%; does-not-live-up = 50% or less",
  "skills": [
@@ -1173,6 +1173,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "curriculum-planner",
+   "name": "curriculum-planner",
+   "useCase": "Planning with the user",
+   "problem": "Lesson series sprawl without an agreed plan",
+   "author": "THU-MAIC",
+   "repo": "https://github.com/THU-MAIC/OpenMAIC",
+   "license": "MIT",
+   "install": "npx skills add THU-MAIC/OpenMAIC --skill curriculum-planner",
+   "page": "https://skilldemo.ai/skills/curriculum-planner/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "3b086abf681a3baaaad56be307044209051cfbf4",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "copywriting",
    "name": "copywriting (marketingskills)",
    "useCase": "Marketing copy",
@@ -1330,6 +1351,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-15",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "visual-plan",
+   "name": "visual-plan",
+   "useCase": "Diagrams",
+   "problem": "Text plans are hard to scan and review",
+   "author": "BuilderIO",
+   "repo": "https://github.com/BuilderIO/skills",
+   "license": "MIT",
+   "install": "npx skills add BuilderIO/skills --skill visual-plan",
+   "page": "https://skilldemo.ai/skills/visual-plan/",
+   "result": {
+    "wins": 13,
+    "judgements": 20,
+    "winRate": 65,
+    "verdict": "partly",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "69fa115f5841d4b55a102b4fd746dbca5cbabc6b",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -2001,6 +2043,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "technical-writer",
+   "name": "technical-writer",
+   "useCase": "Plain, human writing",
+   "problem": "Developer docs that are vague, dense, or unusable",
+   "author": "vercel-labs",
+   "repo": "https://github.com/vercel-labs/agent-browser",
+   "license": "Apache-2.0",
+   "install": "npx skills add vercel-labs/agent-browser --skill technical-writer",
+   "page": "https://skilldemo.ai/skills/technical-writer/",
+   "result": {
+    "wins": 10,
+    "judgements": 20,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "research-paper-writing",
    "name": "research-paper-writing",
    "useCase": "Plain, human writing",
@@ -2241,6 +2304,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "test-audit",
+   "name": "test-audit",
+   "useCase": "Working in a codebase",
+   "problem": "Test suites bloated with redundant and vacuous tests",
+   "author": "paperclipai",
+   "repo": "https://github.com/paperclipai/paperclip",
+   "license": "MIT",
+   "install": "npx skills add paperclipai/paperclip --skill test-audit",
+   "page": "https://skilldemo.ai/skills/test-audit/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "2d764bebc6edf9b8626bda8489385e86d8a37a1e",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "strategy-red-team",
    "name": "strategy-red-team",
    "useCase": "Specs and planning",
@@ -2258,6 +2342,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-09",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "stop-that-shit",
+   "name": "stop-that-shit",
+   "useCase": "Working in a codebase",
+   "problem": "AI adds defensive code and scope creep",
+   "author": "lennney",
+   "repo": "https://github.com/lennney/stop-that-shit",
+   "license": "MIT",
+   "install": "npx skills add lennney/stop-that-shit --skill stop-that-shit",
+   "page": "https://skilldemo.ai/skills/stop-that-shit/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "c21a6b2bdcb1818520fd36bbd2e01fa27ae38d85",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -2319,6 +2424,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-07",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "scope",
+   "name": "scope",
+   "useCase": "Specs and planning",
+   "problem": "Product ideas drift without a living plan",
+   "author": "jsmastery-pro",
+   "repo": "https://github.com/jsmastery-pro/skills",
+   "license": "MIT",
+   "install": "npx skills add jsmastery-pro/skills --skill scope",
+   "page": "https://skilldemo.ai/skills/scope/",
+   "result": {
+    "wins": 5,
+    "judgements": 10,
+    "winRate": 50,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "43b69e44c9ca905fe3a3418ccdf4102255e20d40",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3746,6 +3872,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-13",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ux-review",
+   "name": "ux-review",
+   "useCase": "Working in a codebase",
+   "problem": "UX regressions slip through pull requests unnoticed",
+   "author": "Trystan-SA",
+   "repo": "https://github.com/Trystan-SA/product-engineer-skills",
+   "license": "MIT",
+   "install": "npx skills add Trystan-SA/product-engineer-skills --skill ux-review",
+   "page": "https://skilldemo.ai/skills/ux-review/",
+   "result": {
+    "wins": 1,
+    "judgements": 10,
+    "winRate": 10,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-19",
+   "commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
    "model": "claude-sonnet-5-5"
   },
   {
