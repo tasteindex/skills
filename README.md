@@ -26,6 +26,8 @@ Optional. Ask Claude, ChatGPT or Cursor "does this skill work?" and get the blin
 
 Every full test as CSV and JSON, CC BY 4.0, refreshed nightly: [data/](data/) ([CSV](data/skill-demo-results.csv) · [JSON](data/skill-demo-results.json) · [column guide](data/README.md)). A readable list of every full test by use case, each linked to its side-by-side result page: [RESULTS.md](RESULTS.md).
 
+Most searched: [ui-ux-pro-max](https://skilldemo.ai/skills/ui-ux-pro-max/) · [grill-me](https://skilldemo.ai/skills/grill-me/) · [impeccable](https://skilldemo.ai/skills/impeccable/) · [taste-skill](https://skilldemo.ai/skills/taste-skill/) · [caveman](https://skilldemo.ai/skills/caveman/)
+
 <!-- results:start -->
 ## Results (updated 2026-12-20)
 
