@@ -2,9 +2,9 @@
  "name": "Skill Demo skills index (full tests)",
  "description": "Agent skills tested blind on Skill Demo: the same model on the same tasks, with and without the skill. Full tests only; quick tests and every page are at https://skilldemo.ai/skills/.",
  "source": "https://skilldemo.ai/skills/index.json",
- "updated": "2026-12-19",
- "fullTests": 201,
- "quickTests": 884,
+ "updated": "2026-12-20",
+ "fullTests": 208,
+ "quickTests": 878,
  "license": "CC BY 4.0 (our results); each skill keeps its own licence",
  "verdicts": "lives-up = 70%+ of blind judgements picked the skill; partly = 51-69%; does-not-live-up = 50% or less",
  "skills": [
@@ -609,6 +609,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "wayfinder",
+   "name": "wayfinder",
+   "useCase": "Specs and planning",
+   "problem": "Huge projects too big for one session",
+   "author": "mattpocock",
+   "repo": "https://github.com/mattpocock/skills",
+   "license": "MIT",
+   "install": "npx skills add mattpocock/skills --skill wayfinder",
+   "page": "https://skilldemo.ai/skills/wayfinder/",
+   "result": {
+    "wins": 8,
+    "judgements": 10,
+    "winRate": 80,
+    "verdict": "lives-up",
+    "stamp": "Recommended"
+   },
+   "tested": "2026-12-20",
+   "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "frontend-patterns",
    "name": "frontend-patterns",
    "useCase": "Coding",
@@ -1150,6 +1171,27 @@
    },
    "tested": "2026-12-17",
    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "bmad-review",
+   "name": "bmad-review",
+   "useCase": "Code review",
+   "problem": "Reviews miss edge cases and verification gaps",
+   "author": "bmad-code-org",
+   "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "license": "none",
+   "install": "npx skills add bmad-code-org/BMAD-METHOD --skill bmad-review",
+   "page": "https://skilldemo.ai/skills/bmad-review/",
+   "result": {
+    "wins": 7,
+    "judgements": 10,
+    "winRate": 70,
+    "verdict": "lives-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "6f79ae327c59d65be3ee502c0fd0fd625caa7978",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -2589,6 +2631,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "programmatic-seo",
+   "name": "programmatic-seo",
+   "useCase": "Landing page design",
+   "problem": "Template pages at scale that read as thin",
+   "author": "coreyhaines31",
+   "repo": "https://github.com/coreyhaines31/marketingskills",
+   "license": "MIT",
+   "install": "npx skills add coreyhaines31/marketingskills --skill programmatic-seo",
+   "page": "https://skilldemo.ai/skills/programmatic-seo/",
+   "result": {
+    "wins": 9,
+    "judgements": 20,
+    "winRate": 45,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "excalidraw-diagram",
    "name": "excalidraw-diagram",
    "useCase": "Diagrams",
@@ -2687,6 +2750,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-10",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "prompt-engineering",
+   "name": "prompt-engineering",
+   "useCase": "Plain, human writing",
+   "problem": "Prompts that give inconsistent or weak results",
+   "author": "sickn33",
+   "repo": "https://github.com/sickn33/agentic-awesome-skills",
+   "license": "MIT",
+   "install": "npx skills add sickn33/agentic-awesome-skills --skill prompt-engineering",
+   "page": "https://skilldemo.ai/skills/prompt-engineering/",
+   "result": {
+    "wins": 8,
+    "judgements": 20,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "9dc56ec0f7bfa736d80e78f53e0d31d7692c2808",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3007,6 +3091,27 @@
     "stamp": "Listed"
    },
    "tested": "2026-12-14",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "accesslint-audit",
+   "name": "accesslint-audit",
+   "useCase": "Code review",
+   "problem": "WCAG accessibility problems found too late",
+   "author": "sickn33",
+   "repo": "https://github.com/sickn33/agentic-awesome-skills",
+   "license": "MIT",
+   "install": "npx skills add sickn33/agentic-awesome-skills --skill accesslint-audit",
+   "page": "https://skilldemo.ai/skills/accesslint-audit/",
+   "result": {
+    "wins": 4,
+    "judgements": 10,
+    "winRate": 40,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "9dc56ec0f7bfa736d80e78f53e0d31d7692c2808",
    "model": "claude-sonnet-5-5"
   },
   {
@@ -3411,6 +3516,27 @@
    "model": "claude-sonnet-5-5"
   },
   {
+   "id": "performance-optimization",
+   "name": "performance-optimization",
+   "useCase": "Coding",
+   "problem": "Slow pages and queries that hurt users",
+   "author": "addyosmani",
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "license": "MIT",
+   "install": "npx skills add addyosmani/agent-skills --skill performance-optimization",
+   "page": "https://skilldemo.ai/skills/performance-optimization/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+   "model": "claude-sonnet-5-5"
+  },
+  {
    "id": "bun-runtime",
    "name": "bun-runtime",
    "useCase": "Working in a codebase",
@@ -3429,6 +3555,27 @@
    },
    "tested": "2026-12-17",
    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "code-proof",
+   "name": "code-proof",
+   "useCase": "Debugging",
+   "problem": "Bugs hide in functions nobody has checked formally",
+   "author": "facebookresearch",
+   "repo": "https://github.com/facebookresearch/code-proof",
+   "license": "none",
+   "install": "npx skills add facebookresearch/code-proof --skill code-proof",
+   "page": "https://skilldemo.ai/skills/code-proof/",
+   "result": {
+    "wins": 3,
+    "judgements": 10,
+    "winRate": 30,
+    "verdict": "does-not-live-up",
+    "stamp": "Listed"
+   },
+   "tested": "2026-12-20",
+   "commit": "cfc4616452dbd273e2a14286441f40b89d174c9f",
    "model": "claude-sonnet-5-5"
   },
   {

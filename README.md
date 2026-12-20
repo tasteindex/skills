@@ -23,9 +23,9 @@ Or add the marketplace in Claude Code (our skill plus every Recommended skill, e
 Optional. Ask Claude, ChatGPT or Cursor "does this skill work?" and get the blind test result back. Add `https://skilldemo.ai/mcp` (no sign-in, read-only). Setup for each client: [mcp/README.md](mcp/README.md).
 
 <!-- results:start -->
-## Results (updated 2026-12-19)
+## Results (updated 2026-12-20)
 
-1085 skills tested on [skilldemo.ai](https://skilldemo.ai/skills/): 201 full tests (10 tasks, two blind judges), 59 of them beat plain Claude. Top 25 full tests:
+1086 skills tested on [skilldemo.ai](https://skilldemo.ai/skills/): 208 full tests (10 tasks, two blind judges), 61 of them beat plain Claude. Top 25 full tests:
 
 | # | Skill | Problem it fixes | Blind wins | Beats plain Claude? | Install |
 |---|---|---|---|---|---|
