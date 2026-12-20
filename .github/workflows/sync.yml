@@ -18,5 +18,5 @@ jobs:
         run: |
           git config user.name "Taste Index"
           git config user.email "tasteindex@users.noreply.github.com"
-          git add skills/proven-skills/index-snapshot.json results.json README.md
+          git add skills/proven-skills/index-snapshot.json results.json README.md RESULTS.md data
           git diff --cached --quiet || { git commit -m "Sync results from skilldemo.ai ($(date -u +%F))" && git push; }

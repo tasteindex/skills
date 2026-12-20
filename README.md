@@ -22,6 +22,10 @@ Or add the marketplace in Claude Code (our skill plus every Recommended skill, e
 
 Optional. Ask Claude, ChatGPT or Cursor "does this skill work?" and get the blind test result back. Add `https://skilldemo.ai/mcp` (no sign-in, read-only). Setup for each client: [mcp/README.md](mcp/README.md).
 
+## Open dataset
+
+Every full test as CSV and JSON, CC BY 4.0, refreshed nightly: [data/](data/) ([CSV](data/skill-demo-results.csv) · [JSON](data/skill-demo-results.json) · [column guide](data/README.md)). A readable list of every full test by use case, each linked to its side-by-side result page: [RESULTS.md](RESULTS.md).
+
 <!-- results:start -->
 ## Results (updated 2026-12-20)
 

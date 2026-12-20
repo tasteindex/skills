@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Nightly sync: pulls the live Skill Demo index (https://skilldemo.ai/skills/index.json) and rewrites
-// the bundled snapshot, results.json and the README results table. No dependencies (Node 18+).
+// the bundled snapshot, results.json, the open dataset (data/*.csv|json, RESULTS.md) and the README results table. No dependencies (Node 18+).
 // Run: node scripts/sync.js [path-or-url]   (default: the live index)
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://skilldemo.ai';
@@ -33,6 +33,18 @@ const compact = s => ({
   const json = JSON.stringify(snap, null, 1) + '\n';
   fs.writeFileSync(path.join(ROOT, 'skills/proven-skills/index-snapshot.json'), json);
   fs.writeFileSync(path.join(ROOT, 'results.json'), json);
+
+  // Open dataset (Will 2026-12-20, backlinks card): every full test as CSV, plus a page linking each result.
+  const csvq = v => { const t = v == null ? '' : String(v); return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
+  const cols = ['id', 'name', 'author', 'use_case', 'problem', 'verdict', 'stamp', 'wins', 'judgements', 'win_rate', 'tested', 'model', 'repo', 'license', 'install', 'page'];
+  const csv = [cols.join(',')].concat(full.map(s => [s.id, s.name, s.author, s.useCase, s.problem || '', VERDICT[s.result.verdict] || s.result.verdict, s.result.stamp, s.result.wins, s.result.judgements, s.result.winRate, s.test.tested, s.test.generator, s.repo, s.license, s.install, `${SITE}/skills/${s.id}/`].map(csvq).join(','))).join('\n') + '\n';
+  fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'data/skill-demo-results.csv'), csv);
+  fs.writeFileSync(path.join(ROOT, 'data/skill-demo-results.json'), json);
+  const byUse = {}; full.forEach(s => (byUse[s.useCase || 'Other'] = byUse[s.useCase || 'Other'] || []).push(s));
+  const all_md = `# Every full test on Skill Demo\n\nUpdated ${updated}. ${full.length} agent skills blind-tested in full on [skilldemo.ai](${SITE}/skills/) (up to 10 tasks, two blind judges), grouped by use case and sorted by blind win rate. Data: [data/skill-demo-results.csv](data/skill-demo-results.csv) and [JSON](data/skill-demo-results.json), CC BY 4.0. Method: [skilldemo.ai/skills/method](${SITE}/skills/method/).\n\nYes = 70%+ of blind judgements picked the skill. Partly = 51-69%. No = 50% or less.\n` +
+    Object.keys(byUse).sort().map(u => `\n## ${u}\n\n| Skill | Author | Blind wins | Verdict | Tested |\n|---|---|---|---|---|\n` + byUse[u].map(s => `| [${s.name}](${SITE}/skills/${s.id}/) | ${(s.author || '').replace(/\|/g, '/')} | ${s.result.wins}/${s.result.judgements} | ${VERDICT[s.result.verdict] || s.result.verdict} | ${s.test.tested} |`).join('\n')).join('\n') + '\n';
+  fs.writeFileSync(path.join(ROOT, 'RESULTS.md'), all_md);
 
   const rows = full.slice(0, 25).map((s, i) => `| ${i + 1} | [${s.name}](${SITE}/skills/${s.id}/) by ${s.author} | ${(s.problem || s.useCase || '').replace(/\|/g, '/')} | ${s.result.wins}/${s.result.judgements} | ${VERDICT[s.result.verdict] || s.result.verdict} | \`${s.install}\` |`);
   const yes = full.filter(s => s.result.verdict === 'lives-up').length;
